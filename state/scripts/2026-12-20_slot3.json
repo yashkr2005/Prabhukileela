@@ -1,0 +1,177 @@
+{
+  "title_hi": "हमें जीवित रखने वाली चेतना कौन है",
+  "youtube_title": "हर जीव की चेतना में कौन बसता है? | गीता 10.22 #shorts",
+  "youtube_description": "कुरुक्षेत्र में अर्जुन को श्रीमद्भगवद्गीता का दिव्य ज्ञान देते हुए भगवान श्रीकृष्ण बताते हैं कि वेदों में संगीतमय सामवेद, देवताओं में देवराज इंद्र, इंद्रियों में मन और हर प्राणी में जगमगाती चेतना वही हैं। आइए जानें गीता अध्याय 10, श्लोक 22 का पावन संदेश।",
+  "instagram_caption": "आंखें देखती हैं और कान सुनते हैं, पर हमें जीवित रखने वाली वह पावन चेतना असल में भगवान श्रीकृष्ण की ही झलक है। हर जीव की चेतना में ईश्वर का आदर करें। स्रोत: श्रीमद्भगवद्गीता — अध्याय 10, श्लोक 22",
+  "hashtags": [
+    "BhagavadGita",
+    "ShriKrishna",
+    "श्रीमद्भगवद्गीता",
+    "श्रीकृष्ण",
+    "GitaGyan",
+    "गीताउपदेश",
+    "SanatanDharma",
+    "सनातनधर्म",
+    "Samaveda",
+    "Bhakti",
+    "PrabhuLeela",
+    "HindiKahani",
+    "Shorts",
+    "Reels"
+  ],
+  "source_citation": "श्रीमद्भगवद्गीता — अध्याय 10, श्लोक 22",
+  "music_mood": "mystical",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "Bhagwan Shri Krishna",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, peacock feather set in a golden mukut, tilak on forehead, yellow silk pitambar dhoti and dupatta, vaijayanti flower garland, golden ornaments, a bansuri (flute) in hand or tucked at the waist; radiant serene aura."
+    },
+    {
+      "id": "arjuna",
+      "name": "Arjuna",
+      "description": "Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, focused determined eyes, golden mukut, polished golden armour over white and gold attire, holding the mighty bow Gandiva, quiver of arrows on his back."
+    },
+    {
+      "id": "indra",
+      "name": "Devraj Indra",
+      "description": "Indra, king of the devas: regal, fair complexion, ornate golden crown and armour, holding the glowing vajra (thunderbolt), seated on the white multi-tusked elephant Airavata among the clouds."
+    },
+    {
+      "id": "vedic_sage",
+      "name": "Vedic Rishi",
+      "description": "Elder Vedic rishi about 60 years old, wheatish complexion, serene compassionate face with white vertical tilak on the forehead, long silver-grey beard and matted hair tied in a top-knot, wearing a spotless saffron-and-cream cotton dhoti and modest angavastra draped across the shoulder, wooden rudraksha mala around his neck, seated peacefully."
+    },
+    {
+      "id": "farmer",
+      "name": "Ancient Farmer",
+      "description": "Humble ancient Indian farmer about 40 years old, sun-warmed wheatish complexion, kind peaceful eyes, short dark moustache, neat simple white cotton turban, modest worn off-white cotton dhoti and light ochre cotton shoulder cloth, barefoot on sacred earth; devotional calm expression."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "आंखें देखती हैं, कान सुनते हैं, पर इन्हें जीवित कौन रखता है।",
+      "visual_prompt": "Vertical 9:16 macro close-up of a single ornate clay diya burning steadily on a carved ancient stone ledge in a quiet temple courtyard before dawn, golden light illuminating swirling incense smoke and delicate floating dust motes against a deep indigo sky; deeply reverent, mysterious, hyper-realistic cinematic 3D lighting, no text or logos.",
+      "motion_prompt": "The camera slowly pushes forward toward the glowing diya flame as warm golden light gently flickers and soft ribbons of incense smoke curl upward through floating particles.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कुरुक्षेत्र में अर्जुन ने पूछा, हे श्रीकृष्ण, आपको संसार में कैसे पहचानूं।",
+      "visual_prompt": "Vertical 9:16 wide establishing shot of the vast ancient plain of Kurukshetra at quiet golden sunrise before battle, a magnificent gilded royal chariot halted calmly beneath billowing saffron banners, Arjuna seated respectfully with folded hands looking up at Bhagwan Shri Krishna holding the reins; serene mist over distant hills, hyper-realistic epic 3D film look, peaceful dignified atmosphere, no violence or text.",
+      "motion_prompt": "The camera sweeps slowly in a gentle arc around the stationary golden chariot while the saffron flags ripple in the morning breeze and misty dawn sunlight spreads across the distant plains.",
+      "characters": [
+        "arjuna",
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तब भगवान श्रीकृष्ण मुस्कुराए, और अपनी दिव्य विभूतियों का रहस्य बताया।",
+      "visual_prompt": "Vertical 9:16 heroic low-angle medium shot of Bhagwan Shri Krishna standing gracefully on the gilded chariot against towering sunlit amber clouds, calm knowing smile and radiant golden halo softly illuminating his peacock-feather crown and yellow pitambar silk; dignified divine atmosphere, hyper-realistic cinematic 3D rendering, no text.",
+      "motion_prompt": "The camera tilts upward slightly as golden sunlight beams sweep softly across Bhagwan Shri Krishna while his silk dupatta flutters gently in the dawn wind and his radiant aura softly blooms.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वेदानां सामवेदोऽस्मि देवानामस्मि वासवः। इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना।",
+      "visual_prompt": "Vertical 9:16 dramatic medium two-shot on the chariot amidst glowing sunrise mist, Bhagwan Shri Krishna raising his right hand gracefully in calm blessing and discourse while luminous golden light shafts break through parted clouds behind him, Arjuna gazing up in quiet awe and deep reverence; epic spiritual cinema lighting, hyper-realistic 3D style, no text or captions.",
+      "motion_prompt": "The camera performs a slow confident push-in toward Bhagwan Shri Krishna as shimmering golden rays radiate outward from behind the chariot and delicate particles of light drift upward around them.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": "वेदानां सामवेदोऽस्मि देवानामस्मि वासवः। इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना॥"
+    },
+    {
+      "narration_hi": "अर्थात, वेदों में संगीतमय सामवेद स्वयं श्रीकृष्ण का रूप है।",
+      "visual_prompt": "Vertical 9:16 wide establishing shot of a serene ancient forest ashram beside a calm misty river at sunrise, the Vedic Rishi seated peacefully cross-legged near a softly glowing sacred yajna fire chanting ancient hymns, faint silhouettes of distant hermit huts beneath towering banyan trees, subtle shimmering golden sound-like motes floating in warm sunbeams; sacred tranquil hyper-realistic 3D look, no text.",
+      "motion_prompt": "The camera glides slowly forward above the calm river mist toward the ashram while the yajna flames dance warmly and luminous golden motes drift softly upward through beams of morning light.",
+      "characters": [
+        "vedic_sage"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "देवताओं में देवराज इंद्र की शोभा भी, उन्हीं का रूप है।",
+      "visual_prompt": "Vertical 9:16 epic low-angle hero shot of the celestial court of Svarga floating above luminous ivory-and-gold clouds, carved golden marble pillars glowing behind Devraj Indra seated regally on the majestic white multi-tusked elephant Airavata holding the radiant vajra, warm celestial light cascading through the sky; grand reverent mythological 3D film quality, no text.",
+      "motion_prompt": "The camera cranes smoothly upward past towering golden clouds as celestial light beams sweep gently over Devraj Indra and the white elephant Airavata while soft golden mist drifts across the foreground.",
+      "characters": [
+        "indra"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "इंद्रियों में जो मन है, वह भी उन्हीं की विभूति है।",
+      "visual_prompt": "Vertical 9:16 serene symbolic high-angle close-up of a single luminous pink lotus resting upon mirror-still dark stone temple pool water at twilight, golden concentric light ripples gently radiating outward around the lotus as shimmering starlight reflects on the water surface; peaceful contemplative mood evoking inner stillness and mind, hyper-realistic 3D rendering, no text.",
+      "motion_prompt": "The camera drifts slowly downward and rotates slightly over the still water as delicate golden ripples expand gently outward around the glowing pink lotus petals.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "और सबसे अद्भुत, हर प्राणी में बसती चेतना भी वही हैं।",
+      "visual_prompt": "Vertical 9:16 atmospheric wide shot of a tranquil sacred ancient forest clearing bathed in warm golden dawn light, a gentle spotted deer standing calmly beside blooming wildflowers beneath a sprawling banyan tree while delicate golden sparks of light float softly around dew-covered leaves and tiny white doves gliding across the sunlit canopy; magical reverent hyper-realistic 3D look, no text.",
+      "motion_prompt": "The camera tracks slowly forward through lush green grass and sunbeams while the spotted deer gently raises its head toward the dawn sky and glowing golden sparks rise peacefully among the fluttering birds.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भोर की धूप पड़ते ही, भीतर का मन शांत होकर जागता है।",
+      "visual_prompt": "Vertical 9:16 medium wide shot of the ancient Indian farmer standing quietly amidst swaying green-and-gold grain fields at crisp sunrise, early morning rays illuminating his calm face with eyes gently closed in gratitude, distant earthen village rooftops nestled softly among palm trees in golden mist; timeless warm hyper-realistic 3D style, no modern objects or text.",
+      "motion_prompt": "The camera pushes gently forward with subtle parallax past swaying stalks of grain as warm golden sunlight washes across the farmer's peaceful face and a soft breeze stirs his ochre shoulder cloth.",
+      "characters": [
+        "farmer"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "खेत में किसान हो या उड़ता पक्षी, वही जीवन सब में जगमगाता है।",
+      "visual_prompt": "Vertical 9:16 emotional close-up profile shot of the ancient Indian farmer bowing his head slightly with palms joined in quiet reverence toward the glowing golden horizon, warm morning light tracing the edge of his simple white turban while a flock of white birds rises gracefully through soft golden rays in the background; timeless uplifting hyper-realistic 3D look, no text.",
+      "motion_prompt": "The camera orbits gently around the farmer's peaceful folded hands as radiant sunrise beams flare warmly behind him and white birds glide smoothly upward across the glowing sky.",
+      "characters": [
+        "farmer"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जो हमें जीवित बनाती है, वह चेतना ही भगवान की झलक है।",
+      "visual_prompt": "Vertical 9:16 transcendent emotional close-up of Bhagwan Shri Krishna radiating gentle blue-and-gold celestial luminescence against a serene twilight sky speckled with soft glowing stars and swirling golden dust motes, deep compassionate lotus eyes gazing calmly forward with a subtle divine smile; pure devotional awe, hyper-realistic 3D epic quality, no text.",
+      "motion_prompt": "The camera executes a slow mesmerizing push-in as delicate starlight and golden energy particles drift smoothly outward from behind Bhagwan Shri Krishna and his serene divine halo gently intensifies.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हर जीव की चेतना में ईश्वर देखें। जय श्री कृष्ण। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 majestic pull-back shot of Bhagwan Shri Krishna standing calmly amidst a luminous golden dawn above peaceful forested hills and a shimmering winding river below, serene clouds glowing softly behind his radiant peacock-feather crown while floating marigold petals drift gently across the warm sunlit frame; exalted joyful devotional ending, hyper-realistic 3D film quality, no text.",
+      "motion_prompt": "The camera slowly pulls backward and rises majestically above the sunlit clouds as shimmering golden light cascades gently across the horizon and delicate marigold petals float smoothly through the air.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 8,
+    "summary": "Approved. The script matches श्रीमद्भगवद्गीता 10.22 accurately with a character-for-character verified shloka, preserves complete scriptural and visual dignity, follows canonical iconography for Shri Krishna, Arjuna and Indra, keeps word counts within the short-form limits, and delivers a clear, uplifting final message. Only minor refinements to punctuation, Hindi orthography, phrasing of Indra's vibhuti, Airavata's tusk count, and depicting multiple chanting rishis are suggested."
+  },
+  "topic_id": "gita-10-22",
+  "deity": "gita"
+}

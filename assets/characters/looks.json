@@ -11,9 +11,17 @@
   "made_by": "free",
   "sha256": "39035208f4cf03e3"
  },
+ "farmer": {
+  "made_by": "free",
+  "sha256": "18b4b914b3c1017d"
+ },
  "hanuman": {
   "made_by": "user",
   "sha256": "d6d55e02b9dc5e96"
+ },
+ "indra": {
+  "made_by": "free",
+  "sha256": "fb41de784d0dacc0"
  },
  "krishna": {
   "made_by": "free",
