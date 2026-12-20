@@ -154,7 +154,7 @@ class GeminiLLM(LLM):
         self.role_timeout_ms = {"qa": int(float(g.get("qa_timeout_seconds", 120)) * 1000)}
         # A busy model ("high demand", 5xx, no answer) gets len(busy_waits) + 1 tries with these waits between,
         # then the next (lighter) model. It is not skipped for later calls: every request starts with the best model.
-        self.busy_waits = [float(w) for w in (g.get("busy_waits") or [60, 120])]
+        self.busy_waits = [float(w) for w in (g.get("busy_waits") or [10, 20])]
         self.safety = g.get("safety_threshold", "BLOCK_ONLY_HIGH")
         self._lock = threading.Lock()
         self._last_call: dict[str, float] = {}

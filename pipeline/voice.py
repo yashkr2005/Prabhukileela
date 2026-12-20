@@ -107,7 +107,7 @@ def _gemini(cfg: dict, text: str, out: Path) -> None:
     gap = 60.0 / float(c.get("requests_per_minute", 6) or 60)
     # Same rule as the text models: a busy model (5xx, no answer) gets len(busy_waits) + 1 tries with these waits
     # between, then the next model. Every scene starts again with the first (best) model.
-    busy_waits = [float(w) for w in (c.get("busy_waits") or [60, 120])]
+    busy_waits = [float(w) for w in (c.get("busy_waits") or [10, 20])]
     failures: list[str] = []
     for model in c.get("models") or ["gemini-3.8-flash-tts"]:
         if model in _gemini_dead:

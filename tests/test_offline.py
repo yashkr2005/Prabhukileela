@@ -1103,7 +1103,7 @@ class GeminiVoiceTests(unittest.TestCase):
                     mock.patch("pipeline.voice.time.sleep") as sleep:
                 voice._gemini(cfg, "जय श्री कृष्ण", out)
                 self.assertEqual(calls, ["tts-a", "tts-a", "tts-a", "tts-b"])
-                self.assertEqual([c.args[0] for c in sleep.call_args_list if c.args[0] > 5], [60.0, 120.0])
+                self.assertEqual([c.args[0] for c in sleep.call_args_list if c.args[0] > 5], [10.0, 20.0])
                 voice._gemini(cfg, "राधे राधे", out)  # next scene: the best voice model first again
             self.assertEqual(calls[4:], ["tts-a"])
         finally:
@@ -1179,7 +1179,7 @@ class GeminiTests(unittest.TestCase):
             res = llm.json_call(system="s", content="x", schema=prompts.VISUAL_QA_SCHEMA, what="qa", role="qa")
             self.assertEqual(res, self.GOOD)
             self.assertEqual([m for m, _ in seen], ["q1", "q1", "q1", "q2"])
-            self.assertEqual([c.args[0] for c in sleep.call_args_list], [60.0, 120.0])  # 1 min, then 2 min
+            self.assertEqual([c.args[0] for c in sleep.call_args_list], [10.0, 20.0])  # 10 s, then 20 s
             llm.json_call(system="s", content="y", schema=prompts.VISUAL_QA_SCHEMA, what="qa", role="qa")
         self.assertEqual([m for m, _ in seen][4:], ["q1"])  # busy is not remembered: the best model first again
 
@@ -1190,7 +1190,7 @@ class GeminiTests(unittest.TestCase):
             llm.json_call(system="s", content="x", schema=prompts.VISUAL_QA_SCHEMA, what="qa", role="qa")
             llm.json_call(system="s", content="x", schema=prompts.VISUAL_QA_SCHEMA, what="writer", role="script")
         self.assertEqual([m for m, _ in seen], ["q1", "q1", "m1"])
-        self.assertEqual([c.args[0] for c in sleep.call_args_list], [60.0])
+        self.assertEqual([c.args[0] for c in sleep.call_args_list], [10.0])
         self.assertEqual(self.timeouts, [120.0, 120.0, 300.0])  # a hung check gives up after 2 min, not 10
 
     def test_declined_or_malformed_replies_try_next_model_then_fail(self):

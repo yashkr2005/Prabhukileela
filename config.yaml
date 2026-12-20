@@ -84,7 +84,7 @@ llm:
     # When Google is busy ("high demand", 5xx) or a request gets no answer in time: the same model is tried
     # again after each wait below (3 tries in all), then the next, lighter model. The next request starts
     # with the best model again.
-    busy_waits: [60, 120]               # seconds
+    busy_waits: [10, 20]                # seconds
     safety_threshold: BLOCK_ONLY_HIGH   # so epic battle scenes (Kurukshetra, Lanka) are not blocked
     timeout_seconds: 300                # writing and review: no answer by then counts as a busy try
     qa_timeout_seconds: 120             # picture checks
@@ -167,7 +167,7 @@ voice:
     tempo: 1.08                         # gentle speed-up after synthesis (1.0 = as generated)
     requests_per_minute: 6
     timeout_seconds: 120                # no answer by then counts as a busy try
-    busy_waits: [60, 120]               # busy model: tried again after each wait (3 tries), then the next model
+    busy_waits: [10, 20]                # busy model: tried again after each wait (3 tries), then the next model
   edge:
     voice: hi-IN-MadhurNeural           # male; hi-IN-SwaraNeural is female
     rate: "+16%"
