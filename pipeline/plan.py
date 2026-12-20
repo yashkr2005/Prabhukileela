@@ -3,12 +3,13 @@
 The cron lines in .github/workflows/daily-video.yml must be exactly the keys below; a test checks that they match,
 and that each slot is generated before its delivery starts. Times are UTC (IST = UTC + 5:30).
 
-Each video is generated 1 h 30 min before its time. Its delivery job starts 18 minutes early, because GitHub
+Each video is generated about 1 h 20 min before its time, at 7 minutes past the hour (GitHub delays or drops
+scheduled runs at the busy start of each hour). Its delivery job starts 18 minutes early, because GitHub
 often starts scheduled jobs a few minutes late, and waits until the exact time in config.yaml → schedule.slots.
 If the video is still being made then, the delivery waits for it (same concurrency group) and sends it right after.
 
 Standard library only: the workflow runs it before installing anything.
-    EVENT=schedule SCHEDULE="0 8 * * *" python3 -m pipeline.plan    → generate=true deliver=false slot=1 now=
+    EVENT=schedule SCHEDULE="7 8 * * *" python3 -m pipeline.plan    → generate=true deliver=false slot=1 now=
 """
 from __future__ import annotations
 
@@ -16,9 +17,9 @@ import os
 import sys
 
 GENERATE = {
-    "0 8 * * *": 1,     # 13:30 IST: make video 1 (sent at 15:00 IST)
-    "0 10 * * *": 2,    # 15:30 IST: make video 2 (sent at 17:00 IST)
-    "0 12 * * *": 3,    # 17:30 IST: make video 3 (sent at 19:00 IST)
+    "7 8 * * *": 1,     # 13:37 IST: make video 1 (sent at 15:00 IST)
+    "7 10 * * *": 2,    # 15:37 IST: make video 2 (sent at 17:00 IST)
+    "7 12 * * *": 3,    # 17:37 IST: make video 3 (sent at 19:00 IST)
 }
 DELIVER = {
     "12 9 * * *": 1,    # 14:42 IST: send video 1 at 15:00 IST

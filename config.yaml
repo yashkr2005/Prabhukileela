@@ -10,9 +10,9 @@ channel:
 
 schedule:
   slots:                                # IST time each video is sent to Telegram / WhatsApp
-    1: "15:00"                          # IST delivery time for video 1 (made from 13:30 IST)
-    2: "17:00"                          # IST delivery time for video 2 (made from 15:30 IST)
-    3: "19:00"                          # IST delivery time for video 3 (made from 17:30 IST)
+    1: "15:00"                          # IST delivery time for video 1 (made from 13:37 IST)
+    2: "17:00"                          # IST delivery time for video 2 (made from 15:37 IST)
+    3: "19:00"                          # IST delivery time for video 3 (made from 17:37 IST)
 
 # Which deities to pick on which day (keys are story_bank "deity" values).
 # The traditional weekday associations are kept where they exist.

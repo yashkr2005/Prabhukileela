@@ -5,10 +5,11 @@ name: Daily devotional short
 # a test checks that the two stay the same.
 on:
   schedule:
-    # Make the video (1 h 30 min before it is sent)
-    - cron: "0 8 * * *"     # 13:30 IST: video 1
-    - cron: "0 10 * * *"    # 15:30 IST: video 2
-    - cron: "0 12 * * *"    # 17:30 IST: video 3
+    # Make the video (about 1 h 20 min before it is sent; 7 min past the hour, because GitHub delays or drops
+    # scheduled runs at the busy start of each hour)
+    - cron: "7 8 * * *"     # 13:37 IST: video 1
+    - cron: "7 10 * * *"    # 15:37 IST: video 2
+    - cron: "7 12 * * *"    # 17:37 IST: video 3
     # Send it (starts 18 min early because GitHub can start late, then waits for the exact time; if the video is
     # still being made, this waits for it and sends it right after)
     - cron: "12 9 * * *"    # 14:42 IST: video 1 at 15:00

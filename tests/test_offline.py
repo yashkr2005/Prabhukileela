@@ -899,12 +899,12 @@ class SlotTests(unittest.TestCase):
             self.assertLess(make, send_job, slot)
             self.assertGreaterEqual(at - send_job, 10, slot)    # starts early: GitHub can start a few minutes late
             self.assertLessEqual(at - send_job, 4 * 60, slot)   # wait_until waits at most 4 hours
-            self.assertGreaterEqual(at - make, 90, slot)        # about 30-60 minutes to make a video
+            self.assertGreaterEqual(at - make, 75, slot)        # a video took 37 minutes on GitHub (2026-12-20)
         self.assertEqual([slot_deliver_time(s, CFG) for s in (1, 2, 3)], ["15:00", "17:00", "19:00"])
 
     def test_plan_for_schedules_and_manual_runs(self):
         from pipeline.plan import plan
-        self.assertEqual(plan("schedule", "0 10 * * *"), {"generate": True, "deliver": False, "slot": 2, "now": False})
+        self.assertEqual(plan("schedule", "7 10 * * *"), {"generate": True, "deliver": False, "slot": 2, "now": False})
         self.assertEqual(plan("schedule", "12 13 * * *"), {"generate": False, "deliver": True, "slot": 3, "now": False})
         self.assertEqual(plan("workflow_dispatch", "", "generate-and-send-now", "2"),
                          {"generate": True, "deliver": True, "slot": 2, "now": True})
