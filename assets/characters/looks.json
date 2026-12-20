@@ -1,0 +1,30 @@
+{
+ "arjuna": {
+  "made_by": "free",
+  "sha256": "0b842c27f9de63bd"
+ },
+ "hanuman": {
+  "made_by": "user",
+  "sha256": "d6d55e02b9dc5e96"
+ },
+ "krishna": {
+  "made_by": "free",
+  "sha256": "ceca18708186f6f2"
+ },
+ "lakshmana": {
+  "made_by": "free",
+  "sha256": "63f1c4f5f7534907"
+ },
+ "prahlad": {
+  "made_by": "free",
+  "sha256": "72b4b0af3fa335e7"
+ },
+ "rama": {
+  "made_by": "user",
+  "sha256": "4e51020fdda212a0"
+ },
+ "sushena": {
+  "made_by": "free",
+  "sha256": "fa74970cb2f26e66"
+ }
+}

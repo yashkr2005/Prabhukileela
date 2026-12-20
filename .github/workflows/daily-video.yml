@@ -1,0 +1,253 @@
+name: Daily devotional short
+
+# Three videos a day, sent at 08:00, 14:00 and 20:00 IST (config.yaml → schedule.slots).
+# GitHub cron is in UTC (IST = UTC + 5:30). pipeline/plan.py maps each cron line below to its job and slot;
+# a test checks that the two stay the same.
+on:
+  schedule:
+    # Make the video (about 1 h 50 min before it is sent)
+    - cron: "10 0 * * *"    # 05:40 IST: video 1
+    - cron: "40 6 * * *"    # 12:10 IST: video 2
+    - cron: "40 12 * * *"   # 18:10 IST: video 3
+    # Send it (starts 18 min early because GitHub can start late, then waits for the exact time; if the video is
+    # still being made, this waits for it and sends it right after)
+    - cron: "12 2 * * *"    # 07:42 IST: video 1 at 08:00
+    - cron: "12 8 * * *"    # 13:42 IST: video 2 at 14:00
+    - cron: "12 14 * * *"   # 19:42 IST: video 3 at 20:00
+  workflow_dispatch:
+    inputs:
+      action:
+        description: What to run
+        type: choice
+        options: [generate-and-send-now, generate, deliver-now]
+        default: generate-and-send-now
+      slot:
+        description: "Video slot: 1 (08:00), 2 (14:00) or 3 (20:00)"
+        type: choice
+        options: ["1", "2", "3"]
+        default: "1"
+      topic:
+        description: Optional story_bank id (for example hanuman-bal-surya)
+        required: false
+        default: ""
+      motion:
+        description: Motion for this run
+        type: choice
+        options: [config, kenburns]
+        default: config
+
+permissions:
+  contents: write
+  actions: write      # to delete the oldest saved videos (queue) before saving a new one
+
+concurrency:
+  group: daily-short
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      generate: ${{ steps.plan.outputs.generate }}
+      deliver: ${{ steps.plan.outputs.deliver }}
+      slot: ${{ steps.plan.outputs.slot }}
+      now: ${{ steps.plan.outputs.now }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: pipeline
+
+      - name: Which job and video slot
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          ACTION: ${{ inputs.action }}
+          SLOT_INPUT: ${{ inputs.slot }}
+        run: python3 -m pipeline.plan
+
+  generate:
+    needs: plan
+    if: needs.plan.outputs.generate == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      SLOT: ${{ needs.plan.outputs.slot }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Date in IST
+        id: day
+        run: echo "day=$(TZ=Asia/Kolkata date +%F)" >> "$GITHUB_OUTPUT"
+
+      - name: Restore unfinished work from an earlier attempt today
+        uses: actions/cache/restore@v4
+        with:
+          path: output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}
+          key: work-${{ steps.day.outputs.day }}-slot${{ env.SLOT }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: work-${{ steps.day.outputs.day }}-slot${{ env.SLOT }}-
+
+      - name: Generate video
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID_2: ${{ secrets.CLOUDFLARE_ACCOUNT_ID_2 }}
+          CLOUDFLARE_API_TOKEN_2: ${{ secrets.CLOUDFLARE_API_TOKEN_2 }}
+          CLOUDFLARE_ACCOUNT_ID_3: ${{ secrets.CLOUDFLARE_ACCOUNT_ID_3 }}
+          CLOUDFLARE_API_TOKEN_3: ${{ secrets.CLOUDFLARE_API_TOKEN_3 }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # only if llm.provider is claude
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
+          WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_API_URL: ${{ secrets.TELEGRAM_API_URL }}
+          TOPIC: ${{ inputs.topic }}
+          MOTION: ${{ inputs.motion }}
+        run: |
+          args=(--slot "$SLOT")
+          if [ -n "$TOPIC" ]; then args+=(--topic "$TOPIC"); fi
+          if [ "$MOTION" = "kenburns" ]; then args+=(--kenburns); fi
+          python -m pipeline generate "${args[@]}"
+
+      - name: Keep unfinished work so a re-run resumes without paying twice
+        if: failure() || cancelled()
+        uses: actions/cache/save@v4
+        with:
+          path: output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}
+          key: work-${{ steps.day.outputs.day }}-slot${{ env.SLOT }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Hand the Telegram file to the delivery job
+        if: success() && hashFiles(format('output/{0}/slot{1}/final_telegram.mp4', steps.day.outputs.day, env.SLOT)) != ''
+        uses: actions/cache/save@v4
+        with:
+          path: output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}/final_telegram.mp4
+          key: deliver-${{ steps.day.outputs.day }}-slot${{ env.SLOT }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      # Saved videos work as a queue: before a new one is saved, the oldest are deleted so the newest
+      # github.keep_videos fit in github.storage_mb. Only a backup: it can never stop the delivery.
+      - name: Make room for the new video (the oldest saved videos are deleted first)
+        if: always() && hashFiles(format('output/{0}/slot{1}/final_master.mp4', steps.day.outputs.day, env.SLOT)) != ''
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python -m pipeline.artifact_queue
+          output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}/final_master.mp4
+          output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}/post.txt
+
+      - name: Save the video (download it from the run page)
+        if: always() && hashFiles(format('output/{0}/slot{1}/final_master.mp4', steps.day.outputs.day, env.SLOT)) != ''
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ steps.day.outputs.day }}-slot${{ env.SLOT }}
+          path: |
+            output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}/final_master.mp4
+            output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}/post.txt
+          retention-days: 90
+          overwrite: true
+
+      - name: Save the notes (script, review, log; small)
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: notes-${{ steps.day.outputs.day }}-slot${{ env.SLOT }}
+          path: |
+            output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}/script.json
+            output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}/review_round*.json
+            output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}/manifest.json
+            output/${{ steps.day.outputs.day }}/slot${{ env.SLOT }}/run.log
+          retention-days: 14
+          if-no-files-found: ignore
+          overwrite: true
+
+      - name: Commit state (history, staged delivery, character looks)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state assets/characters
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -q -m "Daily short ${{ steps.day.outputs.day }} video ${SLOT}: generated"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
+
+  deliver:
+    needs: [plan, generate]
+    if: >-
+      always() && needs.plan.outputs.deliver == 'true' &&
+      needs.generate.result != 'failure' && needs.generate.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SLOT: ${{ needs.plan.outputs.slot }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # latest commit, including the generate job's state
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python packages
+        run: pip install requests PyYAML
+
+      - name: Date of the waiting video
+        id: pending
+        run: >-
+          echo "day=$(python -c "from pipeline import state;
+          print((state.load_pending(slot=$SLOT) or {}).get('date', ''))" 2>/dev/null || true)" >> "$GITHUB_OUTPUT"
+
+      - name: Get the Telegram file from the generate job
+        if: steps.pending.outputs.day != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: output/${{ steps.pending.outputs.day }}/slot${{ env.SLOT }}/final_telegram.mp4
+          key: deliver-${{ steps.pending.outputs.day }}-slot${{ env.SLOT }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: deliver-${{ steps.pending.outputs.day }}-slot${{ env.SLOT }}-
+
+      - name: Send to Telegram / WhatsApp
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_API_URL: ${{ secrets.TELEGRAM_API_URL }}
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
+          WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+          NOW: ${{ needs.plan.outputs.now }}
+        run: python -m pipeline deliver --slot "$SLOT" $NOW
+
+      - name: Commit delivery status
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Daily short video ${SLOT}: delivered"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1

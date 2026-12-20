@@ -1,0 +1,10 @@
+google-genai>=3.0,<4        # Gemini (default text model, free tier)
+anthropic>=2.0,<3           # only used when llm.provider is claude
+fal-client>=1.0
+edge-tts>=7.0
+requests>=2.31
+PyYAML>=6.0
+numpy>=1.26
+Pillow>=10.0
+# Optional: a static ffmpeg build if you cannot install ffmpeg system-wide
+# imageio-ffmpeg>=0.5

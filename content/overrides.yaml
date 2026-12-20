@@ -1,0 +1,11 @@
+# Pin a story to a date (IST), for example a festival.
+# The key is the date and the value is a story_bank id, or a full inline topic.
+#
+# "2027-03-06": shiva-neelkanth          # Maha Shivratri (check the panchang for the exact date)
+# "2027-08-25": krishna-janm             # Janmashtami
+# "2027-04-21":
+#   deity: hanuman
+#   title_hi: "हनुमान जयंती विशेष — ..."
+#   source: "..."
+#   tradition: scripture
+{}

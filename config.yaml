@@ -1,0 +1,229 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Daily Hindi devotional 3D short: pipeline settings
+#  Secrets (API keys, WhatsApp token) are NOT kept here; see .env.example
+# ─────────────────────────────────────────────────────────────────────────────
+
+channel:
+  name: "प्रभुलीला"                      # Prabhuleela: used in prompts
+  handle: ""                            # e.g. "@yourchannel"; shown small at the bottom if set
+  cta_hi: "ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।"   # keep it pure Hindi: the reviewer rejects English words like फॉलो
+
+schedule:
+  slots:                                # IST time each video is sent to Telegram / WhatsApp
+    1: "08:00"                          # IST delivery time for video 1
+    2: "14:00"                          # IST delivery time for video 2
+    3: "20:00"                          # IST delivery time for video 3
+
+# Which deities to pick on which day (keys are story_bank "deity" values).
+# The traditional weekday associations are kept where they exist.
+themes:
+  monday:    [shiva, parvati]
+  tuesday:   [hanuman]
+  wednesday: [krishna, gita, ganesha]
+  thursday:  [vishnu, rama]
+  friday:    [devi, parvati, krishna]
+  saturday:  [hanuman, gita]
+  sunday:    [karna, arjuna, gita]
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  target_seconds: 50                    # length of the narration the writer aims for
+  words_per_second: 2.9                 # Hindi narration pace used to size the script
+  min_scenes: 10                        # many short scenes = fast cuts (3-5 s each), like popular story reels
+  max_scenes: 14
+  transition: fade                      # ffmpeg xfade transition (fade, dissolve, fadeblack, smoothup…)
+  transition_seconds: 0.25
+  grade: "eq=contrast=1.05:saturation=1.07"   # light cinematic colour punch ("" to disable)
+  sharpen: "unsharp=5:5:0.65:5:5:0.0"         # crisp detail after scaling ("" to disable)
+  master_crf: 16                        # quality of the HD master (lower = better and larger)
+  whatsapp_max_mb: 15.5                 # WhatsApp video limit is 16 MB
+
+style:
+  preset: realistic3d                   # realistic3d (film-like CGI) | cinematic3d | stylized3d (animated-feature look)
+  presets:
+    realistic3d: >-
+      Hyper-realistic cinematic 3D CGI film still from a big-budget Indian mythological epic, Unreal
+      Engine 5 cinematic render with ray-traced lighting, photoreal skin, fur, hair and fabric textures,
+      intricate real gold jewellery with true reflections, dramatic cinematic lighting with volumetric
+      god-rays and strong rim light, atmospheric haze and glowing embers, deep rich film colour grade,
+      anamorphic lens, shallow depth of field, tack-sharp focus on faces and eyes, 8K detail, ancient
+      Bharat setting, vertical 9:16 composition
+    cinematic3d: >-
+      High-end cinematic 3D animated feature film still, epic Indian mythological film look,
+      physically based rendering, intricately detailed costumes and gold ornaments, divine golden
+      volumetric god-rays, soft rim light, atmospheric haze, rich saturated colours, ancient Bharat
+      setting, shallow depth of field, ultra sharp focus on the characters, vertical 9:16 composition
+    stylized3d: >-
+      Premium stylized 3D animated feature film still, appealing expressive characters with soulful
+      eyes, soft subsurface-scattered skin, warm cinematic lighting, vibrant colours, richly detailed
+      Indian mythological setting, ultra sharp, vertical 9:16 composition
+  avoid: >-
+    text, letters, captions, watermark, logo, signature, modern objects or clothing, extra fingers,
+    extra or missing limbs (canonical multiple arms of Vishnu, Lakshmi, Durga, Ganesha and Brahma are
+    correct), deformed hands, distorted or melted faces, duplicate characters, blurry, low resolution,
+    revealing or immodest clothing, blood, gore, horror, caricature or comic expressions on deities,
+    cartoon, anime, Pixar or Disney style, chibi, toy-like or plastic look, flat shading, low-poly, 2D
+    illustration, painting, soft or out-of-focus faces
+
+llm:
+  provider: gemini                      # gemini (free tier, GEMINI_API_KEY) or claude (paid, ANTHROPIC_API_KEY)
+  writer_effort: high                   # thinking depth: low | medium | high
+  reviewer_effort: high
+  qa_effort: low
+  max_rewrites: 2                       # reviewer → writer revision rounds before trying another topic
+  gemini:
+    # Free-tier models, best first; every request starts with the first one. Each model has its own free daily
+    # quota, so when one runs out (or Google retires a name) the next one is used for the rest of the run.
+    # Current names: https://aistudio.google.com/docs/models
+    script_models: [gemini-helium, gemini-4-hydrogen, gemini-3.8-flash, gemini-3.6-flash]
+    qa_models: [gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-4-hydrogen, gemini-helium]
+    requests_per_minute: 5              # per model; stays under the free per-minute limit
+    rate_limit_retries: 3               # waits on a per-minute limit before moving to the next model
+    # When Google is busy ("high demand", 5xx) or a request gets no answer in time: the same model is tried
+    # again after each wait below (3 tries in all), then the next, lighter model. The next request starts
+    # with the best model again.
+    busy_waits: [60, 120]               # seconds
+    safety_threshold: BLOCK_ONLY_HIGH   # so epic battle scenes (Kurukshetra, Lanka) are not blocked
+    timeout_seconds: 300                # writing and review: no answer by then counts as a busy try
+    qa_timeout_seconds: 120             # picture checks
+  claude:
+    model: claude-opus-5-5
+    fallbacks: true                     # server-side refusal fallback (beta); set false to disable
+
+images:
+  # Nano Banana 3 (Google): top-ranked for image editing with references (Arena, Dec 2026), which keeps
+  # each deity looking the same. Billed by tokens; the real cost is read from fal's reply.
+  # Previous model: fal-ai/nano-banana-pro (+ /edit), price_per_image 0.15, and remove extra_args.
+  model: google/nano-banana-3           # text-to-image
+  edit_model: google/nano-banana-3/edit # used with character reference images
+  resolution: 2K                        # 1K | 2K | 4K
+  price_per_image: 0.12                 # estimate, only used if fal's reply has no cost
+  extra_args:
+    thinking_level: high                # more careful composition and detail
+  # Rule: fal.ai is used whenever FAL_KEY is set and the account has credit. Otherwise (or if credit runs
+  # out part-way) the free route is used: images from Cloudflare Workers AI's free tier and a cinematic
+  # camera move instead of AI animation (no free AI-animation API exists). Needs CLOUDFLARE_ACCOUNT_ID and
+  # CLOUDFLARE_API_TOKEN from a free Cloudflare account. About 60 free images a day at this size.
+  free:
+    model: "@cf/black-forest-labs/flux-2-klein-4b"   # FLUX.2 klein: free tier, up to 4 character references
+    width: 864                          # 9:16; 6 tiles of 512px ≈ 160 of the 10,000 free daily neurons
+    height: 1536
+    max_refs: 4
+    max_prompt_chars: 2000
+    # FLUX reads the start of a prompt most closely: subject first, look stated briefly and positively.
+    prompt_prefix: "Photorealistic cinematic film still from a big-budget live-action Indian mythological epic, vertical 9:16."
+    prompt_suffix: >-
+      Realistic skin, fur, fabric and gold textures, natural anatomy with well-formed hands, dignified and
+      majestic divine presence, epic volumetric lighting with god rays and rim light, rich film colour grade,
+      tack-sharp focus, ultra detailed. No text or lettering anywhere.
+  qa: true                              # AI vision (Gemini or Claude) checks every image for iconography/dignity/defects
+  max_attempts: 3
+  parallel: 4
+  persist_characters: true              # save approved character refs to assets/characters/
+
+motion:
+  mode: ai                              # ai = image-to-video model | kenburns = slow zoom/pan on stills (cheapest)
+  # Kling 4.0: 1080p, ranked #3 of 52 image-to-video models (Arena, Dec 2026), any length 3-30 s.
+  # Cheaper (about half the price, clearly lower ranked): model fal-ai/kling-video/v3/pro/image-to-video,
+  #   duration_as_string: true, price_per_second: 0.112, extra_args {generate_audio: false, negative_prompt: ...}
+  model: kling/v4/image-to-video
+  image_arg: start_image_url
+  durations: [3, 4, 5, 6, 7, 8, 9, 10]  # clip lengths to request (whole seconds)
+  duration_as_string: false
+  max_slowdown: 1.1                     # a clip may be slowed this much to fill a scene before asking for a longer one
+  max_speedup: 1.2                      # longer clips are played slightly faster (livelier motion)
+  max_ai_scenes: 14                     # scenes beyond this use a zoom/pan on the still (cost control, e.g. 6)
+  price_per_second: 0.235               # Kling 4.0 at 1080p
+  extra_args:
+    resolution: 1080p
+    hdr: false                          # standard (SDR) video for WhatsApp, YouTube and Instagram
+  frame_qa: true                        # check sampled frames; bad clips fall back to Ken Burns
+  parallel: 4
+  timeout_seconds: 1500
+
+voice:
+  # Tried in order; the first one that has a key and works voices the whole video:
+  #   elevenlabs (paid, best: ELEVENLABS_API_KEY + ELEVENLABS_VOICE_ID)
+  #   gemini (free on your GEMINI_API_KEY, natural and expressive)
+  #   edge (free Microsoft voice, no key)
+  providers: [elevenlabs, gemini, edge]
+  scene_gap_seconds: 0.08
+  elevenlabs:
+    model_id: eleven_multilingual_v2    # or eleven_v3
+    output_format: mp3_44100_128
+    stability: 0.45
+    similarity_boost: 0.8
+    style: 0.3
+    speed: 1.12                         # 0.7–1.2; higher = faster narration
+    language_code: null                 # set "hi" only for models that accept it
+  gemini:
+    models: [gemini-3.8-flash-tts, gemini-3.8-flash-lite-tts]
+    voice: Charon                       # deep male narrator; other male voices: Orus, Alnilam, Algenib, Sadaltager
+    style: >-
+      A respected Hindi kathavachak narrating a sacred story to a family: deep, warm and reverent,
+      with gripping energy and gentle suspense, at a brisk, lively pace.
+    tempo: 1.08                         # gentle speed-up after synthesis (1.0 = as generated)
+    requests_per_minute: 6
+    timeout_seconds: 120                # no answer by then counts as a busy try
+    busy_waits: [60, 120]               # busy model: tried again after each wait (3 tries), then the next model
+  edge:
+    voice: hi-IN-MadhurNeural           # male; hi-IN-SwaraNeural is female
+    rate: "+16%"
+    pitch: "-2Hz"
+
+music:
+  source: auto                          # auto | folder | fal | synth | none
+  fal_model: fal-ai/lyria2
+  # One prompt per script mood (the writer picks the mood). All instrumental, no vocals.
+  prompts:
+    epic: >-
+      Epic cinematic Indian mythological trailer score, driving dhol and taiko percussion at 105 BPM,
+      powerful shehnai and bansuri motifs, deep brass hits, wordless choir pads, rising strings
+      ostinato, building intensity, no vocals, no lyrics
+    devotional: >-
+      Uplifting cinematic Indian devotional score at 95 BPM, steady tabla and dholak groove, bansuri
+      melody, santoor, warm strings and soft choir pads, hopeful and powerful, no lyrics
+    emotional: >-
+      Emotional cinematic Indian score at 80 BPM, sarangi and bansuri melody, soft heartbeat
+      percussion, swelling strings and piano, moving and heartfelt, no lyrics
+    joyful: >-
+      Joyful festive Indian instrumental at 110 BPM, bright dholak and manjira rhythm, playful
+      bansuri, santoor sparkles, celebratory and light, no lyrics
+    peaceful: >-
+      Serene Indian devotional instrumental at 75 BPM, bansuri over tanpura drone, gentle tabla
+      pulse, santoor and warm pads, calm but flowing, no lyrics
+    mystical: >-
+      Mystical cinematic Indian score at 90 BPM, deep drone, frame drum pulse, conch-like swells,
+      bansuri and ethereal choir pads, sense of the divine, no lyrics
+  volume: 0.28                          # music level under narration (0–1)
+  duck: 0.55                            # how much the music dips while the narrator speaks (0–1)
+
+captions:
+  font_file: assets/fonts/Mukta-ExtraBold.ttf
+  font_name: Mukta ExtraBold
+  size: 96
+  max_words: 3                          # words per caption chunk (fewer = punchier)
+  margin_bottom: 560                    # px from bottom (keeps clear of the Reels/Shorts UI)
+  color: "FFFFFF"
+  highlight_color: "FFD54A"             # hook title and shloka colour
+  outline: 6
+  hook_title: true                      # big title for the first ~3 seconds
+
+github:                                 # backup copy of each video on its GitHub run page
+  keep_videos: 5                        # a queue: the newest 5 are kept, the oldest is deleted first
+  storage_mb: 400                       # stay under a free private repo's 500 MB storage
+
+telegram:                               # bot from @BotFather; secrets TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID
+  send_as: document                     # document = the exact file, full quality; video = plays in the chat
+  max_upload_mb: 50                     # Bot API limit; 2000 with your own Local Bot API server (TELEGRAM_API_URL)
+
+whatsapp:
+  graph_version: v23.0
+  template_name: daily_katha_video
+  template_language: hi
+  # Values for the template body variables {{1}}, {{2}}, … in order.
+  # Choices: title | youtube_title | caption | hashtags | source | hd_url | date
+  body_params: [youtube_title, caption, hd_url]
+  hd_link: true                         # upload the HD master to fal storage (7 days) and send the link

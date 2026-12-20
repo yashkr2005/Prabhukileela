@@ -1,0 +1,24 @@
+# Secrets: only the empty example file is published
+.env
+.env.*
+!.env.example
+
+# Made on every run
+output/
+*.log
+x264pass*
+
+# Local tools
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.DS_Store
+
+# Pictures dropped in the main folder (the pipeline doesn't use them; character pictures go in assets/characters)
+/*.jpg
+/*.jpeg
+/*.png
+/*.webp
+/*.avif

@@ -1,0 +1,5 @@
+# Text substitutions applied ONLY to the voice-over (captions keep the original).
+# Use these when the TTS voice mispronounces a word. Example:
+#   "श्रीकृष्ण": "श्री कृष्ण"
+"श्रीकृष्ण": "श्री कृष्ण"
+"श्रीराम": "श्री राम"

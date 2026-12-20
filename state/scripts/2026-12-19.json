@@ -1,0 +1,175 @@
+{
+  "title_hi": "संजीवनी पर्वत उठा लाए हनुमान जी",
+  "youtube_title": "संजीवनी पर्वत उठा लाए हनुमान जी | Hanuman Ji #shorts",
+  "youtube_description": "जब लंका युद्ध में लक्ष्मण जी अचेत हो गए, तब वैद्य सुषेण के कहने पर शीघ्र औषधि लाने निकले हनुमान जी पूरा पर्वत ही उठा लाए। जानिए सच्ची भक्ति और निष्ठा की यह अमर कथा। स्रोत: वाल्मीकि रामायण — युद्ध कांड (सर्ग 101)।",
+  "instagram_caption": "जब संजीवनी बूटी पहचानने में कठिनाई आई, तो हनुमान जी पूरा औषधि पर्वत ही उठा लाए। सच्ची भक्ति और अडिग निष्ठा के आगे हर संकट छोटा पड़ जाता है। स्रोत: वाल्मीकि रामायण — युद्ध कांड (सर्ग 101)",
+  "hashtags": [
+    "HanumanJi",
+    "हनुमानजी",
+    "Sanjeevani",
+    "संजीवनी",
+    "Ramayana",
+    "रामायण",
+    "JaiShriRam",
+    "जयश्रीराम",
+    "Bajrangbali",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "Shorts"
+  ],
+  "source_citation": "वाल्मीकि रामायण — युद्ध कांड (सर्ग 101)",
+  "music_mood": "epic",
+  "characters": [
+    {
+      "id": "hanuman",
+      "name": "हनुमान जी",
+      "description": "Lord Hanuman, the divine vanara deity: powerful heroic muscular build covered in short golden-orange fur, a noble, wise and devoted vanara face with a gentle simian muzzle and golden-orange fur on the face, kind luminous eyes and a calm smile, long tail curving gracefully behind him, ornate golden mukut crown and golden earrings, golden armlets, bracelets and necklaces, white sacred thread (janeu) across the chest, saffron-red dhoti with golden borders and a flowing saffron sash, holding a heavy ornate golden gada (mace); radiant divine aura. Majestic and devotional, never comical."
+    },
+    {
+      "id": "rama",
+      "name": "प्रभु श्रीराम",
+      "description": "Lord Shri Rama: serene, compassionate young prince with dusky blue-green (shyam) complexion, lotus-like eyes, gentle smile, vertical tilak on forehead, tall golden jewelled mukut, pearl and gold necklaces, yellow silk pitambar dhoti and angavastra, quiver of arrows on his back, holding the great bow Kodanda; calm and majestic."
+    },
+    {
+      "id": "lakshmana",
+      "name": "लक्ष्मण जी",
+      "description": "Lakshmana: young warrior prince with fair complexion, alert devoted eyes, golden mukut, saffron and gold attire, quiver on back and bow in hand; loyal and vigilant."
+    },
+    {
+      "id": "sushena",
+      "name": "वैद्य सुषेण",
+      "description": "Sushena: wise, elderly vanara royal physician in his twilight years, short silver-grey fur on face and body, a dignified gentle vanara face with a gentle simian muzzle, silver-grey hair and short beard, tail visible behind him, calm compassionate eyes, wearing a simple white and saffron dhoti with a pale cloth sash, rudraksha and small golden ornaments, holding a small brass bowl and ancient medicinal pouch; calm and scholarly demeanor."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "जब बूटी न पहचान सके, तो हनुमान जी पूरा पर्वत उठा लाए।",
+      "visual_prompt": "Epic low-angle establishing shot in a 9:16 vertical frame of Hanuman soaring powerfully across a vast sunlit blue sky filled with dramatic billowing clouds, carrying an enormous uprooted snow-capped Himalayan peak lifted effortlessly on his raised palm, radiant emerald and golden aura shimmering softly from sacred medicinal herbs on the mountain, majestic mythic daytime atmosphere, crisp golden sunbeams rim lighting.",
+      "motion_prompt": "Dynamic crane-up tracking shot sweeping past rushing white clouds as Hanuman flies steadily forward with a straight heroic posture, his saffron sash and tail streaming behind him while radiant golden light blooms from the sunlit mountain peak.",
+      "characters": [
+        "hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "लंका युद्ध के दौरान, लक्ष्मण जी रणभूमि में अचेत हो गए।",
+      "visual_prompt": "Wide somber daytime shot at the quiet edge of the ancient Lanka camp under an overcast warm golden sky, sunlit dust motes floating over rugged stone hills. Lakshmana rests peacefully unconscious with closed eyes and an unharmed serene face on a royal woven cloth draped over a raised stone ledge, while Rama kneels beside him holding his hand with deep brotherly concern, no injuries visible, reverent quiet mood.",
+      "motion_prompt": "Slow emotional push-in toward Rama and the resting Lakshmana as warm breezes stir their silk garments, golden dust drifts slowly through diffused shafts of sunlight, and distant banners flutter gently.",
+      "characters": [
+        "lakshmana",
+        "rama"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अपने प्रिय अनुज को देख, प्रभु श्रीराम व्याकुल हो उठे।",
+      "visual_prompt": "Emotional medium close-up of Rama kneeling in the ancient open-air camp of Lanka during somber afternoon light, looking downward with glistening lotus eyes full of sorrow and deep compassion, diffused warm sunlight illuminating his serene face and tall golden mukut, soft breeze tracing his yellow angavastra, shadowed palms and distant sunlit hills behind him.",
+      "motion_prompt": "Subtle dolly-in toward Rama's expressive face as warm afternoon sunlight shimmers softly across his crown and necklaces, and the gentle wind moves his silk shoulder cloth.",
+      "characters": [
+        "rama"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वैद्य सुषेण बोले, हिमालय से शीघ्र ही दिव्य औषधि लानी होगी।",
+      "visual_prompt": "Medium three-shot inside the sunlit ancient stone camp of Lanka under vast dramatic clouds. Sushena stands respectfully with a calm urgent expression raising one hand toward the distant northern horizon as he speaks, Rama listens intently with solemn hope beside him, and Hanuman stands tall with hands folded in steadfast devotion, pale rocky cliffs and warm daylight framing the scene.",
+      "motion_prompt": "Smooth slow orbit across Sushena, Rama, and Hanuman as Sushena gestures decisively toward the bright northern sky, Hanuman nods in firm resolve, and wind sweeps dust across the sunlit ground.",
+      "characters": [
+        "sushena",
+        "rama",
+        "hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हनुमान जी ने प्रणाम किया, और तुरंत आकाश में उड़ चले।",
+      "visual_prompt": "Heroic low-angle medium shot of Hanuman standing atop a high sunlit rocky ridge in Lanka beneath soaring golden clouds, bowing gracefully with palms pressed together in devotion before looking resolutely toward the bright sky, warm saffron divine aura glowing behind him, strong daytime wind sweeping his garments.",
+      "motion_prompt": "Confident push-in tilting upward as Hanuman raises his gaze toward the vast blue sky, his saffron sash whips dramatically in the surging wind, and tiny golden energy particles spiral upward around him.",
+      "characters": [
+        "hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वायु वेग से वे, उत्तर दिशा की ओर उड़ चले।",
+      "visual_prompt": "Sweeping wide vertical shot from slightly behind and below as Hanuman streaks swiftly high across the vast sunlit sky above the sparkling turquoise ocean and forested green ridges of ancient Bharat, glowing golden trails of air curling behind his straight outstretched flying form as bright white clouds part along his path.",
+      "motion_prompt": "Fast tracking shot racing alongside Hanuman as sunlit clouds rush sharply past the frame, his tail and ornaments trail straight in the wind, and sunlight glitters brightly across the ocean far below.",
+      "characters": [
+        "hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "क्षण भर में वे, हिमालय के औषधि पर्वत पर पहुँच गए।",
+      "visual_prompt": "Majestic wide establishing shot of towering snow-covered Himalayan mountain peaks under a brilliant cerulean sky bathed in crisp afternoon daylight, one ancient lush wooded peak softly glowing with faint emerald and golden luminescence from countless divine herbs nestled along misty cliffs and sunlit waterfalls.",
+      "motion_prompt": "Sweeping aerial push-in gliding smoothly over sunlit misty mountain valleys toward the softly glowing peak as pale clouds drift briskly past and faint shimmering spores rise in the clear mountain air.",
+      "characters": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर अनेक औषधियाँ देख, वे सही बूटी पहचान न सके।",
+      "visual_prompt": "Medium shot of Hanuman standing on a mossy stone ledge of the sacred Himalayan mountainside in cool bright daylight, surrounded by dense lush herbs glowing softly in golden and emerald light, his brow gently furrowed in deep focused urgency as he searches across the shimmering slope, sunlit icy peaks and drifting clouds behind him.",
+      "motion_prompt": "Slow parallax dolly moving right past glowing leaves and curling white mist as Hanuman turns his head attentively across the mountainside, crisp mountain wind ruffling his sash and surrounding foliage.",
+      "characters": [
+        "hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तनिक भी देर न कर, उन्होंने पूरा पर्वत ही उठा लिया।",
+      "visual_prompt": "Awe-inspiring low-angle hero shot of Hanuman beneath a bright dramatic sunlit sky with billowing white clouds parting outward, his muscular golden-saffron figure shining with divine strength as he holds aloft a gigantic uprooted Himalayan mountain peak glowing with bright emerald and gold herbs, blazing afternoon sunbeams radiating behind him.",
+      "motion_prompt": "Dramatic crane-down pulling slightly back to reveal the immense height of the sunlit peak balanced high on Hanuman's palm as billowing clouds burst outward, pebbles cascade downward, and a blazing golden aura blooms around him.",
+      "characters": [
+        "hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "विशाल पर्वत थामे वे, तुरंत लंका लौट आए।",
+      "visual_prompt": "Dramatic wide vertical shot in radiant warm golden afternoon daylight, Hanuman descending swiftly through parted white-gold clouds toward the distant sunlit forested shore of ancient Lanka while carrying the luminous sacred mountain peak overhead, turquoise waves shimmering brightly below.",
+      "motion_prompt": "Sweeping downward tracking shot racing ahead of Hanuman as golden-lit clouds whip upward past the lens, distant hills brighten in warm sunlight, and sparkling green-gold motes trail behind the mountain peak.",
+      "characters": [
+        "hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दिव्य औषधि की सुगंध मिलते ही, लक्ष्मण जी उठ बैठे।",
+      "visual_prompt": "Warm hopeful medium shot bathed in bright golden late-afternoon sunlight inside the ancient camp of Lanka. Sushena kneels respectfully holding a softly glowing emerald-gold herb near Lakshmana, who sits up calmly on the raised woven-draped stone ledge with refreshed serene eyes and a grateful smile, while Rama looks on filled with relief and joy.",
+      "motion_prompt": "Gentle upward push-in illuminating the three figures as warm golden sunbeams sweep across the camp, faint shimmering light particles rise from the sacred herb, and Lakshmana turns slowly toward Rama with a peaceful breath.",
+      "characters": [
+        "lakshmana",
+        "sushena",
+        "rama"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "प्रभु श्रीराम ने लक्ष्मण जी को गले लगाया, और हनुमान जी का आभार माना।",
+      "visual_prompt": "Heartwarming medium three-shot bathed in radiant golden afternoon sunlight in the peaceful camp of Lanka. Rama joyfully and gratefully embraces his recovered brother Lakshmana with dignified affection, while Hanuman stands respectfully beside them with palms pressed together and head bowed humbly in pure selfless bhakti, shimmering golden dust motes floating through the warm sunbeams.",
+      "motion_prompt": "Slow reverent orbit around Rama, Lakshmana, and Hanuman as warm golden sunbeams sweep gently across them from behind, soft afternoon breezes sway their silk garments, and glowing light particles drift peacefully upward.",
+      "characters": [
+        "rama",
+        "lakshmana",
+        "hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सच्ची भक्ति हर संकट टालती है। जय बजरंगबली, जय श्री राम। ऐसी ही पावन कथाओं के लिए हमसे जुड़ें।",
+      "visual_prompt": "Serene symbolic 9:16 vertical cutaway bathed in radiant golden afternoon light: a glowing antique brass oil diya beside a fresh sprig of shimmering emerald-gold sacred herbs resting on an elevated carved stone pedestal in an ancient open sanctuary, distant misty silhouettes of soaring Himalayan peaks rising beneath bright golden clouds and streaming divine sunbeams, calm devotional atmosphere.",
+      "motion_prompt": "Slow peaceful crane-up past the glowing diya flame as warm breeze gently sways the sacred herb leaves, shimmering golden petals drift across the sunlit mist, and radiant sunbeams fan softly over the distant Himalayan peaks.",
+      "characters": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 8,
+    "summary": "Approved. The draft is faithful to Valmiki Ramayana Yuddha Kanda (Sarga 101), avoids blending Ramcharitmanas episodes, uses no invented verses or quotes, strictly follows the note to portray Lakshmana as peacefully unconscious rather than injured, and maintains spotless dignity, honorifics, and canonical iconography throughout. There are no critical or major issues; address the minor word-count adjustment in Scene 10, repetitive phrasing in Scenes 5-6, TTS comma placement, and gentle motion-prompt wording before final rendering."
+  },
+  "topic_id": "hanuman-sanjeevani",
+  "deity": "hanuman"
+}

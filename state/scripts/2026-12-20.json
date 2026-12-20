@@ -1,0 +1,166 @@
+{
+  "title_hi": "हर कण में बसते हैं श्रीकृष्ण",
+  "youtube_title": "जो मुझे सबमें देखता है, मैं उससे दूर नहीं | गीता 6.30 #shorts",
+  "youtube_description": "कुरुक्षेत्र की पावन भूमि पर भगवान श्रीकृष्ण ने अर्जुन को सिखाया कि जो भक्त उन्हें हर जगह और सबको उनमें देखता है, वह कभी प्रभु से दूर नहीं होता। भक्त प्रह्लाद की अटूट श्रद्धा से लेकर हर जीव की सेवा तक, यह श्लोक हर मन को शांति और दिव्य दृष्टि देता है। स्रोत: श्रीमद्भगवद्गीता — अध्याय 6, श्लोक 30।",
+  "instagram_caption": "हम प्रभु को दूर ढूँढते हैं, पर श्रीकृष्ण कहते हैं कि जो मुझे सबमें और सबको मुझमें देखता है, मैं उससे कभी ओझल नहीं होता। हर जीव में ईश्वर का दर्शन और निस्वार्थ सेवा ही सच्ची भक्ति है। स्रोत: श्रीमद्भगवद्गीता — अध्याय 6, श्लोक 30",
+  "hashtags": [
+    "BhagavadGita",
+    "ShriKrishna",
+    "भगवद्गीता",
+    "श्रीकृष्ण",
+    "GeetaUpdesh",
+    "SanatanDharma",
+    "Bhakti",
+    "BhaktPrahlad",
+    "KrishnaUpdesh",
+    "GitaShloka",
+    "HindiKahani",
+    "Shorts",
+    "Reels"
+  ],
+  "source_citation": "श्रीमद्भगवद्गीता — अध्याय 6, श्लोक 30",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "भगवान श्रीकृष्ण",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, peacock feather set in a golden mukut, tilak on forehead, yellow silk pitambar dhoti and dupatta, vaijayanti flower garland, golden ornaments, a bansuri (flute) in hand or tucked at the waist; radiant serene aura."
+    },
+    {
+      "id": "arjuna",
+      "name": "अर्जुन",
+      "description": "Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, focused determined eyes, golden mukut, polished golden armour over white and gold attire, holding the mighty bow Gandiva, quiver of arrows on his back."
+    },
+    {
+      "id": "prahlad",
+      "name": "भक्त प्रह्लाद",
+      "description": "Bhakt Prahlad: serene boy of about 8, fair complexion, peaceful devoted face with folded hands, tilak on forehead, simple yellow dhoti and tulsi mala."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "हम प्रभु को दूर ढूँढते हैं, पर वे यहीं हैं।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D wide establishing shot at dusk on a quiet ancient stone temple terrace overlooking misty Himalayan hills. Seen from behind in serene silhouette, a humble ancient devotee in a simple white cotton dhoti sits quietly beside a flickering clay diya, gazing up at the vast twilight sky filled with soft golden clouds. No text, no modern objects.",
+      "motion_prompt": "Slow crane up rising behind the seated devotee toward the glowing twilight clouds while the diya flame flickers warmly and gentle mist drifts across the mountain valley.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भगवान श्रीकृष्ण कहते हैं, सच्चे भक्त से वे कभी दूर नहीं होते।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D radiant medium close-up of Bhagwan Shri Krishna bathed in warm golden sunrise light. His gentle knowing smile, calm lotus-shaped eyes, and the gleaming peacock feather in his mukut shine brightly against softly drifting golden dust motes and a serene glowing aura.",
+      "motion_prompt": "Gentle smooth push-in toward Shri Krishna as golden sunbeams sweep softly across his face and fine luminous particles drift through the air while his dupatta stirs lightly in the breeze.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कुरुक्षेत्र में ध्यान योग समझाते समय, श्रीकृष्ण ने अर्जुन को यह ज्ञान दिया।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D low-angle wide shot of the ornate golden chariot on the dusty plains of Kurukshetra at dawn. Bhagwan Shri Krishna sits at the front turning calmly toward Arjuna, who sits beside him holding his bow Gandiva with a deeply attentive and respectful expression. Distant war banners flutter beneath glowing amber clouds.",
+      "motion_prompt": "Sweeping dolly parallax around the golden chariot as distant silk banners and golden dust clouds rush steadily across the dawn horizon and Shri Krishna turns his head serenely toward Arjuna.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "श्रीमद्भगवद्गीता के छठे अध्याय का यह श्लोक हर मन को शांति देता है।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D heroic medium shot of Bhagwan Shri Krishna standing calmly beside the chariot on Kurukshetra, one hand gently raised in a serene teaching gesture. Dramatic shafts of golden morning sunlight pierce through parting clouds behind him, framing his radiant halo and compassionate expression.",
+      "motion_prompt": "Confident slow tilt up and push-in on Shri Krishna as his yellow silk dupatta billows gracefully in the wind and warm sunbeams burst outward through the rolling clouds behind him.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति। तस्याहं न प्रणश्यामि स च मे न प्रणश्यति।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D majestic cosmic wide shot of Bhagwan Shri Krishna floating gracefully amidst an expansive celestial sky of deep indigo and radiant gold. Faint glowing constellations and swirling nebulae encircle him while soft golden lotus petals drift across the frame and a brilliant divine halo radiates outward.",
+      "motion_prompt": "Slow majestic orbit around Shri Krishna as luminous golden aura waves expand continuously into the cosmos, lotus petals drift past the lens, and swirling starlight shimmers behind his crown.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति। तस्याहं न प्रणश्यामि स च मे न प्रणश्यति॥"
+    },
+    {
+      "narration_hi": "अर्थात, जो मुझे हर जगह और सबको मुझमें देखता है।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D sweeping landscape shot at golden sunrise over a crystal-clear sacred river curving through lush ancient banyan trees and misty green hills. A subtle, ethereal golden reflection of Bhagwan Shri Krishna shimmers peacefully across the sunlit water surface and glowing mist above the river.",
+      "motion_prompt": "Smooth gliding tracking shot moving forward over the sparkling river surface as warm golden light ripples across the water, mist drifts through the banyan canopy, and Shri Krishna's radiant reflection glows gently.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "मैं उससे कभी ओझल नहीं होता, वह भी मुझसे दूर नहीं।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D emotional medium two-shot on the quiet golden plains of Kurukshetra. Arjuna gazes at Bhagwan Shri Krishna with awe, peace, and quiet devotion, his bow resting calmly at his side as warm golden sunrise embraces both figures against soft atmospheric light.",
+      "motion_prompt": "Gentle intimate dolly-in toward Arjuna and Shri Krishna as warm golden light brightens around them and soft morning breeze moves their silk garments and ornaments.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पेड़, नदी, पशु और हर जीव में वही दिव्य छवि है।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D serene sunlit meadow scene beside a calm river under an ancient flowering kadamba tree. A peaceful white cow stands calmly near the flowering riverbank as luminous golden sunbeams stream diagonally through the dense leaves, bathing the tree, water, and gentle animal in a radiant divine glow.",
+      "motion_prompt": "Slow parallax pan across the sunlit riverbank under the flowering kadamba tree as golden blossoms fall gently through glowing sunbeams, the river shimmers steadily, and the white cow raises its head calmly.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भक्त प्रह्लाद ने तो अटूट श्रद्धा से खंभे में भी प्रभु देखे।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D dramatic low-angle interior shot inside a monumental ancient stone-and-gold royal hall lit by warm wall torches. Young Bhakt Prahlad stands serenely with closed eyes and folded hands facing a towering carved stone pillar, from whose subtle seams a brilliant warm golden divine light radiates peacefully onto his fearless face. No violence, no weapons, no blood.",
+      "motion_prompt": "Dynamic slow push-in toward young Prahlad and the massive stone pillar as blazing golden light rays pulse outward from within the pillar, illuminating floating dust motes and torch flames flickering softly.",
+      "characters": [
+        "prahlad"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हर निस्वार्थ सेवा, हर दयालु मनुष्य में ही सच्ची भक्ति है।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D warm emotional medium shot inside an ancient Indian village courtyard at golden hour. A humble elderly village woman in a modest faded cotton saree draped respectfully over her head and shoulders gently offers a brass bowl of cool water to a weary barefoot traveller resting beneath a neem tree. Warm sunlit dust glows around their compassionate faces. No text, no modern objects.",
+      "motion_prompt": "Slow gentle tracking movement curving past the neem leaves as golden afternoon light glints off the brass bowl, warm dust drifts across the courtyard, and the traveller bows his head slightly in gratitude.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भीतर की दिव्य दृष्टि खुले, तो हर कण में श्रीकृष्ण हैं।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D dreamlike close-up cutaway of a tranquil lotus pond at dawn. Floating pink lotuses rest on glass-still water that mirrors the warm golden sky where a soft, serene, radiant image of Bhagwan Shri Krishna shines peacefully among glowing clouds and drifting golden light particles.",
+      "motion_prompt": "Gentle crane down toward the mirror-like lotus pond as concentric ripples spread slowly around a blooming pink lotus and luminous golden particles drift upward toward Shri Krishna's glowing sky reflection.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सब में प्रभु देखें, हर पल साथ पाएँ। जय श्री कृष्ण। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D grand closing hero shot of Bhagwan Shri Krishna standing serenely on a lush sunlit hilltop overlooking a winding sacred river, ancient forests, and a distant village bathed in golden sunset. He smiles gently with one hand raised in blessing, surrounded by radiant divine rays breaking across the glowing sky.",
+      "motion_prompt": "Majestic slow pull-back and slight rise from Shri Krishna raising his hand in blessing, revealing the sweeping sunlit valley below as golden light rays fan across the sky and his garments billow gracefully.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 9,
+    "summary": "Approved for publication. The script faithfully presents Shrimad Bhagavad Gita 6.30 with an exact, character-for-character Sanskrit shloka, accurate context and example of Bhakt Prahlad, exemplary visual and verbal dignity (including a completely non-violent Prahlad pillar scene), clean TTS-friendly Hindi within all word-count limits, and a strong devotional hook and closing CTA. Only minor visual continuity, orthography, and polish suggestions remain."
+  },
+  "topic_id": "gita-6-30",
+  "deity": "gita"
+}

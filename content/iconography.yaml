@@ -1,0 +1,219 @@
+# Canonical look of recurring characters (English, for the image model).
+# The writer reuses these ids, and every scene uses the same reference image
+# (assets/characters/<id>.jpg, created on first use) so a deity looks the same
+# in every scene and on every day.
+# To change a look: edit the description and delete assets/characters/<id>.jpg,
+# or drop in your own picture with that name (any case; JPG, PNG, WebP or AVIF) and
+# make the description match it. Pictures you place are never replaced.
+
+hanuman:
+  name: Hanuman ji
+  # Matches assets/characters/hanuman.jpg (picture chosen by the user).
+  description: >-
+    Lord Hanuman, the divine vanara deity: towering, powerfully muscular heroic build with tawny-brown
+    skin and fine short fur, a noble vanara face with a gentle simian muzzle and deep, intense eyes,
+    dark brown beard and long dark hair falling to the shoulders, white-and-red vertical tilak on
+    the forehead, tall ornate golden mukut crown with a turquoise jewel and a golden halo ring behind
+    his head, round golden earrings, a garland of white and red flowers with golden necklaces, golden
+    armlets and wide golden bracelets, a red sash across the shoulder, an ornate golden belt with a
+    round medallion over a teal-blue dhoti with a red waist cloth and red-and-gold borders, long tail,
+    a massive ornate golden gada (mace) resting on his shoulder; radiant divine aura. Majestic and
+    devotional, never comical.
+
+bal_hanuman:
+  name: Bal Hanuman
+  description: >-
+    Child Hanuman (about 5 years old): small vanara child covered in soft golden-orange fur, round
+    joyful vanara face with a gentle simian muzzle and big bright eyes, small tail, tiny golden necklace and
+    bracelets, little saffron dhoti, small golden crown band; full of energy, innocent and divine.
+
+rama:
+  name: Prabhu Shri Rama
+  # Matches assets/characters/rama.jpg (picture chosen by the user).
+  description: >-
+    Lord Shri Rama: serene, resolute young prince with sky-blue (shyam) complexion, lotus-like eyes,
+    calm composed expression, white-and-red tilak on the forehead, long wavy black hair, ornate
+    silver-and-gold mukut crown with a fan-shaped crest, golden earrings, layered golden necklaces,
+    golden armlets and bracelets, saffron-orange and gold dhoti with an ornate golden waistband and a
+    flowing saffron angavastra, a quiver of golden arrows on his back, holding the great golden bow
+    Kodanda; calm, divine and majestic.
+
+sita:
+  name: Mata Sita
+  description: >-
+    Mata Sita: graceful, serene young queen with fair complexion, kind gentle eyes, red bindi and
+    sindoor, long braided black hair, modest red silk saree with gold border draped traditionally over
+    both shoulders and head, elegant gold jewellery; an aura of purity and devotion.
+
+lakshmana:
+  name: Lakshmana ji
+  description: >-
+    Lakshmana: young warrior prince with fair complexion, alert devoted eyes, golden mukut, saffron
+    and gold attire, quiver on back and bow in hand; loyal and vigilant.
+
+krishna:
+  name: Bhagwan Shri Krishna
+  description: >-
+    Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes,
+    gentle knowing smile, peacock feather set in a golden mukut, tilak on forehead, yellow silk
+    pitambar dhoti and dupatta, vaijayanti flower garland, golden ornaments, a bansuri (flute) in hand
+    or tucked at the waist; radiant serene aura.
+
+bal_krishna:
+  name: Bal Krishna (Kanha)
+  description: >-
+    Child Krishna (about 4 years old): chubby, adorable, deep blue complexion, big lotus eyes,
+    mischievous smile, a peacock feather tied in his curly hair, small golden ornaments and anklets,
+    yellow dhoti, a tiny flute; divine and endearing.
+
+yashoda:
+  name: Maiya Yashoda
+  description: >-
+    Mother Yashoda: warm, loving village queen of Gokul in her thirties, wheatish complexion, gentle
+    motherly face, simple elegant saree in yellow and red with modest gold jewellery, hair in a bun.
+
+arjuna:
+  name: Arjuna
+  description: >-
+    Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, focused
+    determined eyes, golden mukut, polished golden armour over white and gold attire, holding the
+    mighty bow Gandiva, quiver of arrows on his back.
+
+karna:
+  name: Karna
+  description: >-
+    Karna: tall noble warrior with radiant golden complexion, born with divine golden armour (kavach)
+    shining on his chest and golden earrings (kundal), sun-emblem motifs, deep red and gold attire,
+    holding the bow Vijaya; dignified, generous and tragic nobility.
+
+bhima:
+  name: Bhima
+  description: >-
+    Bhima: massive, immensely strong warrior with wheatish complexion, broad shoulders, thick
+    moustache, golden armlets and crown band, saffron dhoti, carrying a huge golden gada.
+
+kunti:
+  name: Mata Kunti
+  description: >-
+    Mata Kunti: dignified royal mother, fair complexion, wise and graceful, modest cream and gold silk
+    saree covering her head, minimal gold jewellery.
+
+shiva:
+  name: Mahadev (Bhagwan Shiva)
+  description: >-
+    Lord Shiva (Mahadev): serene meditative deity with ash-smeared pale blue-grey skin, matted jata
+    locks tied in a top-knot adorned with a crescent moon and a small stream of the river Ganga
+    flowing from it, a third eye on the forehead above three horizontal lines of vibhuti (tripundra),
+    blue throat (Neelkanth), a cobra (Vasuki) coiled around his neck, rudraksha garlands, tiger-skin
+    garment at the waist, holding a trishul with a small damaru tied to it; calm, compassionate and
+    immensely powerful; Mount Kailash behind.
+
+parvati:
+  name: Mata Parvati
+  description: >-
+    Mata Parvati: graceful, serene divine mother goddess with warm fair complexion, kind eyes, red
+    bindi and sindoor, long black hair, elegant red silk saree with gold border modestly draped over
+    the shoulders, golden mukut and traditional jewellery, a lotus in hand; gentle compassionate smile.
+
+ganesha:
+  name: Ganesh ji
+  description: >-
+    Lord Ganesha: elephant head with one broken tusk, kind wise eyes, large belly, four arms holding a
+    parashu (axe), a pasha (noose), a modak, and the fourth raised in blessing; red and yellow silk
+    dhoti, golden mukut and ornaments, a small serpent as sacred thread; his mouse vahana (Mushak) nearby.
+
+kartikeya:
+  name: Kartikeya ji
+  description: >-
+    Lord Kartikeya (Skanda): radiant young warrior god, golden complexion, holding a vel (divine
+    spear), golden armour and crown, rides a majestic peacock.
+
+vishnu:
+  name: Shri Hari Vishnu
+  description: >-
+    Lord Vishnu: serene supreme deity with blue complexion and exactly four arms. Upper right hand
+    holds the spinning golden Sudarshan Chakra, upper left the white Panchajanya conch, lower right a
+    pink lotus, lower left the Kaumodaki gada. Tall golden kirit-mukut, yellow silk pitambar,
+    Kaustubha gem and vanamala garland, Shrivatsa mark on the chest; calm benevolent smile; divine light.
+
+lakshmi:
+  name: Mata Lakshmi
+  description: >-
+    Mata Lakshmi: goddess of prosperity with golden complexion and four arms: two holding pink lotuses,
+    one in blessing (abhaya mudra), one gently showering gold coins. Red silk saree with gold
+    embroidery modestly draped, golden crown and jewellery, standing on a large pink lotus.
+
+durga:
+  name: Maa Durga
+  description: >-
+    Maa Durga: radiant warrior mother goddess with eight arms holding a trishul, chakra, conch, sword,
+    bow, lotus, gada and one hand in blessing; red silk saree with gold, golden crown, calm yet fierce
+    protective eyes; riding a majestic lion.
+
+brahma:
+  name: Brahma ji
+  description: >-
+    Lord Brahma: four-faced creator god (three faces visible), golden-ochre complexion, long white
+    beards, four arms holding the Vedas, a kamandalu, a rudraksha mala and a lotus; white and gold
+    garments; seated on a lotus, with his swan (hamsa) nearby.
+
+indra:
+  name: Devraj Indra
+  description: >-
+    Indra, king of the devas: regal, fair complexion, ornate golden crown and armour, holding the
+    glowing vajra (thunderbolt), seated on the white multi-tusked elephant Airavata among the clouds.
+
+surya:
+  name: Surya Dev
+  description: >-
+    Surya Dev: radiant sun god with a golden glowing complexion and a blazing halo, golden crown and
+    armour, a lotus in each hand, riding a golden chariot drawn by seven white horses.
+
+narada:
+  name: Devarshi Narada
+  description: >-
+    Devarshi Narada: celestial sage with fair complexion, calm smile, hair tied in a top-knot, white
+    and saffron robes, tulsi garland, carrying a veena on his shoulder and chanting "Narayan".
+
+ravana:
+  name: Ravana
+  description: >-
+    Ravana, king of Lanka: powerful, regal and proud with ten crowned heads in a row, thick
+    moustaches, dark complexion, heavy golden armour and jewellery, rich red and black royal robes;
+    imposing but not grotesque.
+
+duryodhana:
+  name: Duryodhana
+  description: >-
+    Duryodhana: proud Kaurava prince, wheatish complexion, strong build, arrogant eyes, golden crown
+    and armour, purple and gold attire, carrying a heavy gada.
+
+sudama:
+  name: Sudama
+  description: >-
+    Sudama: humble poor brahmin, thin frame, gentle tearful eyes, shaven head with a shikha, simple
+    worn white dhoti and shawl, carrying a small cloth bundle of rice (poha).
+
+prahlad:
+  name: Bhakt Prahlad
+  description: >-
+    Bhakt Prahlad: serene boy of about 8, fair complexion, peaceful devoted face with folded hands,
+    tilak on forehead, simple yellow dhoti and tulsi mala.
+
+dhruv:
+  name: Dhruv
+  description: >-
+    Dhruv: determined young prince of about 6, fair complexion, meditating with closed eyes, simple
+    saffron dhoti, small rudraksha mala, a glow of tapasya around him.
+
+jambavan:
+  name: Jambavan ji
+  description: >-
+    Jambavan: wise, ancient bear king with silver-grey fur, kind deep eyes, golden ornaments and a
+    simple royal sash, leaning on a staff; a respected elder.
+
+nandi:
+  name: Nandi
+  description: >-
+    Nandi: majestic white bull with a calm devoted expression, decorated with golden bells, a red
+    and gold cloth on his back, garlands of marigold, resting in devotion before Mahadev.

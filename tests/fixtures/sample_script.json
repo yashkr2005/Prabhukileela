@@ -1,0 +1,153 @@
+{
+  "title_hi": "जब बाल हनुमान ने सूर्य को फल समझा",
+  "youtube_title": "बाल हनुमान ने सूर्य को फल समझ लिया! | Hanuman Ji Ki Katha #shorts",
+  "youtube_description": "वाल्मीकि रामायण के अनुसार बाल हनुमान ने उगते सूर्य को पका फल समझ लिया था। जानिए कैसे मिला उन्हें 'हनुमान' नाम।",
+  "instagram_caption": "बचपन में ही आकाश नाप लेने वाले हनुमान जी की अद्भुत कथा। सच्चे साहस के आगे आकाश भी छोटा है। स्रोत: वाल्मीकि रामायण",
+  "hashtags": [
+    "HanumanJi",
+    "हनुमान",
+    "BalHanuman",
+    "JaiShriRam",
+    "Bajrangbali",
+    "SanatanDharma",
+    "HindiKahani",
+    "Ramayan",
+    "Bhakti",
+    "Shorts"
+  ],
+  "source_citation": "वाल्मीकि रामायण — किष्किंधा कांड (सर्ग 66) एवं उत्तर कांड",
+  "music_mood": "epic",
+  "topic_id": "hanuman-bal-surya",
+  "deity": "hanuman",
+  "characters": [
+    {
+      "id": "bal_hanuman",
+      "name": "Bal Hanuman",
+      "description": "Child Hanuman (about 5 years old): small vanara child with warm saffron-orange complexion, round joyful face with a gentle muzzle and big bright eyes, small tail, tiny golden necklace and bracelets, little saffron dhoti, small golden crown band; full of energy, innocent and divine."
+    },
+    {
+      "id": "hanuman",
+      "name": "Hanuman ji",
+      "description": "Lord Hanuman, the divine vanara deity: powerful heroic muscular build, warm saffron-orange complexion, a noble, wise and devoted vanara face with a gentle muzzle, kind luminous eyes and a calm smile, long tail curving gracefully behind him, ornate golden mukut crown and golden earrings, golden armlets, bracelets and necklaces, white sacred thread (janeu) across the chest, saffron-red dhoti with golden borders and a flowing saffron sash, holding a heavy ornate golden gada (mace); radiant divine aura. Majestic and devotional, never comical."
+    },
+    {
+      "id": "indra",
+      "name": "Devraj Indra",
+      "description": "Indra, king of the devas: regal, fair complexion, ornate golden crown and armour, holding the glowing vajra (thunderbolt), seated on the white multi-tusked elephant Airavata among the clouds."
+    },
+    {
+      "id": "brahma",
+      "name": "Brahma ji",
+      "description": "Lord Brahma: four-faced creator god (three faces visible), golden-ochre complexion, long white beards, four arms holding the Vedas, a kamandalu, a rudraksha mala and a lotus; white and gold garments; seated on a lotus, with his swan (hamsa) nearby."
+    },
+    {
+      "id": "vayu",
+      "name": "Pavan Dev (Vayu)",
+      "description": "Vayu Dev, god of the wind: majestic elder deity with flowing silver-white hair and beard that swirl like wind, pale blue-grey complexion, kind but grave eyes, ornate golden crown, flowing light-blue and silver silk robes, golden ornaments, faint swirling wind currents around him."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "जिस बालक ने सूर्य को फल समझकर निगलना चाहा, जानते हैं वो कौन था?",
+      "visual_prompt": "Epic low-angle wide shot: tiny Bal Hanuman silhouetted mid-leap against a colossal blazing golden sun that fills the sky, sun rays bursting around his small body, orange clouds far below, overwhelming sense of awe and scale.",
+      "motion_prompt": "Fast push-in toward the leaping child as sun rays flare outward and clouds stream past below.",
+      "characters": [
+        "bal_hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पवनपुत्र हनुमान! एक सुबह नन्हे मारुति को बड़ी ज़ोर की भूख लगी।",
+      "visual_prompt": "Medium close-up at dawn on a forested Himalayan mountainside: Bal Hanuman sitting on a mossy rock, one hand on his tummy, looking up with big innocent hungry eyes, morning mist, dew-covered leaves, warm golden backlight on his fur.",
+      "motion_prompt": "Smooth dolly-in; the child blinks, tilts his head and looks up; mist drifts and leaves sway in the breeze.",
+      "characters": [
+        "bal_hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तभी आकाश में उगता लाल सूर्य दिखा, बिल्कुल पके हुए मीठे फल जैसा।",
+      "visual_prompt": "Over-the-shoulder shot from behind Bal Hanuman on a cliff edge, looking at a huge deep-red rising sun on the eastern horizon over layers of misty mountains; the sun glows like a ripe red fruit.",
+      "motion_prompt": "Camera glides forward past his shoulder toward the sun; the sun brightens and pulses; mist rolls through the valleys.",
+      "characters": [
+        "bal_hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "बस फिर क्या था! बालक ने ऐसी छलांग लगाई कि हवा भी पीछे छूट गई।",
+      "visual_prompt": "Dynamic low-angle action shot: Bal Hanuman launching off a mountain peak into the sky with a joyful determined face, body straight like an arrow, small tail streaming behind, rock dust and leaves exploding outward, the red sun ahead.",
+      "motion_prompt": "Camera tilts up fast following the leap; dust and leaves burst outward; his tail and dhoti whip in the wind.",
+      "characters": [
+        "bal_hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "बादलों को चीरते हुए, वे हज़ारों योजन ऊपर सूर्य की ओर उड़ चले।",
+      "visual_prompt": "Wide aerial tracking shot above a vast sea of glowing clouds: Bal Hanuman flying upward with arms stretched forward toward the gigantic sun, streaks of wind around him, epic golden-hour light.",
+      "motion_prompt": "Fast tracking shot rising with the flying child; clouds rush past the camera; sun flares sweep across the frame.",
+      "characters": [
+        "bal_hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "यह देखकर देवराज इंद्र चिंतित हो उठे, और उन्होंने अपना वज्र चला दिया।",
+      "visual_prompt": "Majestic heroic shot of Devraj Indra seated on the white elephant Airavata among dark storm clouds in the heavens, concerned expression, raising the glowing golden vajra that crackles with blue-white lightning.",
+      "motion_prompt": "Push-in on Indra as lightning crackles along the vajra; storm clouds churn; Airavata's ears and trunk move slowly.",
+      "characters": [
+        "indra"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वज्र बालक की ठोड़ी, यानी हनु पर लगा, और वे अचेत होकर गिर पड़े।",
+      "visual_prompt": "Symbolic shot: a brilliant blue-white flash of divine light fills the sky; the small silhouette of Bal Hanuman drifts gently down through soft glowing clouds with eyes closed as if asleep, no injury visible, dramatic yet tender.",
+      "motion_prompt": "A bright flash blooms and fades; the child drifts slowly downward; clouds part softly around him.",
+      "characters": [
+        "bal_hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पुत्र को अचेत देख, पवन देव ने पूरे संसार की वायु रोक ली।",
+      "visual_prompt": "Inside a dim mountain cave, Vayu Dev kneels holding the sleeping Bal Hanuman in his arms with a sorrowful face; outside the cave mouth the whole world is utterly still, leaves frozen mid-air, birds frozen in flight, muted grey light.",
+      "motion_prompt": "Slow orbit around Vayu Dev; his hair stirs once and then stops; leaves hang motionless in the air outside.",
+      "characters": [
+        "vayu",
+        "bal_hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तब ब्रह्मा जी ने बालक को नया जीवन दिया, और देवताओं ने अनेक वरदान दिए।",
+      "visual_prompt": "Brahma ji seated on a giant pink lotus, his faces glowing, extending a blessing hand over sleeping Bal Hanuman held by Vayu Dev; radiant devas with golden halos gathered behind; divine light pouring down, flower petals floating.",
+      "motion_prompt": "Crane down from above; divine light rays sweep across; petals fall; Brahma's raised hand glows brighter.",
+      "characters": [
+        "brahma",
+        "vayu",
+        "bal_hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हनु पर वज्र लगा था, इसलिए उस दिन से वे कहलाए, हनुमान!",
+      "visual_prompt": "Heroic close-up: Bal Hanuman awake and radiant, smiling with confidence, golden aura and sparkling particles around him, sunrise glowing behind, a sense of new divine strength.",
+      "motion_prompt": "Push-in; his eyes open and he smiles; golden sparkles swirl around him and the aura pulses.",
+      "characters": [
+        "bal_hanuman"
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सच्चे साहस के आगे आकाश भी छोटा है। जय श्री राम! ऐसी ही कथाओं के लिए फॉलो करें।",
+      "visual_prompt": "Epic final wide shot: adult Lord Hanuman standing on a mountain peak at sunrise with hands folded in devotion, saffron sash flowing in the wind, holding his golden gada, a huge glowing sun behind him, marigold petals floating, majestic and serene.",
+      "motion_prompt": "Slow crane up and pull-back revealing the vast sunrise; his sash and petals flow in the wind; light rays sweep the valley.",
+      "characters": [
+        "hanuman"
+      ],
+      "shloka": ""
+    }
+  ]
+}
