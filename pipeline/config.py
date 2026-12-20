@@ -18,8 +18,8 @@ OUTPUT = ROOT / "output"
 IST = timezone(timedelta(hours=5, minutes=30), name="IST")
 WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 
-# Delivery slots: 3 videos per day at 08:00, 14:00, 20:00 IST
-SLOT_TIMES = {1: "08:00", 2: "14:00", 3: "20:00"}
+# Delivery slots: 3 videos per day at 15:00, 17:00, 19:00 IST
+SLOT_TIMES = {1: "15:00", 2: "17:00", 3: "19:00"}
 
 log = logging.getLogger("pipeline")
 
@@ -102,7 +102,7 @@ def slot_deliver_time(slot: int, cfg: dict | None = None) -> str:
             return slots[str(slot)]
         if slot in slots:
             return slots[slot]
-    return SLOT_TIMES.get(slot, "08:00")
+    return SLOT_TIMES.get(slot, "15:00")
 
 
 def now_ist() -> datetime:

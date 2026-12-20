@@ -900,12 +900,12 @@ class SlotTests(unittest.TestCase):
             self.assertGreaterEqual(at - send_job, 10, slot)    # starts early: GitHub can start a few minutes late
             self.assertLessEqual(at - send_job, 4 * 60, slot)   # wait_until waits at most 4 hours
             self.assertGreaterEqual(at - make, 90, slot)        # about 30-60 minutes to make a video
-        self.assertEqual([slot_deliver_time(s, CFG) for s in (1, 2, 3)], ["08:00", "14:00", "20:00"])
+        self.assertEqual([slot_deliver_time(s, CFG) for s in (1, 2, 3)], ["15:00", "17:00", "19:00"])
 
     def test_plan_for_schedules_and_manual_runs(self):
         from pipeline.plan import plan
-        self.assertEqual(plan("schedule", "40 6 * * *"), {"generate": True, "deliver": False, "slot": 2, "now": False})
-        self.assertEqual(plan("schedule", "12 14 * * *"), {"generate": False, "deliver": True, "slot": 3, "now": False})
+        self.assertEqual(plan("schedule", "0 10 * * *"), {"generate": True, "deliver": False, "slot": 2, "now": False})
+        self.assertEqual(plan("schedule", "12 13 * * *"), {"generate": False, "deliver": True, "slot": 3, "now": False})
         self.assertEqual(plan("workflow_dispatch", "", "generate-and-send-now", "2"),
                          {"generate": True, "deliver": True, "slot": 2, "now": True})
         self.assertEqual(plan("workflow_dispatch", "", "deliver-now", "3")["generate"], False)
@@ -920,7 +920,7 @@ class SlotTests(unittest.TestCase):
         from pipeline import plan
         with tempfile.TemporaryDirectory() as d:
             out = Path(d) / "out"
-            with mock.patch.dict("os.environ", {"EVENT": "schedule", "SCHEDULE": "12 2 * * *", "GITHUB_OUTPUT": str(out)}):
+            with mock.patch.dict("os.environ", {"EVENT": "schedule", "SCHEDULE": "12 9 * * *", "GITHUB_OUTPUT": str(out)}):
                 plan.main()
             self.assertEqual(out.read_text(), "generate=false\ndeliver=true\nslot=1\nnow=\n")
 
@@ -967,7 +967,7 @@ class SlotTests(unittest.TestCase):
              mock.patch.object(deliver, "WhatsApp", side_effect=deliver.ConfigError("x")), \
              mock.patch.object(deliver, "wait_until") as wait:
             deliver.deliver(json.loads(json.dumps(CFG)), wait=True, slot=2)
-        wait.assert_called_once_with("14:00")
+        wait.assert_called_once_with("17:00")
         tg.send_delivery.assert_called_once()
 
     def test_generate_starts_in_the_slot_folder(self):

@@ -38,19 +38,19 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("--no-upload", action="store_true", help="do not stage the video for delivery (pending.json)")
     g.add_argument("--kenburns", action="store_true", help="skip AI video clips (cheap test)")
     g.add_argument("--slot", type=int, choices=[1, 2, 3], default=1,
-                   help="video slot (1=08:00 IST, 2=14:00 IST, 3=20:00 IST)")
+                   help="video slot (1=15:00 IST, 2=17:00 IST, 3=19:00 IST)")
 
     d = sub.add_parser("deliver")
     d.add_argument("--now", action="store_true", help="send immediately instead of waiting for the slot time")
     d.add_argument("--force", action="store_true", help="send even if already sent or stale")
     d.add_argument("--slot", type=int, choices=[1, 2, 3], default=1,
-                   help="video slot (1=08:00 IST, 2=14:00 IST, 3=20:00 IST)")
+                   help="video slot (1=15:00 IST, 2=17:00 IST, 3=19:00 IST)")
 
     r = sub.add_parser("run")
     r.add_argument("--topic")
     r.add_argument("--kenburns", action="store_true")
     r.add_argument("--slot", type=int, choices=[1, 2, 3], default=1,
-                   help="video slot (1=08:00 IST, 2=14:00 IST, 3=20:00 IST)")
+                   help="video slot (1=15:00 IST, 2=17:00 IST, 3=19:00 IST)")
 
     s = sub.add_parser("script")
     s.add_argument("--date", default="today")

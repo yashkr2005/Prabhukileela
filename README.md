@@ -5,7 +5,7 @@ Every day this pipeline makes three vertical (9:16), fast-paced, realistic cinem
 Everything runs in GitHub Actions, so your computer does not need to be on.
 
 ```
-Video 1: made from 05:40 IST, sent at 08:00 IST.  Video 2: 12:10 → 14:00.  Video 3: 18:10 → 20:00.
+Video 1: made from 13:30 IST, sent at 15:00 IST.  Video 2: 15:30 → 17:00.  Video 3: 17:30 → 19:00.
 For each video:
   start    GitHub Actions starts the "generate" job for that slot
            1. Pick today's story: weekday theme + curated story bank (with its scripture source)
@@ -168,8 +168,8 @@ From then on it runs by itself every day. Each run's page also has the HD master
 
 > **Public repository?** Your keys stay hidden: GitHub never shows secrets and blanks them out of the logs. Actions minutes and storage are free. Everything else is visible to anyone: the code, the run logs, the story history and daily scripts in `state/`, and the character pictures in `assets/characters`. Put pictures there only if you made them or have permission to share them. `.gitignore` keeps `.env`, `output/` and any pictures in the main folder out of the repository. GitHub pauses scheduled workflows in a public repository after 60 days without activity. The daily commits should prevent that; if it ever happens, GitHub emails you, and **Enable workflow** in the Actions tab restarts it.
 > **GitHub minutes:** a private repo gets 2,000 free Actions minutes a month. Three videos a day use about 120–180 minutes a day, well over that limit, so use a public repository (unlimited minutes; its secrets still stay hidden).
-> **Free daily limits:** Cloudflare's free images reset at 05:30 IST and Gemini's free limits at 13:30 IST (12:30 IST from mid-March to early November). One video uses about 25–35 of Cloudflare's roughly 57 free pictures a day, and about 13 voice requests plus 25–35 image checks of Gemini's 20 requests per model per day.
-> **Timing:** GitHub can start scheduled jobs a few minutes late. Each delivery job starts 18 minutes early (07:42, 13:42, 19:42) and waits until the exact time; if GitHub starts it later, it sends straight away. The cron lines in the workflow and `pipeline/plan.py` must match; a test checks it.
+> **Free daily limits:** Cloudflare's free images reset at 05:30 IST and Gemini's free limits at 13:30 IST (12:30 IST from mid-March to early November); video 1 is made from 13:30 IST, right after Gemini's reset. Cloudflare's free 10,000 neurons a day make only about 17 pictures (measured 2026-12-20), so the free route covers about one video a day. One video also uses about 13 voice requests plus 15–35 image checks of Gemini's free requests per model per day.
+> **Timing:** GitHub can start scheduled jobs a few minutes late. Each delivery job starts 18 minutes early (14:42, 16:42, 18:42) and waits until the exact time; if GitHub starts it later, it sends straight away. The cron lines in the workflow and `pipeline/plan.py` must match; a test checks it.
 
 ---
 
@@ -234,7 +234,7 @@ Still watch each video before you post it. You are the final reviewer.
 
 | Problem | Fix |
 |---|---|
-| A video didn't arrive at 08:00, 14:00 or 20:00 | Open the Actions tab. If `generate` failed, open its log (and the `review_round*.json` files in the artifact if the script was rejected), then click **Re-run failed jobs**. It resumes where it stopped. |
+| A video didn't arrive at 15:00, 17:00 or 19:00 | Open the Actions tab. If `generate` failed, open its log (and the `review_round*.json` files in the artifact if the script was rejected), then click **Re-run failed jobs**. It resumes where it stopped. |
 | WhatsApp error `132000` (number of parameters) | The template's variable count doesn't match `whatsapp.body_params`. |
 | WhatsApp error `132001` (template does not exist) | Template not approved yet, or the name or language differs from `config.yaml`. |
 | WhatsApp error `131030` / recipient not allowed | Add your number to the test number's **To** list (API Setup page). |

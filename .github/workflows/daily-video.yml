@@ -1,19 +1,19 @@
 name: Daily devotional short
 
-# Three videos a day, sent at 08:00, 14:00 and 20:00 IST (config.yaml → schedule.slots).
+# Three videos a day, sent at 15:00, 17:00 and 19:00 IST (config.yaml → schedule.slots).
 # GitHub cron is in UTC (IST = UTC + 5:30). pipeline/plan.py maps each cron line below to its job and slot;
 # a test checks that the two stay the same.
 on:
   schedule:
-    # Make the video (about 1 h 50 min before it is sent)
-    - cron: "10 0 * * *"    # 05:40 IST: video 1
-    - cron: "40 6 * * *"    # 12:10 IST: video 2
-    - cron: "40 12 * * *"   # 18:10 IST: video 3
+    # Make the video (1 h 30 min before it is sent)
+    - cron: "0 8 * * *"     # 13:30 IST: video 1
+    - cron: "0 10 * * *"    # 15:30 IST: video 2
+    - cron: "0 12 * * *"    # 17:30 IST: video 3
     # Send it (starts 18 min early because GitHub can start late, then waits for the exact time; if the video is
     # still being made, this waits for it and sends it right after)
-    - cron: "12 2 * * *"    # 07:42 IST: video 1 at 08:00
-    - cron: "12 8 * * *"    # 13:42 IST: video 2 at 14:00
-    - cron: "12 14 * * *"   # 19:42 IST: video 3 at 20:00
+    - cron: "12 9 * * *"    # 14:42 IST: video 1 at 15:00
+    - cron: "12 11 * * *"   # 16:42 IST: video 2 at 17:00
+    - cron: "12 13 * * *"   # 18:42 IST: video 3 at 19:00
   workflow_dispatch:
     inputs:
       action:
@@ -22,7 +22,7 @@ on:
         options: [generate-and-send-now, generate, deliver-now]
         default: generate-and-send-now
       slot:
-        description: "Video slot: 1 (08:00), 2 (14:00) or 3 (20:00)"
+        description: "Video slot: 1 (15:00), 2 (17:00) or 3 (19:00)"
         type: choice
         options: ["1", "2", "3"]
         default: "1"
