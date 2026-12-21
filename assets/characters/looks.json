@@ -7,6 +7,18 @@
   "made_by": "free",
   "sha256": "b0486f260e1d52e5"
  },
+ "deer_doe": {
+  "made_by": "free",
+  "sha256": "b3ab609df19333a4"
+ },
+ "deer_fawn": {
+  "made_by": "free",
+  "sha256": "cc37a93484f50be8"
+ },
+ "deer_stag": {
+  "made_by": "free",
+  "sha256": "dc1190745ff7df5c"
+ },
  "duryodhana": {
   "made_by": "free",
   "sha256": "39035208f4cf03e3"
@@ -14,6 +26,10 @@
  "farmer": {
   "made_by": "free",
   "sha256": "18b4b914b3c1017d"
+ },
+ "gurudruh": {
+  "made_by": "free",
+  "sha256": "6d16b6017d83613f"
  },
  "hanuman": {
   "made_by": "user",
@@ -38,6 +54,10 @@
  "rama": {
   "made_by": "user",
   "sha256": "4e51020fdda212a0"
+ },
+ "shiva": {
+  "made_by": "free",
+  "sha256": "4d7b8efbc39b3b82"
  },
  "sushena": {
   "made_by": "free",

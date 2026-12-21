@@ -1,0 +1,178 @@
+{
+  "title_hi": "एक शिकारी की अनजानी शिवरात्रि पूजा",
+  "youtube_title": "अनजाने में महादेव की सबसे बड़ी पूजा — शिवरात्रि कथा #shorts",
+  "youtube_description": "शिव पुराण की पावन कथा: गुरुद्रुह नामक एक शिकारी ने शिवरात्रि की रात अनजाने में बेलपत्र और जल अर्पित कर महादेव की पूजा कर डाली। हिरण परिवार की सत्यनिष्ठा ने उसका हृदय बदल दिया और महादेव ने उसे गुह नाम तथा मुक्ति का वरदान दिया। स्रोत: शिव पुराण — कोटिरुद्र संहिता।",
+  "instagram_caption": "क्या अनजाने में की गई भक्ति भी महादेव स्वीकार करते हैं? गुरुद्रुह शिकारी और सत्यनिष्ठ हिरण परिवार की यह पावन कथा सिखाती है कि करुणा ही सबसे बड़ी पूजा है। स्रोत: शिव पुराण — कोटिरुद्र संहिता",
+  "hashtags": [
+    "HarHarMahadev",
+    "महादेव",
+    "Shivratri",
+    "शिवरात्रि",
+    "ShivaPurana",
+    "शिवपुराण",
+    "OmNamahShivaya",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "PrabhuLeela",
+    "Shorts"
+  ],
+  "source_citation": "शिव पुराण — कोटिरुद्र संहिता",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "shiva",
+      "name": "महादेव",
+      "description": "Lord Shiva (Mahadev): serene meditative deity with ash-smeared pale blue-grey skin, matted jata locks tied in a top-knot adorned with a crescent moon and a small stream of the river Ganga flowing from it, a third eye on the forehead above three horizontal lines of vibhuti (tripundra), blue throat (Neelkanth), a cobra (Vasuki) coiled around his neck, rudraksha garlands, tiger-skin garment at the waist, holding a trishul with a small damaru tied to it; calm, compassionate and immensely powerful; Mount Kailash behind."
+    },
+    {
+      "id": "gurudruh",
+      "name": "गुरुद्रुह",
+      "description": "Gurudruh: ancient Indian forest hunter (about 35 years old), lean sturdy build, weathered wheatish-brown complexion, rugged noble face with short dark beard and thick moustache, dark wavy hair tied loosely at the back, simple worn earthy-brown cotton dhoti and a rough ochre shoulder cloth, bare feet, wooden bow and bamboo quiver of feathered arrows, small terracotta clay water pot tied with cord; grounded and realistic."
+    },
+    {
+      "id": "deer_doe",
+      "name": "हिरणी",
+      "description": "Spotted Doe: graceful adult female Indian chital deer, sleek golden-brown coat with soft white spots, slender neck, delicate ears, calm luminous dark eyes, gentle serene expression; natural hyper-realistic wildlife look."
+    },
+    {
+      "id": "deer_stag",
+      "name": "हिरण",
+      "description": "Spotted Stag: noble adult male Indian chital deer, warm golden-brown coat with crisp white spots, graceful branching antlers, strong slender legs, calm luminous dark eyes, dignified serene expression; natural hyper-realistic wildlife look."
+    },
+    {
+      "id": "deer_fawn",
+      "name": "हिरण शावक",
+      "description": "Spotted Fawn: young Indian chital fawn, soft tawny-brown coat with bright white spots, wide innocent dark eyes, delicate slender legs, calm and gentle; natural hyper-realistic wildlife look."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "एक शिकारी ने अनजाने में ही, महादेव की सबसे बड़ी पूजा की।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical cinematic macro shot inside an ancient Indian forest at moonlit night: glistening silver water droplets and fresh green trilobed bel leaves drift slowly downward through beams of silver moonlight toward a serene stone Shivling softly glowing beneath thick mossy tree roots, mystical reverent mood, no text.",
+      "motion_prompt": "The camera cranes smoothly downward following crisp green bel leaves and sparkling droplets of water drifting in slow motion toward the stone Shivling. Silver moonbeams pulse gently across the misty forest floor as soft mist swirls around the sacred stone.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "गुरुद्रुह नाम था, परिवार भूखा था, पर शिवरात्रि का उसे ज्ञान न था।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical medium wide tracking shot at deep blue dusk: Gurudruh walks silently along a narrow mossy trail in an ancient Indian forest, wooden bow across his shoulder and clay water pot at his hip, weary anxious expression, a distant mud hut flickering with a tiny warm oil diya behind him through twilight mist, atmospheric epic lighting, no text.",
+      "motion_prompt": "A steady side-tracking camera glides beside Gurudruh as he strides determinedly through the darkening forest trail. His ochre shoulder cloth and hair stir gently in the evening breeze while twilight mist drifts between the tall banyan trunks.",
+      "characters": [
+        "gurudruh"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दिन भर खाली हाथ रहा, रात में बेल के पेड़ पर चढ़ गया।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical wide establishing shot under a dim silver starlit night with a thin waning crescent moon reflected softly on the calm forest lake: a massive ancient bel (bilva) tree leans over the water; Gurudruh sits perched alertly high on a sturdy mossy branch holding his wooden bow with his clay water pot resting beside him, soft cool blue-silver nocturnal glow and subtle ground mist, no text.",
+      "motion_prompt": "The camera pushes slowly forward over the rippling starlit lake and tilts up toward Gurudruh settled high in the swaying bel tree branches. Night clouds drift softly across the thin waning crescent moon while delicate leaves rustle in the cool breeze.",
+      "characters": [
+        "gurudruh"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जल का पात्र साथ था, और नीचे छिपे शिवलिंग से वह अनजान था।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical reverent low-angle close-up at the shadowed base of the ancient bel tree: a weathered sacred stone Shivling nestled among gnarled roots, moss, and fallen dry twigs, bathed in a thin shaft of silver moonlight breaking through dense overhead foliage, quiet mysterious sacred atmosphere, no text.",
+      "motion_prompt": "The camera slowly orbits around the mossy stone Shivling as silver moonlight drifts gently across its textured surface. Delicate wisps of cool lake mist curl upward around the ancient roots while faint fireflies float past in the background.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पहले पहर हिरणी आई, शिकारी के हिलते ही बेलपत्र और जल शिवलिंग पर गिरे।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical deep-composition shot under silver moonlight: high in the upper frame Gurudruh shifts subtly on the bel branch with his tilted clay pot releasing glistening droplets and loose green trilobed bel leaves downward, while far below beside the calm shimmering lake stands the graceful spotted doe unharmed and serene, glowing moonlit mist across the water, no text.",
+      "motion_prompt": "The camera tilts gently down from Gurudruh shifting on the branch, following sparkling water drops and spinning green bel leaves tumbling through soft silver moonlight. Below by the water, the graceful doe pauses calmly and raises her ears.",
+      "characters": [
+        "gurudruh",
+        "deer_doe"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "बच्चों को पिता को सौंप लौटने की विनती पर शिकारी ने जाने दिया।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical emotional close-up by the moonlit forest lake: the graceful spotted doe looks gently upward toward the bel tree canopy with large luminous dark eyes brimming with quiet plea and dignity, completely unharmed, soft silver moonlight highlighting her sleek face and water reflections shimmering behind her, deeply moving cinematic mood, no text.",
+      "motion_prompt": "The camera pushes in slowly toward the doe's luminous, expressive eyes as she holds her dignified upward gaze beside the calm lake. Gentle night breeze ripples the dark water behind her while delicate mist drifts past the foreground.",
+      "characters": [
+        "deer_doe"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दूसरे और तीसरे पहर दूसरी हिरणी और हिरण आए, फिर वही पूजा हुई।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical atmospheric medium-wide shot at the moonlit lake shore under the overhanging bel tree: the noble spotted stag and graceful spotted doe stand calmly side by side looking peacefully upward with luminous eyes as fresh green bel leaves and glistening water drops drift down through slanted moonbeams across the frame, unharmed and serene, epic devotional mood, no text.",
+      "motion_prompt": "A slow parallax camera glides past lush hanging bel branches as green leaves and glistening droplets float steadily downward over the moonlit shore. Below, the majestic stag and doe turn their heads gracefully upward toward the light.",
+      "characters": [
+        "deer_stag",
+        "deer_doe"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "रात भर भूखे जागकर वह प्रतीक्षा करता रहा, पावन जागरण पूरा हो गया।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical contemplative low-angle medium shot: Gurudruh sits awake and still on the thick bel branch silhouetted against a vast starry pre-dawn sky and fading crescent moon, thoughtful softened eyes gazing toward the dark forest path, a faint pale indigo and amber glow beginning on the distant horizon, peaceful solemn stillness, no text.",
+      "motion_prompt": "The camera rises subtly around Gurudruh on the quiet branch while cool night wind gently stirs his hair and ochre cloth. Across the deep blue sky behind him, stars shimmer softly as the faint first blush of dawn slowly warms the horizon.",
+      "characters": [
+        "gurudruh"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भोर होते ही पूरा हिरण परिवार, अपना वचन निभाने लौट आया।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical golden-dawn wide shot beside the tranquil forest lake: warm amber sunrise rays break through dissipating golden mist as the noble spotted stag, graceful spotted doe, and delicate spotted fawn walk calmly together along the sunlit shoreline toward the ancient bel tree, dignified truthful aura, serene breathtaking epic nature frame, no text.",
+      "motion_prompt": "The camera tracks smoothly low across the glowing lake edge as the stag, doe, and fawn walk peacefully together out of the sunlit mist. Golden morning rays sweep across the rippling water and illuminate floating specks of dew.",
+      "characters": [
+        "deer_stag",
+        "deer_doe",
+        "deer_fawn"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उनकी सत्यनिष्ठा देखकर शिकारी रो पड़ा, उसने धनुष नीचे रख दिया।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical emotional close-up bathed in warm golden dawn light beside the base of the bel tree: Gurudruh stands humbled with softened eyes glistening with sincere tears of compassion and awe, lowering his wooden bow reverently downward away from his chest, dappled golden sunlight streaming through lush green bel leaves behind him, deeply moving transformation, no text.",
+      "motion_prompt": "The camera pushes in steadily toward Gurudruh's tearful, humbled face glowing in the warm morning sunbeams. He slowly lowers his wooden bow with quiet reverence while golden pollen and gentle mist drift past him.",
+      "characters": [
+        "gurudruh"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "महादेव प्रकट हुए, उसे गुह नाम और मुक्ति का वरदान दिया।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical majestic low-angle hero shot at dawn beside the ancient bel tree and mossy Shivling: radiant two-armed Mahadev stands tall and luminous on an elevated stone plinth surrounded by parting golden-blue morning mist and divine light rays, holding the trishul with a small damaru tied to it in his left hand while raising his right hand in abhaya mudra blessing; Gurudruh kneels humbly at a respectful distance below and to the side with folded hands and head bowed in devotion, awe-inspiring epic mythological cinematography, no text.",
+      "motion_prompt": "The camera cranes slowly upward in reverence toward radiant Mahadev as a luminous golden-blue aura blooms softly behind him through parting dawn mist. His matted locks and rudraksha garlands stir gently in the sacred breeze while glowing particles swirl peacefully around Gurudruh kneeling below.",
+      "characters": [
+        "shiva",
+        "gurudruh"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अनजानी भक्ति और करुणा सदा फलती है। हर हर महादेव। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Hyper-realistic 9:16 vertical transcendent close-up at glorious sunrise: the ancient sacred stone Shivling nestled among bel tree roots is completely adorned with fresh green trilobed bel leaves and sparkling dew droplets, bathed in blazing warm golden rays piercing through the emerald forest canopy with floating golden motes and serene lake mist, deeply devotional peaceful conclusion, no text.",
+      "motion_prompt": "The camera pulls gently back from the glistening Shivling adorned with fresh bel leaves as dazzling golden sunrise rays sweep warmly through the forest mist. Sparkling dew drops glint softly and luminous golden particles drift upward toward the bright morning sky.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 9,
+    "language_quality": 8,
+    "summary": "Approved. The draft script faithfully follows the Shiva Purana (Kotirudra Samhita) account and all topic notes, with zero gore, zero animal harm, canonical iconography for Mahadev, natural reverent Hindi, plausible motion prompts, and proper short-form pacing (11-14 words per scene, 19-word closing scene with lesson, salutation, and CTA). Only minor polish suggestions are listed for wording precision, TTS punctuation, and visual continuity."
+  },
+  "topic_id": "shiva-shivratri-shikari",
+  "deity": "shiva"
+}
