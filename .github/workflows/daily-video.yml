@@ -5,13 +5,13 @@ name: Daily devotional short
 # a test checks that the two stay the same.
 on:
   schedule:
-    # Make the video (about 1 h 20 min before it is sent; 7 min past the hour, because GitHub delays or drops
-    # scheduled runs at the busy start of each hour)
+    # Make the video, then send it at its time in the same run (made about 1 h 20 min before; 7 min past the hour,
+    # because GitHub delays or drops scheduled runs at the busy start of each hour)
     - cron: "7 8 * * *"     # 13:37 IST: video 1
     - cron: "7 10 * * *"    # 15:37 IST: video 2
     - cron: "7 12 * * *"    # 17:37 IST: video 3
-    # Send it (starts 18 min early because GitHub can start late, then waits for the exact time; if the video is
-    # still being made, this waits for it and sends it right after)
+    # Backup send (starts 18 min early because GitHub can start late): sends only if the video was not sent yet,
+    # e.g. when the make run's send step failed. If the video is still being made, this waits for it.
     - cron: "12 9 * * *"    # 14:42 IST: video 1 at 15:00
     - cron: "12 11 * * *"   # 16:42 IST: video 2 at 17:00
     - cron: "12 13 * * *"   # 18:42 IST: video 3 at 19:00
@@ -202,7 +202,7 @@ jobs:
       always() && needs.plan.outputs.deliver == 'true' &&
       needs.generate.result != 'failure' && needs.generate.result != 'cancelled'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120   # in a make run this waits until the video's time (up to about 1 h 20 min)
     env:
       SLOT: ${{ needs.plan.outputs.slot }}
     steps:

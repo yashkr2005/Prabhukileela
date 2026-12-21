@@ -888,6 +888,20 @@ class SlotTests(unittest.TestCase):
         self.assertEqual(sorted(plan.DELIVER.values()), [1, 2, 3])
         self.assertEqual(on["workflow_dispatch"]["inputs"]["slot"]["options"], ["1", "2", "3"])
 
+    def test_make_run_sends_its_own_video_within_the_send_step_time_limit(self):
+        """A make run also sends its video at its time, so a late or dropped send run can't hold it back.
+        Its send step waits from about when the video is made until the slot time: that must fit the step's limit."""
+        from pipeline import plan
+        from pipeline.config import slot_deliver_time
+        wf, _ = self.workflow()
+        limit = wf["jobs"]["deliver"]["timeout-minutes"]
+        for cron, slot in plan.GENERATE.items():
+            self.assertTrue(plan.plan("schedule", cron)["deliver"], cron)
+            self.assertFalse(plan.plan("schedule", cron)["now"], cron)   # waits for the slot time
+            h, m = (int(x) for x in slot_deliver_time(slot, CFG).split(":"))
+            longest_wait = h * 60 + m - self.ist_minutes(cron)          # if the video were made instantly
+            self.assertLess(longest_wait + 10, limit, slot)
+
     def test_each_slot_is_made_first_and_sent_at_its_time(self):
         from pipeline import plan
         from pipeline.config import slot_deliver_time
@@ -904,7 +918,7 @@ class SlotTests(unittest.TestCase):
 
     def test_plan_for_schedules_and_manual_runs(self):
         from pipeline.plan import plan
-        self.assertEqual(plan("schedule", "7 10 * * *"), {"generate": True, "deliver": False, "slot": 2, "now": False})
+        self.assertEqual(plan("schedule", "7 10 * * *"), {"generate": True, "deliver": True, "slot": 2, "now": False})
         self.assertEqual(plan("schedule", "12 13 * * *"), {"generate": False, "deliver": True, "slot": 3, "now": False})
         self.assertEqual(plan("workflow_dispatch", "", "generate-and-send-now", "2"),
                          {"generate": True, "deliver": True, "slot": 2, "now": True})

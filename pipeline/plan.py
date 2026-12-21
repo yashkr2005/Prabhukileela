@@ -4,12 +4,13 @@ The cron lines in .github/workflows/daily-video.yml must be exactly the keys bel
 and that each slot is generated before its delivery starts. Times are UTC (IST = UTC + 5:30).
 
 Each video is generated about 1 h 20 min before its time, at 7 minutes past the hour (GitHub delays or drops
-scheduled runs at the busy start of each hour). Its delivery job starts 18 minutes early, because GitHub
-often starts scheduled jobs a few minutes late, and waits until the exact time in config.yaml → schedule.slots.
-If the video is still being made then, the delivery waits for it (same concurrency group) and sends it right after.
+scheduled runs at the busy start of each hour). The same run then sends it at the exact time in
+config.yaml → schedule.slots (straight away if it is already past), so a late or dropped send run can't hold it back.
+The separate send run (18 minutes early) is a backup: it sends only if the video was not sent yet, for example when
+the make run's send step failed. If the video is still being made then, it waits for it (same concurrency group).
 
 Standard library only: the workflow runs it before installing anything.
-    EVENT=schedule SCHEDULE="7 8 * * *" python3 -m pipeline.plan    → generate=true deliver=false slot=1 now=
+    EVENT=schedule SCHEDULE="7 8 * * *" python3 -m pipeline.plan    → generate=true deliver=true slot=1 now=
 """
 from __future__ import annotations
 
@@ -32,7 +33,8 @@ SLOTS = (1, 2, 3)
 def plan(event: str, schedule: str = "", action: str = "", slot: str = "") -> dict:
     if event == "schedule":
         if schedule in GENERATE:
-            return {"generate": True, "deliver": False, "slot": GENERATE[schedule], "now": False}
+            # make it, then send it at its time in the same run (the separate send run is only a backup)
+            return {"generate": True, "deliver": True, "slot": GENERATE[schedule], "now": False}
         if schedule in DELIVER:
             return {"generate": False, "deliver": True, "slot": DELIVER[schedule], "now": False}
         raise ValueError(f"cron '{schedule}' is not listed in pipeline/plan.py (GENERATE or DELIVER)")
