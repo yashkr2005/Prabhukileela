@@ -75,6 +75,10 @@
   "made_by": "free",
   "sha256": "63f1c4f5f7534907"
  },
+ "mainaka": {
+  "made_by": "free",
+  "sha256": "e0a4309de367a7fb"
+ },
  "nandi": {
   "made_by": "free",
   "sha256": "287335b0bc5f0ae1"
@@ -98,6 +102,14 @@
  "shiva": {
   "made_by": "free",
   "sha256": "4d7b8efbc39b3b82"
+ },
+ "simhika": {
+  "made_by": "free",
+  "sha256": "228a19a71438b738"
+ },
+ "surasa": {
+  "made_by": "free",
+  "sha256": "c7fc767d642f333f"
  },
  "sushena": {
   "made_by": "free",

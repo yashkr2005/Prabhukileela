@@ -1,0 +1,200 @@
+{
+  "title_hi": "समुद्र लाँघने की तीन कठिन चुनौतियाँ",
+  "youtube_title": "हनुमान जी का समुद्र लांघना — मैनाक, सुरसा और सिंहिका | Hanuman Ji #shorts",
+  "youtube_description": "वाल्मीकि रामायण के सुंदर कांड के अनुसार, समुद्र लाँघते समय हनुमान जी के मार्ग में मैनाक पर्वत, नागमाता सुरसा और राक्षसी सिंहिका आईं। विनम्रता, बुद्धि और साहस से उन्होंने हर बाधा पार की। स्रोत: वाल्मीकि रामायण — सुंदर कांड (सर्ग 1)।",
+  "instagram_caption": "सौ योजन विशाल समुद्र, और राह में आईं मोह, परीक्षा और छल की तीन कठिन चुनौतियाँ। विनम्रता, बुद्धि और साहस हो तो कोई भी बाधा बड़ी नहीं रहती। स्रोत: वाल्मीकि रामायण — सुंदर कांड (सर्ग 1)",
+  "hashtags": [
+    "HanumanJi",
+    "हनुमानजी",
+    "SundarKand",
+    "सुंदरकांड",
+    "Ramayana",
+    "रामायण",
+    "JaiBajrangbali",
+    "जयबजरंगबली",
+    "JaiShriRam",
+    "SanatanDharma",
+    "Bhakti",
+    "PrabhuLeela",
+    "HindiKahani",
+    "Shorts"
+  ],
+  "source_citation": "वाल्मीकि रामायण — सुंदर कांड (सर्ग 1)",
+  "music_mood": "epic",
+  "characters": [
+    {
+      "id": "hanuman",
+      "name": "Hanuman ji",
+      "description": "Lord Hanuman, the divine vanara deity: towering, powerfully muscular heroic build with tawny-brown skin and fine short fur, a noble vanara face with a gentle simian muzzle and deep, intense eyes, dark brown beard and long dark hair falling to the shoulders, white-and-red vertical tilak on the forehead, tall ornate golden mukut crown with a turquoise jewel and a golden halo ring behind his head, round golden earrings, a garland of white and red flowers with golden necklaces, golden armlets and wide golden bracelets, a red sash across the shoulder, an ornate golden belt with a round medallion over a teal-blue dhoti with a red waist cloth and red-and-gold borders, long tail, a massive ornate golden gada (mace) resting on his shoulder; radiant divine aura. Majestic and devotional, never comical."
+    },
+    {
+      "id": "mainaka",
+      "name": "Mainaka Parvat",
+      "description": "Mainaka Parvat: radiant celestial mountain deity standing atop a massive gleaming golden mountain rising from the sea: noble regal adult male form with glowing golden-wheat complexion, calm benevolent eyes, long dark hair, ornate golden mukut crown, white tilak, golden necklaces and armlets, modest yellow-and-gold silk dhoti and flowing angavastra, serene hospitable expression with folded hands; warm golden divine aura."
+    },
+    {
+      "id": "surasa",
+      "name": "Nagamaata Surasa",
+      "description": "Nagamaata Surasa: colossal regal celestial serpent-mother goddess rising from the ocean: luminous emerald-and-gold complexion, awe-inspiring yet dignified divine feminine face with glowing golden eyes, elaborate golden mukut encircled by serene radiant golden cobra hoods forming a halo behind her head, modest deep red silk saree with rich gold borders draped traditionally over both shoulders, ornate gold jewellery; majestic and noble, never grotesque or horror-styled."
+    },
+    {
+      "id": "simhika",
+      "name": "Simhika",
+      "description": "Simhika: mystical towering shadowy ocean rakshasi emerging partially from dark churning sea mist: translucent smoky charcoal-blue form, fierce determined glowing amber eyes, long windswept dark hair, draped in modest billowing dark grey and indigo ancient cloth swirling like ocean vapour; imposing supernatural presence, never grotesque, bloody or cartoonish."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "सौ योजन समुद्र, और रास्ते में आईं तीन अनोखी चुनौतियाँ।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Dramatic wide aerial establishing shot high over a vast shimmering sapphire-and-gold ancient ocean stretching to infinity. Hanuman ji soars forward across the sunlit horizon, body streamlined and resolute, bathed in blazing morning god-rays breaking through billowing clouds, a brilliant aura trailing behind him. Grand, awe-inspiring scale, rich warm dawn lighting, no text.",
+      "motion_prompt": "Sweeping aerial tracking shot gliding fast beside Hanuman ji as he flies straight ahead through rushing clouds; his red sash, garland, and dhoti whip fiercely in the wind while golden light beams sweep over sparkling ocean waves far below.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "प्रभु श्रीराम के कार्य हेतु, हनुमान जी महेंद्र पर्वत से उछले।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Heroic low-angle shot from the jagged ancient cliffs of Mahendra mountain covered with lush green trees and stone ridges. Hanuman ji launches powerfully skyward with eyes blazing with devotion, one fist raised ahead, radiant golden light flaring around his form beneath a glowing amber sunrise sky. Dynamic mythic scale, crisp morning atmosphere, no text.",
+      "motion_prompt": "Fast crane-up camera move tilting sharply skyward as Hanuman ji surges upward off the rocky cliff; clouds and sea spray burst outward while swirling dust and golden radiance trail behind him.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वेग से पर्वत धँस गया, और फूल पीछे उड़ चले।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Sweeping wide landscape cutaway of towering Mahendra mountain settling gently into the earth with golden dust clouds rising from fissures and forests bending in the wind. Thousands of vibrant pink, white, and red blossoms lift skyward in spiraling ribbons over the sunlit coast toward the boundless turquoise ocean. Lush ancient Bharat nature, luminous golden-hour mood, no text.",
+      "motion_prompt": "Smooth slow-motion push-in and subtle tilt-up as shimmering dust billows around the mountain base and hundreds of delicate blossoms swirl rapidly upward across the sky in rushing wind currents.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "समुद्र से स्वर्णमय मैनाक उठे, उन्होंने विश्राम का आग्रह किया।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Monumental wide shot over churning turquoise ocean waters under sunlit white clouds. A colossal gleaming golden mountain peak rises majestically from the sea, white waterfalls cascading off its gilded cliffs; Mainaka Parvat stands gracefully upon the glowing summit with folded hands and a welcoming, serene expression. Radiant mythic light, no text.",
+      "motion_prompt": "Grand crane-up establishing move revealing the towering golden peak as water cascades steeply off the cliffs and sea mist sweeps around Mainaka Parvat while warm golden rays radiate outward.",
+      "characters": [
+        "mainaka"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हनुमान जी ने प्रणाम कर स्पर्श किया, क्योंकि कार्य अधूरा था।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Medium heroic shot high above the glistening ocean beside the glowing golden crest. Hanuman ji hovers gracefully facing Mainaka Parvat, gently touching the golden peak with one respectful palm, a calm determined smile on his face, while Mainaka Parvat smiles benevolently with folded hands. Warm sunlit afternoon clouds and shimmering divine aura, no text.",
+      "motion_prompt": "Gentle orbital camera arc framing both deities against bright sunlit sky as glowing golden sparks drift from the touched mountain peak and their flowing garments ripple softly in the high-altitude breeze.",
+      "characters": [
+        "hanuman",
+        "mainaka"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "आगे देवताओं ने परीक्षा हेतु नागमाता सुरसा को भेजा।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Epic wide low-angle shot above dramatic wind-tossed indigo waters beneath towering sunlit amber-and-slate clouds. Nagamaata Surasa rises imposingly from swirling celestial mist over the sea, serene yet awe-inspiring, while Hanuman ji hovers aloft before her in radiant golden light, poised and respectful. Grand mythological contrast, dignified lighting, no text.",
+      "motion_prompt": "Slow dramatic push-in passing behind Hanuman ji toward the towering Nagamaata Surasa as swirling ocean clouds drift rapidly around her radiant crown halo and golden particles gleam across the darkening sky.",
+      "characters": [
+        "surasa",
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सुरसा ने भोजन माँगा, हनुमान जी ने लौटकर आने का वचन दिया।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Dignified medium two-shot high above churning sea clouds under warm amber light breaking through slate skies. Nagamaata Surasa leans forward majestically with a stern yet composed divine expression as she tests him, while Hanuman ji hovers respectfully opposite her with hands folded in namaste and an earnest, humble expression of sincere promise. Luminous golden aura framing Hanuman ji, no text.",
+      "motion_prompt": "Slow balanced push-in with subtle parallax gliding between Nagamaata Surasa and Hanuman ji as swirling sea mist drifts past and Hanuman ji bows slightly in respectful devotion while his garments flutter in the wind.",
+      "characters": [
+        "surasa",
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सुरसा ने विशाल मुख बढ़ाया, तो हनुमान जी भी विशाल होते गए।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Towering vertical dramatic shot framed against blazing storm-lit clouds above the roaring sea. Nagamaata Surasa looms enormous and luminous in radiant emerald-and-gold celestial splendour with a dazzling emerald-and-gold aura swelling around her, while Hanuman ji rises towering and colossal directly opposite her, matching her immense divine scale with calm unwavering majesty against thunderclouds. Majestic epic intensity, never grotesque or horror-styled, no text.",
+      "motion_prompt": "Rapid crane-out and dolly-out widening the epic vertical scale as wind-driven storm clouds rush past and expanding rings of glowing divine light swell powerfully around both Nagamaata Surasa and Hanuman ji across the vast sky.",
+      "characters": [
+        "surasa",
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अचानक अँगूठे जितने छोटे होकर, वे उनके मुख में जाकर तुरंत बाहर निकले।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Dynamic aerial close-up high above the sunlit ocean. A blazing circular ring of emerald-and-gold celestial light symbolically marks Nagamaata Surasa's luminous portal-mouth suspended amidst swirling cloud mist; tiny thumb-sized radiant Hanuman ji streaks swiftly outward right through the glowing portal like a brilliant shooting star, serene and clever with calm divine poise. Dignified symbolic composition, zero grotesque imagery, luminous sparks, no text.",
+      "motion_prompt": "Fast energetic tracking shot pushing in alongside the glowing miniature Hanuman ji as he darts smoothly out through the shimmering golden-emerald ring marking the luminous portal, leaving a vivid trail of radiant light sparks across the sky.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उनकी बुद्धि से प्रसन्न होकर, सुरसा ने आशीर्वाद दिया।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Warm golden medium-wide devotional shot as the storm clouds part into brilliant sunlight. Nagamaata Surasa smiles tenderly with serene compassionate eyes, right hand gently raised in blessing, radiating peaceful golden light toward Hanuman ji hovering respectfully with folded hands before her. Uplifting heavenly mood, luminous god-rays, no text.",
+      "motion_prompt": "Slow gentle crane-up move as brilliant sunbeams pour through parting clouds, golden sparkles drift downward from Nagamaata Surasa's raised blessing hand, and both deities glow softly in calm wind.",
+      "characters": [
+        "surasa",
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तभी राक्षसी सिंहिका ने उनकी परछाईं पकड़कर रोकना चाहा।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Dramatic high-angle shot looking sharply downward from mid-air over deep churning dark-blue ocean waters. Hanuman ji flies boldly high in the upper frame, looking alertly below; far down upon the shimmering sea surface, his shadow stretches across dark ripples as the smoky translucent silhouette of Simhika rises faintly upward from churning mist toward the shadow. Suspenseful mystical atmosphere, no gore, no text.",
+      "motion_prompt": "Tense downward parallax tracking move tilting from Hanuman ji toward the churning ocean below as smoky sea mist curls upward around Simhika's glowing amber eyes and swirling ripples tremble across the dark water.",
+      "characters": [
+        "hanuman",
+        "simhika"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "साहसी हनुमान जी ने उसका छल समझ, उसे परास्त किया।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Radiant low-angle heroic shot over the open sea breaking into bright twilight gold. Hanuman ji rises victoriously in blazing sunlight, powerful golden aura glowing like a radiant sun around him, sending shimmering waves of pure light downward across the ocean. Far below, only a faint smoky shadow dissolves harmlessly into tranquil white sea foam and sparkling water ripples. Pure symbolic victory of dharma, zero violence or blood, no text.",
+      "motion_prompt": "Confident sweeping push-in framing Hanuman ji as brilliant concentric rings of golden light rush outward and downward across the calm ocean, rapidly dispersing distant dark mist into glittering white sea spray.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "संध्या होते ही, वे सकुशल लंका के तट पर पहुँचे।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Breathtaking golden-hour wide establishing shot. Hanuman ji stands calmly upon lush emerald coastal cliffs overlooking glistening waves at sunset, looking ahead toward the distant gleaming golden spires, fortified arches, and ancient domes of Lanka city glowing softly beneath a dramatic orange-and-violet evening sky. Cinematic epic finale look, no text.",
+      "motion_prompt": "Slow majestic dolly-in from behind Hanuman ji revealing the vast sunset coastline and distant golden Lanka towers as gentle evening breeze ripples his hair, sash, and swaying coastal palm fronds.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "विनम्रता, बुद्धि और साहस से हर बाधा जीतें। जय बजरंगबली। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Hyper-realistic cinematic 3D epic mythological film frame, vertical 9:16 composition. Majestic low-angle devotional hero portrait of Hanuman ji standing tall on a sunlit coastal hilltop beneath a blazing golden sunrise halo radiating across radiant clouds, his mighty golden gada resting gracefully upon his shoulder and his right hand gently raised in peaceful blessing. Warm divine atmosphere, sharp epic detail, no text.",
+      "motion_prompt": "Uplifting slow crane-up and push-in framing Hanuman ji against the glowing golden sunrise as sweeping sunbeams, swirling flower petals, and radiant halo light particles drift gently around him while his sash waves majestically.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 9,
+    "summary": "आलेख वाल्मीकि रामायण (सुंदर कांड, सर्ग 1) और विषय-नोट्स के पूर्णतः अनुरूप है। मैनाक, नागमाता सुरसा और सिंहिका का क्रम, भाव और सिंहिका का प्रतीकात्मक अंत अत्यंत मर्यादित व सम्मानजनक ढंग से प्रस्तुत किया गया है। सभी दृश्यों के विज़ुअल और मोशन प्रॉम्प्ट्स भव्य, अहिंसक और देव-गरिमा के अनुकूल हैं तथा शब्दों की सीमा और हिंदी भाषा भी उत्कृष्ट है। कुछ सूक्ष्म शैलीगत सुधारों के साथ प्रकाशन हेतु स्वीकृत।"
+  },
+  "topic_id": "hanuman-samudra-langhan",
+  "deity": "hanuman"
+}
