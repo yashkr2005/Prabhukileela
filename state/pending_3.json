@@ -26,12 +26,16 @@
   "master": "output/2026-12-22/slot3/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: समुद्र लाँघने की तीन कठिन चुनौतियाँ\n\n── YouTube Shorts ──\nTitle: हनुमान जी का समुद्र लांघना — मैनाक, सुरसा और सिंहिका | Hanuman Ji #shorts\nDescription:\nवाल्मीकि रामायण के सुंदर कांड के अनुसार, समुद्र लाँघते समय हनुमान जी के मार्ग में मैनाक पर्वत, नागमाता सुरसा और राक्षसी सिंहिका आईं। विनम्रता, बुद्धि और साहस से उन्होंने हर बाधा पार की। स्रोत: वाल्मीकि रामायण — सुंदर कांड (सर्ग 1)।\n\n── Instagram Reels ──\nसौ योजन विशाल समुद्र, और राह में आईं मोह, परीक्षा और छल की तीन कठिन चुनौतियाँ। विनम्रता, बुद्धि और साहस हो तो कोई भी बाधा बड़ी नहीं रहती। स्रोत: वाल्मीकि रामायण — सुंदर कांड (सर्ग 1)\n\n#HanumanJi #हनुमानजी #SundarKand #सुंदरकांड #Ramayana #रामायण #JaiBajrangbali #जयबजरंगबली #JaiShriRam #SanatanDharma #Bhakti #PrabhuLeela #HindiKahani #Shorts\n\nस्रोत: वाल्मीकि रामायण — सुंदर कांड (सर्ग 1)\n",
   "telegram_file": "output/2026-12-22/slot3/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 71.7
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-22T03:05:19.552655+05:30"
 }
