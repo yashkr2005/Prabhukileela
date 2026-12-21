@@ -1,7 +1,15 @@
 {
+ "angad": {
+  "made_by": "free",
+  "sha256": "6d19f460199488c6"
+ },
  "arjuna": {
   "made_by": "free",
   "sha256": "0b842c27f9de63bd"
+ },
+ "bal_hanuman": {
+  "made_by": "free",
+  "sha256": "a49bcd6e577c2b47"
  },
  "bal_sati": {
   "made_by": "free",
@@ -55,6 +63,10 @@
   "made_by": "free",
   "sha256": "fb41de784d0dacc0"
  },
+ "jambavan": {
+  "made_by": "free",
+  "sha256": "de207a37935a66d0"
+ },
  "krishna": {
   "made_by": "free",
   "sha256": "ceca18708186f6f2"
@@ -78,6 +90,10 @@
  "rama": {
   "made_by": "user",
   "sha256": "4e51020fdda212a0"
+ },
+ "rishi": {
+  "made_by": "free",
+  "sha256": "9deb960b5383229a"
  },
  "shiva": {
   "made_by": "free",
