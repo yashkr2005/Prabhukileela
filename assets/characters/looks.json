@@ -15,6 +15,10 @@
   "made_by": "free",
   "sha256": "7622bb0500e0cebc"
  },
+ "brahmachari_vishnu": {
+  "made_by": "free",
+  "sha256": "ae5ebf34b735a150"
+ },
  "daksha": {
   "made_by": "free",
   "sha256": "0de07163ad6ecca6"
@@ -63,6 +67,10 @@
   "made_by": "free",
   "sha256": "287335b0bc5f0ae1"
  },
+ "narada": {
+  "made_by": "free",
+  "sha256": "947b411931ba587a"
+ },
  "prahlad": {
   "made_by": "free",
   "sha256": "72b4b0af3fa335e7"
@@ -78,5 +86,9 @@
  "sushena": {
   "made_by": "free",
   "sha256": "fa74970cb2f26e66"
+ },
+ "vrikasur": {
+  "made_by": "free",
+  "sha256": "6e73e9fa7ed8ccee"
  }
 }
