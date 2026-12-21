@@ -3,9 +3,21 @@
   "made_by": "free",
   "sha256": "0b842c27f9de63bd"
  },
+ "bal_sati": {
+  "made_by": "free",
+  "sha256": "d2ce60cbecc5f4f5"
+ },
  "bhishma": {
   "made_by": "free",
   "sha256": "b0486f260e1d52e5"
+ },
+ "brahma": {
+  "made_by": "free",
+  "sha256": "7622bb0500e0cebc"
+ },
+ "daksha": {
+  "made_by": "free",
+  "sha256": "0de07163ad6ecca6"
  },
  "deer_doe": {
   "made_by": "free",
@@ -46,6 +58,10 @@
  "lakshmana": {
   "made_by": "free",
   "sha256": "63f1c4f5f7534907"
+ },
+ "nandi": {
+  "made_by": "free",
+  "sha256": "287335b0bc5f0ae1"
  },
  "prahlad": {
   "made_by": "free",

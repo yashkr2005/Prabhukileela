@@ -1,0 +1,212 @@
+{
+  "title_hi": "माता सती का अटल शिव संकल्प",
+  "youtube_title": "बचपन से महादेव को पाने का माता सती का अटल संकल्प | Shiv Purana #shorts",
+  "youtube_description": "शिव पुराण की इस पावन कथा में जानिए कि कैसे ब्रह्मा जी के पुत्र दक्ष प्रजापति के घर जन्मीं माता सती ने बचपन से ही महादेव को पति रूप में पाने का अटल संकल्प लिया और कठिन नंदा व्रत से उन्हें पाया। स्रोत: शिव पुराण — रुद्र संहिता (सती खंड)।",
+  "instagram_caption": "स्वयं आदिशक्ति ने बचपन में ही महादेव को पति मान लिया था। सच्चे संकल्प और निस्वार्थ भक्ति से भगवान अवश्य मिलते हैं। स्रोत: शिव पुराण — रुद्र संहिता (सती खंड)",
+  "hashtags": [
+    "MataSati",
+    "मातासती",
+    "Mahadev",
+    "हरहरमहादेव",
+    "ShivPurana",
+    "शिवपुराण",
+    "MaaParvati",
+    "जयमाँपार्वती",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "PrabhuLeela",
+    "Shorts"
+  ],
+  "source_citation": "शिव पुराण — रुद्र संहिता (सती खंड)",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "sati",
+      "name": "Mata Sati",
+      "description": "Mata Sati: graceful, serene young goddess in her early twenties with fair radiant complexion, kind resolute lotus eyes, small red bindi, long thick black hair, modest rich red silk saree with ornate gold borders draped traditionally over both shoulders and head, delicate golden mukut crown, traditional gold necklaces, jhumka earrings and bangles; an aura of purity, dignity and deep devotion."
+    },
+    {
+      "id": "bal_sati",
+      "name": "Bal Sati",
+      "description": "Bal Sati: divine young girl (about 7 years old) with fair luminous complexion, innocent serene face with bright devoted eyes, small red bindi, long dark hair braided with jasmine flowers, modest saffron-and-red silk pavadai and dupatta draped neatly over her shoulders, delicate small gold necklace, bangles and tiny earrings; pure, peaceful and radiating quiet bhakti."
+    },
+    {
+      "id": "daksha",
+      "name": "Daksha Prajapati",
+      "description": "Daksha Prajapati: proud regal royal sage-king in his fifties, fair-wheatish complexion, broad dignified shoulders, stern proud eyes, grey-streaked dark beard and hair tied in a tall ornate knot, heavy golden mukut crown, deep maroon and saffron silk dhoti and angavastra with gold borders, sacred thread, ornate golden necklaces and armlets."
+    },
+    {
+      "id": "shiva",
+      "name": "Mahadev (Bhagwan Shiva)",
+      "description": "Lord Shiva (Mahadev): serene meditative deity with ash-smeared pale blue-grey skin, matted jata locks tied in a top-knot adorned with a crescent moon and a small stream of the river Ganga flowing from it, a third eye on the forehead above three horizontal lines of vibhuti (tripundra), blue throat (Neelkanth), a cobra (Vasuki) coiled around his neck, rudraksha garlands, tiger-skin garment at the waist, holding a trishul with a small damaru tied to it; calm, compassionate and immensely powerful; Mount Kailash behind."
+    },
+    {
+      "id": "brahma",
+      "name": "Brahma ji",
+      "description": "Lord Brahma: four-faced creator god (three faces visible), golden-ochre complexion, long white beards, four arms holding the Vedas, a kamandalu, a rudraksha mala and a lotus; white and gold garments; seated on a lotus, with his swan (hamsa) nearby."
+    },
+    {
+      "id": "nandi",
+      "name": "Nandi",
+      "description": "Nandi: majestic white bull with a calm devoted expression, decorated with golden bells, a red and gold cloth on his back, garlands of marigold, resting in devotion before Mahadev."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "स्वयं आदिशक्ति ने बचपन में ही महादेव को पति मान लिया था।",
+      "visual_prompt": "Vertical epic wide establishing shot at golden celestial dawn: a radiant blooming pink lotus surrounded by soft golden light descends gracefully from a starry indigo sky toward a majestic snow-capped peak resembling Mount Kailash in the misty distance. Luminous divine rays pierce through layered clouds, sacred atmosphere, hyper-realistic cinematic 3D mythological epic look, no text.",
+      "motion_prompt": "Slow heroic push-in toward the glowing lotus as golden light rays sweep across the clouds and tiny radiant particles swirl smoothly downward.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "शिव पुराण अनुसार, ब्रह्मा जी के पुत्र दक्ष के घर सती जन्मीं।",
+      "visual_prompt": "Vertical wide shot of the grand carved stone-and-gold courtyard of an ancient royal palace at sunrise. Daksha stands tall in the foreground on a raised marble veranda looking skyward with solemn pride as heavenly golden sunlight and delicate pink flower petals descend gently over the palace domes. Warm golden dawn lighting, rich epic atmosphere, no text.",
+      "motion_prompt": "Graceful crane-up movement revealing the sunlit palace courtyard while Daksha raises his gaze slowly and celestial flower petals drift continuously through golden sunbeams.",
+      "characters": [
+        "daksha"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "बचपन से ही माता सती शिव नाम में लीन रहने लगीं।",
+      "visual_prompt": "Vertical medium close-up inside a serene ancient palace shrine lit by glowing brass oil diyas at dusk. Bal Sati sits cross-legged on a raised silk seat with eyes peacefully closed and hands folded in deep devotion before a sacred stone Shivling adorned with fresh bilva leaves and white jasmine flowers. Soft warm amber glow illuminates her innocent radiant face, no text.",
+      "motion_prompt": "Gentle intimate dolly-in toward Bal Sati as diya flames flicker softly, subtle incense smoke curls upward, and a calm golden aura pulses faintly around the shrine.",
+      "characters": [
+        "bal_sati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर पिता दक्ष को उनकी शिव भक्ति बिल्कुल पसंद नहीं थी।",
+      "visual_prompt": "Vertical medium two-shot on a carved royal marble balcony framed by sandstone pillars at twilight. Daksha stands rigidly in the foreground with a stern, displeased brow looking sideways toward the distant misty northern peaks. Slightly behind him, Bal Sati stands peacefully with folded hands and calm unwavering eyes. Cool twilight blue shadows contrast with warm palace torchlight, no text.",
+      "motion_prompt": "Slow lateral parallax camera shift across the balcony pillars as evening breezes gently ripple Daksha's angavastra and Bal Sati's silk dupatta while Daksha turns his head sternly away.",
+      "characters": [
+        "daksha",
+        "bal_sati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "फिर भी उनका संकल्प अटल रहा, उन्होंने महादेव को ही वरा।",
+      "visual_prompt": "Vertical low-angle emotional medium shot of Sati standing gracefully on a high ancient stone terrace overlooking vast valleys beneath a deep indigo night sky glowing with a crescent moon. Her hands are joined in resolute sankalpa near her heart as she gazes upward toward the illuminated distant peaks of Kailash. Cool silvery moonlight blends with soft diya reflections on her gold border, no text.",
+      "motion_prompt": "Confident slow push-in curving slightly upward as night winds billow Sati's red silk saree gracefully and silvery moonlit clouds drift swiftly behind the mountain peaks.",
+      "characters": [
+        "sati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "महादेव को पाने के लिए सती ने कठिन नंदा व्रत और तपस्या की।",
+      "visual_prompt": "Vertical wide establishing shot of a tranquil sacred forest hermitage nestled beside a clear flowing river and snow-dusted Himalayan foothills at early sunrise. Sati sits gracefully in deep meditation on a raised woven kush-grass platform before a small glowing sacred yajna-kunda surrounded by wild white flowers and tall ancient banyan trees. Golden morning rays filter through soft mist, no text.",
+      "motion_prompt": "Sweeping gentle crane-down establishing shot moving through sunlit mist toward Sati as sacred havan smoke rises smoothly and golden light shafts glide across the river surface.",
+      "characters": [
+        "sati"
+      ],
+      "attire_changes": [
+        {
+          "id": "sati",
+          "attire": "simple modest unadorned saffron-and-ivory cotton silk saree draped traditionally over both shoulders, no heavy crown, hair braided simply, a single rudraksha mala around her neck"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उनकी अखंड साधना के तेज से तीनों लोक आलोकित हो उठे।",
+      "visual_prompt": "Vertical dramatic close-up of Sati in profound meditation at twilight, her serene face illuminated by luminous spiritual radiance, eyes gently closed and subtle peaceful smile. Delicate golden embers, sacred bilva leaves and glowing translucent light particles swirl gently upward around her in the deep indigo air beside warm flickering brass diyas, hyper-realistic cinematic depth, no text.",
+      "motion_prompt": "Smooth slow orbital push-in around Sati as golden embers and luminous particles spiral upward energetically and a serene radiant halo blooms softly behind her head.",
+      "characters": [
+        "sati"
+      ],
+      "attire_changes": [
+        {
+          "id": "sati",
+          "attire": "simple modest unadorned saffron-and-ivory cotton silk saree draped traditionally over both shoulders, no heavy crown, hair braided simply, a single rudraksha mala around her neck"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "प्रसन्न होकर महादेव प्रकट हुए और विवाह का वरदान दिया।",
+      "visual_prompt": "Vertical majestic low-angle two-shot in the luminous forest clearing awash in celestial pale blue and golden light. Mahadev stands serene and towering on a raised natural stone platform, raising his right hand gracefully in abhaya blessing toward Sati, who stands opposite him on an elevated mossy rock dais with hands folded in reverent joy and eyes glistening with devotion. Swirling divine mist behind them, no text.",
+      "motion_prompt": "Heroic slow push-in between drifting mist as Mahadev raises his blessing hand calmly, golden-white aura waves expand softly through the clearing, and sacred light rays sweep across the trees.",
+      "characters": [
+        "shiva",
+        "sati"
+      ],
+      "attire_changes": [
+        {
+          "id": "sati",
+          "attire": "simple modest unadorned saffron-and-ivory cotton silk saree draped traditionally over both shoulders, no heavy crown, hair braided simply, a single rudraksha mala around her neck"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भव्य विवाह हुआ, और स्वयं ब्रह्मा जी उसके पुरोहित बने।",
+      "visual_prompt": "Vertical grand wide shot inside a flower-decked ancient stone wedding pavilion glowing with hundreds of brass oil lamps and hanging marigold and jasmine garlands. Behind a radiant sacred havan fire, Mahadev and Sati sit gracefully side by side with folded hands and dignified serenity, while Brahma ji sits in the foreground side officiating the sacred Vedic ritual with calm composure. Shower of rose petals drifting down in warm golden light, no text.",
+      "motion_prompt": "Majestic slow dolly-out revealing the full glowing wedding pavilion as sacred firelight dances warmly across pillars and soft red rose petals rain continuously from above.",
+      "characters": [
+        "shiva",
+        "sati",
+        "brahma"
+      ],
+      "attire_changes": [
+        {
+          "id": "sati",
+          "attire": "modest rich red silk wedding saree with ornate gold borders draped traditionally over both shoulders and head, delicate golden mukut crown, traditional gold necklaces, jhumka earrings and bangles, wearing auspicious red sindoor in her hair parting"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "माता सती, महादेव संग कैलाश पर सुखपूर्वक रहने लगीं।",
+      "visual_prompt": "Vertical breathtaking wide establishing shot atop majestic snow-clad Mount Kailash bathed in serene golden sunrise and soft violet clouds. Mahadev and Sati sit side by side in peaceful divine harmony on an elevated carved stone dais overlooking endless sunlit Himalayan peaks, while Nandi rests calmly in quiet devotion nearby in the middle distance. Pure tranquil heaven-like atmosphere, no text.",
+      "motion_prompt": "Grand slow crane-up and pullback across the snowy summit as soft clouds rush gently through the valleys below and crisp golden dawn sunlight illuminates Kailash.",
+      "characters": [
+        "shiva",
+        "sati",
+        "nandi"
+      ],
+      "attire_changes": [
+        {
+          "id": "sati",
+          "attire": "modest rich red silk saree with ornate gold borders draped traditionally over both shoulders and head, delicate golden mukut crown, traditional gold necklaces, jhumka earrings and bangles, wearing auspicious red sindoor in her hair parting"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर दक्ष का अहंकार, आगे एक महायज्ञ का कारण बनने वाला था।",
+      "visual_prompt": "Vertical dramatic atmospheric medium shot inside Daksha's vast shadowy golden palace hall at dusk. Dark brooding storm clouds gather visibly beyond tall arched stone windows behind Daksha, who stands rigidly beside a grand ornate unlit ceremonial yajna altar with a cold proud expression. A single brass oil lamp flickers sharply in the heavy wind, dramatic chiaroscuro lighting, no text.",
+      "motion_prompt": "Slow suspenseful push-in toward Daksha as storm clouds churn ominously through the arched windows and wind sharply bends the lone oil lamp flame while Daksha's cloak billows.",
+      "characters": [
+        "daksha"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सच्चे संकल्प से भगवान मिलते हैं। जय माँ पार्वती। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical serene symbolic devotional shot: on an elevated smooth carved stone ledge in the foreground rests a radiant blooming pink lotus beside a sacred rudraksha mala and a brightly glowing brass diya lamp. Far in the background rises the glowing golden snow peak of Mount Kailash beneath a calm twilight sky filled with luminous golden rays. Peaceful uplifting climax, no text.",
+      "motion_prompt": "Gentle slow crane-up rising slightly above the glowing diya and lotus as the sacred flame dances calmly and luminous golden particles ascend smoothly toward distant Mount Kailash.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 8,
+    "dignity": 9,
+    "language_quality": 8,
+    "summary": "पूरी स्क्रिप्ट अत्यंत मर्यादित, भक्तिपूर्ण, दृश्य-गरिमा से पूर्ण और प्रकाशन के योग्य है। इसमें कोई critical या major त्रुटि नहीं है। स्रोत उल्लेख, शब्द-सीमा (9–13 शब्द और अंतिम दृश्य 18 शब्द), हुक, सीख और आइकॉनोग्राफी अच्छी तरह संतुलित हैं। ऊपर दिए गए छोटे भाषाई और प्रॉम्प्ट-सुधार करने से कथा और अधिक परिष्कृत व शास्त्रीय रूप से सटीक हो जाएगी।"
+  },
+  "topic_id": "parvati-sati-janm",
+  "deity": "parvati"
+}
