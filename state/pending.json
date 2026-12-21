@@ -24,12 +24,16 @@
   "master": "output/2026-12-21/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: एक शिकारी की अनजानी शिवरात्रि पूजा\n\n── YouTube Shorts ──\nTitle: अनजाने में महादेव की सबसे बड़ी पूजा — शिवरात्रि कथा #shorts\nDescription:\nशिव पुराण की पावन कथा: गुरुद्रुह नामक एक शिकारी ने शिवरात्रि की रात अनजाने में बेलपत्र और जल अर्पित कर महादेव की पूजा कर डाली। हिरण परिवार की सत्यनिष्ठा ने उसका हृदय बदल दिया और महादेव ने उसे गुह नाम तथा मुक्ति का वरदान दिया। स्रोत: शिव पुराण — कोटिरुद्र संहिता।\n\n── Instagram Reels ──\nक्या अनजाने में की गई भक्ति भी महादेव स्वीकार करते हैं? गुरुद्रुह शिकारी और सत्यनिष्ठ हिरण परिवार की यह पावन कथा सिखाती है कि करुणा ही सबसे बड़ी पूजा है। स्रोत: शिव पुराण — कोटिरुद्र संहिता\n\n#HarHarMahadev #महादेव #Shivratri #शिवरात्रि #ShivaPurana #शिवपुराण #OmNamahShivaya #SanatanDharma #Bhakti #HindiKahani #PrabhuLeela #Shorts\n\nस्रोत: शिव पुराण — कोटिरुद्र संहिता\n",
   "telegram_file": "output/2026-12-21/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 58.433333
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-21T16:36:20.085430+05:30"
 }
