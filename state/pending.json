@@ -25,12 +25,16 @@
   "master": "output/2026-12-22/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: रावण दरबार में निर्भय हनुमान जी\n\n── YouTube Shorts ──\nTitle: रावण की सभा में हनुमान जी का निर्भय संदेश | Hanuman Ji #shorts\nDescription:\nसोने की लंका के भव्य दरबार में बँधे हुए भी हनुमान जी तनिक भयभीत नहीं हुए। उन्होंने न केवल प्रभु श्रीराम का पराक्रम बताया, बल्कि रावण को भी उसके हित की बात समझाई। स्रोत: श्रीरामचरितमानस — सुंदर कांड।\n\n── Instagram Reels ──\nसोने की लंका में बँधे होने पर भी सबसे निर्भय कौन खड़ा था? सच्चा साहस यही है कि शक्ति के आगे निर्भय रहो, पर वाणी में शत्रु के लिए भी करुणा और हित की बात रखो। स्रोत: श्रीरामचरितमानस — सुंदर कांड\n\n#HanumanJi #हनुमान #Sundarkand #सुंदरकांड #Ramcharitmanas #JaiShriRam #जयबजरंगबली #SanatanDharma #Bhakti #HindiKahani #PrabhuLeela #Mythology #Shorts\n\nस्रोत: श्रीरामचरितमानस — सुंदर कांड\n",
   "telegram_file": "output/2026-12-22/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 60.5
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-22T20:02:18.085760+05:30"
 }
