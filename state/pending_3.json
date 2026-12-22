@@ -26,12 +26,16 @@
   "master": "output/2026-12-22/slot3/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: अशोक वाटिका में श्रीराम की मुद्रिका\n\n── YouTube Shorts ──\nTitle: अशोक वाटिका में माता सीता को मिली श्रीराम की मुद्रिका | Hanuman Story #shorts\nDescription:\nलंका की अंधेरी रात में जब माता सीता नितांत अकेली थीं, तब हनुमान जी ने मधुर राम कथा गाकर उन्हें प्रभु श्रीराम की मुद्रिका भेंट की और आशा का दीप जलाया। स्रोत: वाल्मीकि रामायण — सुंदर कांड एवं श्रीरामचरितमानस — सुंदर कांड।\n\n── Instagram Reels ──\nलंका की अंधेरी रात में जब हर आशा टूट रही थी, तब माता सीता के पास विश्वास की पहली किरण कैसे पहुँची? विनम्र भक्ति और प्रभु की कृपा घोर अंधकार में भी आशा जगा देती है। स्रोत: वाल्मीकि रामायण — सुंदर कांड; रामचरितमानस — सुंदर कांड\n\n#HanumanJi #हनुमानजी #MataSita #मातासीता #Ramayana #Sundarkand #सुंदरकांड #JaiShriRam #जयश्रीराम #SanatanDharma #Bhakti #HindiKahani #PrabhuLeela #Shorts\n\nस्रोत: वाल्मीकि रामायण — सुंदर कांड; श्रीरामचरितमानस — सुंदर कांड\n",
   "telegram_file": "output/2026-12-22/slot3/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 60.866667
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-22T16:11:08.310951+05:30"
 }
