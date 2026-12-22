@@ -1,13 +1,13 @@
 # Daily Hindi devotional 3D shorts → Telegram / WhatsApp
 
-Every day this pipeline makes three vertical (9:16), fast-paced, realistic cinematic 3D shorts of about 50–55 seconds in Hindi, with a new shot every 3–5 seconds. The stories come from Hanuman ji, Shri Krishna and the Bhagavad Gita, Mahadev, Shri Hari Vishnu and his avatars, Mata Parvati and the Devi, Ganesh ji, Karna and Arjuna. It sends each finished video to your Telegram (or WhatsApp, or both) at **08:00, 14:00 and 20:00 IST**, ready to upload as a YouTube Short or an Instagram Reel.
+Every day this pipeline makes three vertical (9:16), fast-paced, realistic cinematic 3D shorts of about 50–55 seconds in Hindi, with a new shot every 3–5 seconds. The stories come from Hanuman ji, Shri Krishna and the Bhagavad Gita, Mahadev, Shri Hari Vishnu and his avatars, Mata Parvati and the Devi, Ganesh ji, Karna and Arjuna. It sends each finished video to your Telegram (or WhatsApp, or both) at **15:00, 17:00 and 19:00 IST**, ready to upload as a YouTube Short or an Instagram Reel.
 
 Everything runs in GitHub Actions, so your computer does not need to be on.
 
 ```
 Video 1: made from 13:37 IST, sent at 15:00 IST.  Video 2: 15:37 → 17:00.  Video 3: 17:37 → 19:00.
 For each video:
-  start    GitHub Actions starts the "generate" job for that slot
+  start    the outside clock (cron-job.org; GitHub's own schedule as a backup) starts the run for that slot
            1. Pick today's story: weekday theme + curated story bank (with its scripture source)
            2. Gemini (free tier) writes the Hindi script and shot list
            3. A second Gemini pass acts as scholar and editor: checks the scripture,
@@ -169,7 +169,42 @@ From then on it runs by itself every day. Each run's page also has the HD master
 > **Public repository?** Your keys stay hidden: GitHub never shows secrets and blanks them out of the logs. Actions minutes and storage are free. Everything else is visible to anyone: the code, the run logs, the story history and daily scripts in `state/`, and the character pictures in `assets/characters`. Put pictures there only if you made them or have permission to share them. `.gitignore` keeps `.env`, `output/` and any pictures in the main folder out of the repository. GitHub pauses scheduled workflows in a public repository after 60 days without activity. The daily commits should prevent that; if it ever happens, GitHub emails you, and **Enable workflow** in the Actions tab restarts it.
 > **GitHub minutes:** a private repo gets 2,000 free Actions minutes a month. Three videos a day use about 120–180 minutes a day, well over that limit, so use a public repository (unlimited minutes; its secrets still stay hidden).
 > **Free daily limits:** Cloudflare's free images reset at 05:30 IST and Gemini's free limits at 13:30 IST (12:30 IST from mid-March to early November); video 1 is made from 13:37 IST, right after Gemini's reset (7 minutes past the hour, because GitHub delays or drops scheduled runs at the busy start of each hour). Cloudflare's free 10,000 neurons a day make only about 17 pictures (measured 2026-12-20), so the free route covers about one video a day. One video also uses about 13 voice requests plus 15–35 image checks of Gemini's free requests per model per day.
-> **Timing:** GitHub can start scheduled jobs late (on 2026-12-20 some ran 4–5 hours late) and sometimes drops them. So each make run also sends its own video at the exact time (straight away if that time has passed). A separate backup send run starts 18 minutes early (14:42, 16:42, 18:42) and sends only if the video wasn't sent yet, so you never get it twice. The cron lines in the workflow and `pipeline/plan.py` must match; a test checks it.
+> **Timing:** GitHub starts its own scheduled jobs late (4–5 hours on 2026-12-20, 7–10 hours on 2026-12-21/22) and sometimes drops them, so the outside clock (step 5) starts the runs on time and GitHub's cron lines are only a backup. Each make run sends its own video at the exact time (straight away if that time has passed). A separate backup send run starts 18 minutes early (14:42, 16:42, 18:42) and sends only if the video wasn't sent yet, so you never get it twice. Automatic runs never make a slot that was already made today and start nothing from 22:00 IST (step 5). The cron lines in the workflow and `pipeline/plan.py` must match; a test checks it.
+
+### 5. Outside clock: start the runs on time (cron-job.org, free, about 10 minutes)
+
+GitHub starts its own scheduled runs hours late (7–10 hours on 2026-12-21/22). [cron-job.org](https://cron-job.org) asks GitHub for a run at the exact time, and GitHub starts such runs within seconds. GitHub's own schedule stays as a backup.
+
+1. **A GitHub key for this one repository.** On GitHub: your picture → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+   - Name: `cron-job.org video clock`. Expiration: the longest offered; note the date and make a new key before it.
+   - Repository access: **Only select repositories** → this repository.
+   - Permissions → Repository permissions → **Actions: Read and write** (GitHub adds Metadata: Read-only by itself). Nothing else.
+   - **Generate token** and copy it (it is shown once). Paste it only into cron-job.org, never into a chat or a file in the repository.
+2. **Three jobs on cron-job.org.** Sign up (free) → **Dashboard → Create cronjob**:
+
+   | Field | Video 1 | Video 2 | Video 3 |
+   |---|---|---|---|
+   | Title | `Video 1` | `Video 2` | `Video 3` |
+   | Schedule | every day at 13:37 | every day at 15:37 | every day at 17:37 |
+   | Request body | `{"ref":"main","inputs":{"action":"outside-clock","slot":"1"}}` | same with `"slot":"2"` | same with `"slot":"3"` |
+
+   The same for all three:
+   - URL: `https://api.github.com/repos/<your-user>/<your-repo>/actions/workflows/daily-video.yml/dispatches`
+   - Time zone of the job: `Asia/Kolkata`. If you can't set it, use the UTC times 08:07, 10:07 and 12:07.
+   - **Advanced → Request method:** `POST`
+   - **Advanced → Headers:**
+     - `Accept: application/vnd.github+json`
+     - `Authorization: Bearer <the key from step 1>`
+     - `X-GitHub-Api-Version: 2022-11-28`
+     - `Content-Type: application/json`
+     - `User-Agent: video-clock`
+3. **Check it:** use the job's **Test run**. GitHub should answer `204` (or `200`), and a new run appears in the Actions tab within seconds. A test run is a real run: if that slot's video wasn't made today, it makes it. After 22:00 IST it starts nothing; its plan step then says "too late for today".
+
+What the outside clock's runs do (`pipeline/plan.py`):
+- Make the slot's video and send it at 15:00, 17:00 or 19:00 IST.
+- If that slot's video for today was already made, by hand or by an earlier run, they don't make it again; if it wasn't sent yet, they send it at its time.
+- GitHub's late backup runs follow the same rule. They also start nothing from 22:00 IST, and a run that only arrives after midnight does nothing.
+- Your manual runs (**Run workflow** with any other action) are never held back. They always make or send what you asked, straight away.
 
 ---
 
@@ -252,6 +287,8 @@ Still watch each video before you post it. You are the final reviewer.
 | `fal.ai can't be used (no credit)` | Add credit at [fal.ai/dashboard/billing](https://fal.ai/dashboard/billing). Until then the video uses the free route, if Cloudflare is set up. |
 | `No image generator available` | fal.ai has no key or credit, and `CLOUDFLARE_ACCOUNT_ID` / `CLOUDFLARE_API_TOKEN` are missing. Add either one. |
 | `Cloudflare's free daily image allowance is used up` | It resets at 05:30 IST. Re-run then; finished scenes are kept. |
+| Videos arrive hours late or at night | GitHub started its own schedule late. Set up the outside clock (step 5). If it is set up, check its jobs' history on cron-job.org: a `401` means the GitHub key expired or is wrong (make a new one, step 5.1). |
+| A run did nothing (`generate` and `deliver` skipped) | Open its `plan` job: the `Why:` line says why, for example "video 1 for today was already made and sent" or "too late for today". Use **Run workflow** to make one anyway. |
 
 ## Publishing notes
 

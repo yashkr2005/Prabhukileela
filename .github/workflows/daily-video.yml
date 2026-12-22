@@ -1,12 +1,16 @@
 name: Daily devotional short
 
 # Three videos a day, sent at 15:00, 17:00 and 19:00 IST (config.yaml → schedule.slots).
+# The outside clock (cron-job.org, see README) starts the runs on time: action "outside-clock" at 13:37, 15:37 and
+# 17:37 IST. GitHub's own cron lines below are only a backup, because GitHub starts them hours late. Both are
+# guarded (pipeline/plan.py): a slot already made today is not made again, and nothing starts from 22:00 IST.
+# Manual runs are never guarded.
 # GitHub cron is in UTC (IST = UTC + 5:30). pipeline/plan.py maps each cron line below to its job and slot;
 # a test checks that the two stay the same.
 on:
   schedule:
-    # Make the video, then send it at its time in the same run (made about 1 h 20 min before; 7 min past the hour,
-    # because GitHub delays or drops scheduled runs at the busy start of each hour)
+    # Backup make: makes the video, then sends it at its time in the same run (7 min past the hour, because
+    # GitHub delays or drops scheduled runs at the busy start of each hour)
     - cron: "7 8 * * *"     # 13:37 IST: video 1
     - cron: "7 10 * * *"    # 15:37 IST: video 2
     - cron: "7 12 * * *"    # 17:37 IST: video 3
@@ -20,7 +24,8 @@ on:
       action:
         description: What to run
         type: choice
-        options: [generate-and-send-now, generate, deliver-now]
+        # outside-clock: for cron-job.org (makes the slot's video unless already made today, sends it at its time)
+        options: [generate-and-send-now, generate, deliver-now, outside-clock]
         default: generate-and-send-now
       slot:
         description: "Video slot: 1 (15:00), 2 (17:00) or 3 (19:00)"
@@ -60,7 +65,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: pipeline
+          ref: ${{ github.ref_name }}   # latest commit: sees videos made by runs that finished while this one waited
+          sparse-checkout: |
+            pipeline
+            state
 
       - name: Which job and video slot
         id: plan
@@ -80,6 +88,8 @@ jobs:
       SLOT: ${{ needs.plan.outputs.slot }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # latest commit: the story history includes runs that finished while this waited
 
       - uses: actions/setup-python@v5
         with:

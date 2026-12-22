@@ -6,7 +6,7 @@ import os
 import sys
 import tempfile
 import unittest
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from unittest import mock
 
@@ -879,6 +879,15 @@ class SlotTests(unittest.TestCase):
         minute, hour = (int(x) for x in cron.split()[:2])
         return (hour * 60 + minute + 330) % 1440
 
+    @staticmethod
+    def at(hhmm: str, day: str = "2026-12-23"):
+        from pipeline.plan import IST
+        return datetime.fromisoformat(f"{day}T{hhmm}:00").replace(tzinfo=IST)
+
+    @staticmethod
+    def nothing_made(slot: int):
+        return None
+
     def test_every_cron_line_has_a_job_and_slot(self):
         from pipeline import plan
         _, on = self.workflow()
@@ -896,8 +905,9 @@ class SlotTests(unittest.TestCase):
         wf, _ = self.workflow()
         limit = wf["jobs"]["deliver"]["timeout-minutes"]
         for cron, slot in plan.GENERATE.items():
-            self.assertTrue(plan.plan("schedule", cron)["deliver"], cron)
-            self.assertFalse(plan.plan("schedule", cron)["now"], cron)   # waits for the slot time
+            p = plan.plan("schedule", cron, now=self.at(plan.cron_ist(cron)), pending=self.nothing_made)
+            self.assertTrue(p["generate"] and p["deliver"], cron)
+            self.assertFalse(p["now"], cron)   # waits for the slot time
             h, m = (int(x) for x in slot_deliver_time(slot, CFG).split(":"))
             longest_wait = h * 60 + m - self.ist_minutes(cron)          # if the video were made instantly
             self.assertLess(longest_wait + 10, limit, slot)
@@ -918,25 +928,114 @@ class SlotTests(unittest.TestCase):
 
     def test_plan_for_schedules_and_manual_runs(self):
         from pipeline.plan import plan
-        self.assertEqual(plan("schedule", "7 10 * * *"), {"generate": True, "deliver": True, "slot": 2, "now": False})
-        self.assertEqual(plan("schedule", "12 13 * * *"), {"generate": False, "deliver": True, "slot": 3, "now": False})
-        self.assertEqual(plan("workflow_dispatch", "", "generate-and-send-now", "2"),
+
+        def run(*args, at="16:00"):
+            p = plan(*args, now=self.at(at), pending=self.nothing_made)
+            return {k: p[k] for k in ("generate", "deliver", "slot", "now")}
+
+        self.assertEqual(run("schedule", "7 10 * * *"), {"generate": True, "deliver": True, "slot": 2, "now": False})
+        self.assertEqual(run("schedule", "12 13 * * *", at="18:42"),
+                         {"generate": False, "deliver": True, "slot": 3, "now": False})
+        self.assertEqual(run("workflow_dispatch", "", "generate-and-send-now", "2"),
                          {"generate": True, "deliver": True, "slot": 2, "now": True})
-        self.assertEqual(plan("workflow_dispatch", "", "deliver-now", "3")["generate"], False)
-        self.assertEqual(plan("workflow_dispatch", "", "generate", "")["deliver"], False)
+        self.assertEqual(run("workflow_dispatch", "", "deliver-now", "3")["generate"], False)
+        self.assertEqual(run("workflow_dispatch", "", "generate", "")["deliver"], False)
+        self.assertEqual(run("workflow_dispatch", "", "outside-clock", "1", at="13:37"),
+                         {"generate": True, "deliver": True, "slot": 1, "now": False})   # sends at 15:00
         with self.assertRaises(ValueError):
             plan("schedule", "0 0 * * *")
         with self.assertRaises(ValueError):
             plan("workflow_dispatch", "", "generate", "4")
+        with self.assertRaises(ValueError):
+            plan("workflow_dispatch", "", "make-everything", "1")
+
+    def test_automatic_runs_do_not_make_a_slot_already_made_today(self):
+        """The outside clock and GitHub's late backup runs skip a slot already made today (by hand or by another
+        run); if it was not sent yet, they send it at its time."""
+        from pipeline.plan import plan
+        today = {"date": "2026-12-23", "sent": False}
+        sent = {"date": "2026-12-23", "sent": True}
+        yesterday = {"date": "2026-12-22", "sent": True}
+        for args in (("schedule", "7 8 * * *", "", ""), ("workflow_dispatch", "", "outside-clock", "1")):
+            p = plan(*args, now=self.at("14:00"), pending=lambda s: sent)
+            self.assertEqual((p["generate"], p["deliver"]), (False, False), args)
+            p = plan(*args, now=self.at("14:00"), pending=lambda s: today)
+            self.assertEqual((p["generate"], p["deliver"], p["now"]), (False, True, False), args)
+            p = plan(*args, now=self.at("14:00"), pending=lambda s: yesterday)
+            self.assertEqual((p["generate"], p["deliver"]), (True, True), args)
+        # each slot is checked on its own: video 1 made today doesn't stop video 2
+        p = plan("schedule", "7 10 * * *", now=self.at("16:00"), pending=lambda s: sent if s == 1 else None)
+        self.assertTrue(p["generate"])
+        # a backup send run doesn't run at all once the video was sent
+        p = plan("schedule", "12 9 * * *", now=self.at("14:42"), pending=lambda s: sent)
+        self.assertEqual((p["generate"], p["deliver"]), (False, False))
+
+    def test_manual_runs_are_never_held_back(self):
+        from pipeline.plan import plan
+        sent = {"date": "2026-12-23", "sent": True}
+        for at in ("03:00", "14:00", "23:30"):
+            p = plan("workflow_dispatch", "", "generate-and-send-now", "1", now=self.at(at), pending=lambda s: sent)
+            self.assertEqual((p["generate"], p["deliver"], p["now"]), (True, True, True), at)
+            p = plan("workflow_dispatch", "", "deliver-now", "1", now=self.at(at), pending=lambda s: sent)
+            self.assertEqual((p["generate"], p["deliver"], p["now"]), (False, True, True), at)
+
+    def test_automatic_runs_start_nothing_at_night(self):
+        """GitHub started the 13:37/15:37/17:37 runs at 23:21, 01:15 and 02:29 IST (2026-12-21/22). A run after
+        22:00, or one that only arrives the next day, does nothing."""
+        from pipeline.plan import plan
+        for cron in ("7 8 * * *", "7 10 * * *", "7 12 * * *", "12 13 * * *"):
+            for at in ("22:00", "23:21", "01:15", "02:29", "09:00"):
+                p = plan("schedule", cron, now=self.at(at), pending=self.nothing_made)
+                self.assertEqual((p["generate"], p["deliver"]), (False, False), (cron, at))
+            p = plan("schedule", cron, now=self.at("21:18"), pending=self.nothing_made)   # late but same day
+            self.assertTrue(p["deliver"], cron)
+        for at in ("22:00", "23:59", "00:30", "05:59"):
+            p = plan("workflow_dispatch", "", "outside-clock", "2", now=self.at(at), pending=self.nothing_made)
+            self.assertEqual((p["generate"], p["deliver"]), (False, False), at)
+        p = plan("workflow_dispatch", "", "outside-clock", "2", now=self.at("15:37"), pending=self.nothing_made)
+        self.assertEqual((p["generate"], p["deliver"]), (True, True))
+
+    def test_plan_reads_the_same_state_files_as_the_pipeline(self):
+        import tempfile
+        from pipeline import plan, state
+        with tempfile.TemporaryDirectory() as d:
+            folder = Path(d)
+            with mock.patch.object(state, "STATE", folder), mock.patch.object(state, "PENDING", folder / "pending.json"), \
+                 mock.patch.object(plan, "STATE", folder):
+                for slot in (1, 2, 3):
+                    self.assertIsNone(plan.load_pending(slot))
+                    state.save_pending({"date": "2026-12-23", "slot": slot, "sent": slot == 2}, slot=slot)
+                    self.assertEqual(plan.load_pending(slot), state.load_pending(slot=slot), slot)
+                (folder / "pending_3.json").write_text("{broken")
+                self.assertIsNone(plan.load_pending(3))   # a damaged file counts as nothing made
 
     def test_plan_writes_the_github_outputs(self):
         import tempfile
         from pipeline import plan
+
+        class Clock(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return SlotTests.at("14:42")
+
         with tempfile.TemporaryDirectory() as d:
             out = Path(d) / "out"
-            with mock.patch.dict("os.environ", {"EVENT": "schedule", "SCHEDULE": "12 9 * * *", "GITHUB_OUTPUT": str(out)}):
+            with mock.patch.dict("os.environ", {"EVENT": "schedule", "SCHEDULE": "12 9 * * *", "GITHUB_OUTPUT": str(out)}), \
+                 mock.patch.object(plan, "datetime", Clock), mock.patch.object(plan, "load_pending", self.nothing_made):
                 plan.main()
             self.assertEqual(out.read_text(), "generate=false\ndeliver=true\nslot=1\nnow=\n")
+
+    def test_runs_read_the_latest_commit_and_the_outside_clock_option_exists(self):
+        """A run that waited behind another must see what that run made (the guard) and which story it used."""
+        from pipeline import plan
+        wf, on = self.workflow()
+        self.assertIn(plan.CLOCK, on["workflow_dispatch"]["inputs"]["action"]["options"])
+        self.assertEqual(sorted(on["workflow_dispatch"]["inputs"]["action"]["options"]), sorted(plan.MANUAL + (plan.CLOCK,)))
+        for job in ("plan", "generate", "deliver"):
+            checkout = next(s for s in wf["jobs"][job]["steps"] if str(s.get("uses", "")).startswith("actions/checkout"))
+            self.assertEqual(checkout["with"]["ref"], "${{ github.ref_name }}", job)
+        sparse = wf["jobs"]["plan"]["steps"][0]["with"]["sparse-checkout"].split()
+        self.assertEqual(sorted(sparse), ["pipeline", "state"])
 
     def test_jobs_follow_the_plan_and_delivery_waits_for_generation(self):
         wf, _ = self.workflow()
