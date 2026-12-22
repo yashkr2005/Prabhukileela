@@ -1,25 +1,26 @@
 {
-  "title_hi": "रावण दरबार में निर्भय हनुमान जी",
-  "youtube_title": "रावण की सभा में हनुमान जी का निर्भय संदेश | Hanuman Ji #shorts",
-  "youtube_description": "सोने की लंका के भव्य दरबार में बँधे हुए भी हनुमान जी तनिक भयभीत नहीं हुए। उन्होंने न केवल प्रभु श्रीराम का पराक्रम बताया, बल्कि रावण को भी उसके हित की बात समझाई। स्रोत: श्रीरामचरितमानस — सुंदर कांड।",
-  "instagram_caption": "सोने की लंका में बँधे होने पर भी सबसे निर्भय कौन खड़ा था? सच्चा साहस यही है कि शक्ति के आगे निर्भय रहो, पर वाणी में शत्रु के लिए भी करुणा और हित की बात रखो। स्रोत: श्रीरामचरितमानस — सुंदर कांड",
+  "title_hi": "लंका में राम नाम लिखा घर",
+  "youtube_title": "लंका में राम नाम लिखा घर | हनुमान जी और विभीषण की भेंट #shorts",
+  "youtube_description": "रात की सोने की लंका में माता सीता को खोजते हनुमान जी को एक ऐसा शांत भवन दिखा जहाँ तुलसी और राम नाम का दीपक जल रहा था। गोस्वामी तुलसीदास जी के रामचरितमानस के सुंदर कांड का यह पावन प्रसंग सिखाता है कि अंधकार के बीच भी सज्जन और सत्संग राह दिखाते हैं।",
+  "instagram_caption": "रावण की मायावी लंका में भी एक घर राम नाम के दीपक से जगमगा रहा था। अंधेरे में भी सज्जन होते हैं और सत्संग से ही जीवन को सही राह मिलती है। स्रोत: रामचरितमानस — सुंदर कांड",
   "hashtags": [
     "HanumanJi",
     "हनुमान",
-    "Sundarkand",
-    "सुंदरकांड",
+    "Vibhishana",
     "Ramcharitmanas",
+    "Sundarkand",
+    "रामचरितमानस",
+    "सुंदरकांड",
     "JaiShriRam",
-    "जयबजरंगबली",
+    "जयश्रीराम",
     "SanatanDharma",
     "Bhakti",
     "HindiKahani",
     "PrabhuLeela",
-    "Mythology",
     "Shorts"
   ],
-  "source_citation": "श्रीरामचरितमानस — सुंदर कांड",
-  "music_mood": "epic",
+  "source_citation": "रामचरितमानस — सुंदर कांड (गोस्वामी तुलसीदास)",
+  "music_mood": "devotional",
   "characters": [
     {
       "id": "hanuman",
@@ -27,183 +28,151 @@
       "description": "Lord Hanuman, the divine vanara deity: towering, powerfully muscular heroic build with tawny-brown skin and fine short fur, a noble vanara face with a gentle simian muzzle and deep, intense eyes, dark brown beard and long dark hair falling to the shoulders, white-and-red vertical tilak on the forehead, tall ornate golden mukut crown with a turquoise jewel and a golden halo ring behind his head, round golden earrings, a garland of white and red flowers with golden necklaces, golden armlets and wide golden bracelets, a red sash across the shoulder, an ornate golden belt with a round medallion over a teal-blue dhoti with a red waist cloth and red-and-gold borders, long tail, a massive ornate golden gada (mace) resting on his shoulder; radiant divine aura. Majestic and devotional, never comical."
     },
     {
-      "id": "ravana",
-      "name": "Ravana",
-      "description": "Ravana, king of Lanka: powerful, regal and proud with ten crowned heads in a row, thick moustaches, dark complexion, heavy golden armour and jewellery, rich red and black royal robes; imposing but not grotesque."
-    },
-    {
       "id": "vibhishana",
-      "name": "Vibhishana",
-      "description": "Vibhishana: noble, righteous younger brother of Ravana, tall dignified royal prince in his forties with dark bronze complexion, calm compassionate eyes, neatly trimmed beard and moustache, ornate golden crown slightly smaller than Ravana's, royal cream-and-gold silk robes with a saffron sash, golden armlets and necklaces, white vertical Vaishnava tilak on his forehead; serene, wise and truthful presence, never monstrous."
+      "name": "Vibhishana ji",
+      "description": "Vibhishana, the righteous younger brother of Ravana: dignified middle-aged man of noble build, wheatish-brown complexion, gentle calm face with compassionate devoted eyes, neatly trimmed dark beard and moustache, white-and-red vertical tilak on the forehead, dark hair tied neatly under an understated ornate golden royal crown, wearing a modest white and saffron silk dhoti with golden borders and a matching angavastra shawl draped across both shoulders, a tulsi bead mala and simple golden necklaces, subtle golden armlets and bracelets; peaceful, humble and deeply devotional."
     }
   ],
   "scenes": [
     {
-      "narration_hi": "बँधे हुए भी सोने की लंका में सबसे निर्भय कौन खड़ा था?",
-      "visual_prompt": "Vertical 9:16 low-angle wide establishing shot inside the immense golden royal court of ancient Lanka, towering gem-inlaid pillars, gleaming polished floors, blazing ornate oil braziers, and drifting incense haze. Hanuman ji stands calm and radiant in the center foreground, facing forward toward Ravana seated high on an elevated carved golden throne in the distance. Dramatic warm amber torchlight, tense epic mythological atmosphere, hyper-realistic cinematic 3D epic film look.",
-      "motion_prompt": "Slow dramatic crane push-in gliding past glowing pillars toward Hanuman ji standing unshaken in the center of the golden hall, warm firelight flickering across polished stone and embers drifting upward through the haze.",
+      "narration_hi": "रावण की लंका में राम नाम का घर भला कैसे?",
+      "visual_prompt": "Hyper-realistic 9:16 vertical wide aerial establishing shot of ancient golden Lanka at night under a deep indigo moonlit sky. Sprawling dark towering gold palaces and fortified ramparts cast heavy shadows across a misty island city, while one small modest stone dwelling nestled among the dark towers radiates a soft, serene warm golden glow. Epic mythological film look, dramatic chiaroscuro, rich volumetric night mist, no text or letters.",
+      "motion_prompt": "The camera sweeps steadily forward and slightly downward over the moonlit golden towers toward the single softly glowing dwelling below. Cool night mist drifts across the palace roofs while the distant warm radiance gently pulses.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "गोस्वामी तुलसीदास जी के रामचरितमानस के अनुसार, हनुमान जी माता सीता को खोज रहे थे।",
+      "visual_prompt": "Heroic low-angle medium shot of Hanuman ji crouched alertly on the edge of a carved golden palace terrace overlooking night Lanka. Deep moonlight rim-lights his muscular silhouette and crown as he gazes intently across the shadowed city below, composed and determined. Rich dark blue sky, distant amber torches flickering on lower ramparts, hyper-realistic cinematic 3D lighting, no text or letters.",
+      "motion_prompt": "A dynamic low-angle dolly push-in tracks around Hanuman ji as he slowly turns his head to scan the city below. His red sash, hair, and flower garland whip gently in the cool night breeze while clouds glide past the moon.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हर महल में राक्षसी वैभव था, पर कहीं शांति नहीं थी।",
+      "visual_prompt": "Atmospheric wide vertical shot inside an imposing shadowy golden palace courtyard of Lanka at night. Massive ornate carved pillars, heavy dark bronze braziers burning with sharp amber flames, opulent silk drapery hanging high in thick drifting incense smoke, harsh contrast between cold blue moonlight and stark flickering torch shadows, conveying grand pride yet spiritual emptiness. No alcohol, no meat, no footwear, no text.",
+      "motion_prompt": "The camera glides smoothly forward down the tall shadowed colonnade with strong parallax across the pillars. Torch flames flicker briskly as heavy curls of incense smoke billow across shafts of cold moonlight.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अचानक एक शांत भवन पर हनुमान जी की दृष्टि ठहर गई।",
+      "visual_prompt": "Over-the-shoulder medium-wide shot of Hanuman ji perched quietly near a shadowed rooftop arch, looking down toward a humble white-and-gold stone dwelling below glowing warmly like a peaceful sanctuary amid Lanka's dark golden towers. Dramatic depth of field, cool midnight mist in the foreground contrasting with pure warm lamp light radiating from the house below, hyper-realistic cinematic aesthetic, no text.",
+      "motion_prompt": "The camera gently pushes past Hanuman ji's shoulder and shifts focus toward the serene glowing house nestled below. Wind ripples his sash and hair while tiny warm golden light motes float upward from the peaceful courtyard.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "द्वार पर राम नाम अंकित था, आँगन में तुलसी और दीपक जगमगा रहे थे।",
+      "visual_prompt": "Vertical medium establishing shot of a serene ancient courtyard in Lanka at night. In the foreground, a lush healthy sacred Tulsi plant grows in a carved stone pedestal surrounded by glowing brass earthen diyas. Behind it stands a peaceful sandstone doorway adorned with fresh marigold garlands and intricately carved golden sacred bow-and-arrow and lotus relief emblems bathed in warm divine light, pure atmosphere of devotion, strictly no readable text or letters.",
+      "motion_prompt": "A slow reverent crane shot rises gently past the glowing brass diyas and lush Tulsi leaves toward the garlanded doorway. Warm candle flames dance softly, casting delicate moving shadows across the carved sacred lotus motifs.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भीतर से मधुर राम नाम गूँजा, और हनुमान जी चकित हो उठे।",
+      "visual_prompt": "Emotional medium close-up of Hanuman ji paused beside the shadowed outer archway of the courtyard at night. Warm golden lamp light from inside softly illuminates his gentle eyes, forehead tilak, and amazed reverent smile as he listens closely, deep indigo shadows behind him. Cinematic hyper-realistic 3D textures, deeply devotional mood, no text.",
+      "motion_prompt": "The camera performs a subtle intimate push-in toward Hanuman ji as he tilts his head slightly in joyful surprise. Soft golden light from the doorway flickers warmly across his face while night embers drift gently behind him.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हनुमान जी ने ब्राह्मण वेश में पुकारा, तो विभीषण जी स्वयं बाहर आए।",
+      "visual_prompt": "Vertical medium two-shot in the tranquil lamp-lit courtyard beside the sacred Tulsi plant at night. Hanuman ji, dressed in humble brahmin attire, stands with hands folded respectfully while calling out gently, as Vibhishana ji steps calmly out through the marigold-draped wooden doorway with hands folded in namaste and an inquiring serene expression. Soft golden diya glow, cool midnight shadows beyond the walls, no text.",
+      "motion_prompt": "A smooth slow orbit moves around the two devoted figures as Vibhishana ji steps forward gently with folded hands and Hanuman ji bows slightly in respectful greeting. Warm flickering lamp light glows on the Tulsi leaves between them.",
       "characters": [
         "hanuman",
-        "ravana"
+        "vibhishana"
       ],
       "attire_changes": [
         {
           "id": "hanuman",
-          "attire": "same ornate golden crown, necklaces, flower garland, red sash, and teal-blue dhoti with red waist cloth and gold borders, without the gada mace, thick braided golden-tinted rope wrapped loosely around his forearms"
+          "attire": "simple humble white cotton dhoti, a plain white-and-saffron cotton uttariya shawl draped modestly over both shoulders, a thin sacred thread across the chest, a small rudraksha mala around the neck; no crown, no heavy golden armour or jewellery, no mace"
         }
       ],
       "shloka": ""
     },
     {
-      "narration_hi": "ऊँचे सिंहासन पर दसमुख रावण था, और पूरा दरबार हँस रहा था।",
-      "visual_prompt": "Vertical 9:16 majestic low-angle medium shot of Ravana seated regally atop a towering throne of carved gold and deep red rubies, imposing proud posture with arms resting on the armrests, mocking disdain in his eyes. Blurred silhouettes of royal courtiers stand along marble steps below, golden arches soaring into shadow behind him, rich warm palace firelight and deep crimson shadows.",
-      "motion_prompt": "Confident slow dolly orbit around the elevated throne as Ravana's royal robes shimmer in the flickering torchlight, faint haze curling past ruby-studded pillars while distant shadows ripple.",
+      "narration_hi": "हनुमान जी ने अपना परिचय और प्रभु श्रीराम की कथा सुनाई।",
+      "visual_prompt": "Heroic low-angle medium two-shot in the serene lamp-lit courtyard at night. Hanuman ji now stands revealed in his radiant true divine form with a calm majestic aura, speaking warmly with one hand over his heart, while Vibhishana ji gazes up at him in deep wonder and reverence with folded hands beside the glowing Tulsi shrine. Warm golden light blends softly with cool moonlit mist, hyper-realistic cinematic 3D rendering, no text.",
+      "motion_prompt": "A graceful slow push-in frames Hanuman ji standing tall in his radiant divine glow as his halo shimmers gently in the night mist. Vibhishana ji bows his head slightly in awe while glowing lamp particles drift upward between them.",
       "characters": [
-        "ravana"
+        "hanuman",
+        "vibhishana"
       ],
       "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "हनुमान जी बँधे थे, पर मुख पर तनिक भय न था।",
-      "visual_prompt": "Vertical 9:16 emotional close-up of Hanuman ji standing tall in the golden court, calm fearless gaze directed upward, slight serene composure on his noble face, a soft celestial golden rim light glowing around his crown and halo ring. A thick braided golden rope is visible loosely around his lower forearms at the bottom edge of the frame. Warm shaft of overhead light slicing through incense smoke, dark blurred golden pillars behind.",
-      "motion_prompt": "Subtle intense push-in toward Hanuman ji's steady glowing eyes as warm overhead light rays sweep gently across his face and his hair and garland stir faintly in the palace breeze.",
+      "narration_hi": "वे बोले, मैं रावण का छोटा भाई और रामभक्त हूँ, दाँतों के बीच जीभ जैसा।",
+      "visual_prompt": "Emotional close-up shot of Vibhishana ji inside the peaceful courtyard at night beside a flickering brass diya. Hands folded humbly near his chest, his eyes show gentle sorrow mixed with unshakable devotion to dharma, warm amber light illuminating half his face and tulsi mala against deep cool shadows. Hyper-realistic cinematic lighting, dignified and moving, no text.",
+      "motion_prompt": "The camera creeps slowly inward as Vibhishana ji speaks softly with a calm sorrowful nod, his hands remaining folded in humility. Soft golden diya light shimmers warmly across his eyes and gentle breath drifts in the night air.",
       "characters": [
-        "hanuman"
-      ],
-      "attire_changes": [
-        {
-          "id": "hanuman",
-          "attire": "same ornate golden crown, necklaces, flower garland, red sash, and teal-blue dhoti with red waist cloth and gold borders, without the gada mace, thick braided golden-tinted rope wrapped loosely around his forearms"
-        }
-      ],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "रावण ने अहंकार से पूछा, किसके बल पर मेरी वाटिका उजाड़ी?",
-      "visual_prompt": "Vertical 9:16 dramatic medium shot of Ravana leaning slightly forward on his grand golden throne, right hand raised in an imperious questioning gesture, proud stern expression across his ten crowned heads. Tall shadowed bronze lamps burn brightly beside the throne, casting deep dramatic shadows over the polished golden floor, regal intimidating mood.",
-      "motion_prompt": "Slight upward tilt and rapid gentle zoom toward Ravana as he leans forward and sweeps his right arm outward, flames roaring brighter inside the ornate braziers behind him.",
-      "characters": [
-        "ravana"
+        "vibhishana"
       ],
       "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "हनुमान जी बोले, मैं उन्हीं श्रीराम का दूत हूँ जिनसे सृष्टि चलती है।",
-      "visual_prompt": "Vertical 9:16 heroic low-angle medium shot of Hanuman ji standing proudly erect inside the grand golden hall of Lanka, chest broad, fearless composed expression with glowing devotion in his eyes, tail sweeping gracefully behind him. Powerful warm golden backlight outlines his shoulders and crown against towering dark-gold columns, glowing dust motes swirling in the air.",
-      "motion_prompt": "Heroic low-angle push-in tilting gently upward as Hanuman ji straightens his shoulders and raises his chin, his golden halo brightening and saffron-red sash billowing softly with golden particles rising.",
+      "narration_hi": "हनुमान जी बोले, प्रभु शरणागत पर कृपा करते हैं, मुझ वानर पर भी की है।",
+      "visual_prompt": "Warm medium two-shot beside the sacred Tulsi plant and glowing brass lamps in the courtyard at night. Hanuman ji in his divine form raises one hand gently in comforting reassurance with a compassionate radiant smile toward Vibhishana ji, who listens with deep attention and rising hope. A soft golden aura blooms gently between them, cinematic hyper-realistic rendering, no text.",
+      "motion_prompt": "A gentle push-in frames both figures as Hanuman ji raises his hand warmly in reassurance and Vibhishana ji straightens slightly with quiet hope. Luminous golden dust motes swirl upward softly between them from the glowing earthen lamps.",
       "characters": [
-        "hanuman"
+        "hanuman",
+        "vibhishana"
       ],
-      "attire_changes": [
-        {
-          "id": "hanuman",
-          "attire": "same ornate golden crown, necklaces, flower garland, red sash, and teal-blue dhoti with red waist cloth and gold borders, without the gada mace, thick braided golden-tinted rope wrapped loosely around his forearms"
-        }
-      ],
+      "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "जिन्होंने शिव धनुष तोड़ा, और खर, दूषण का अंत किया।",
-      "visual_prompt": "Vertical 9:16 mythic symbolic cutaway wide shot showing an immense ancient ornate divine bow suspended above mist-covered forested mountains at deep twilight, glowing sharply with radiant blue-white and golden divine light as it breaks apart at the center into pure luminous energy beams and swirling golden sparks across dramatic storm clouds, awe-inspiring reverent mood, no characters, no gore.",
-      "motion_prompt": "Sweeping cinematic pull-back as blinding blue-gold light bursts cleanly from the center of the celestial bow, luminous embers and clouds rushing outward in slow majestic motion.",
+      "narration_hi": "प्रभु की कृपा याद कर हनुमान जी के नेत्र भीग गए, विभीषण जी आश्वस्त हुए।",
+      "visual_prompt": "Intimate emotional close-up favoring Hanuman ji inside the quiet diya-lit courtyard at night: his hands folded near his heart, quiet glistening tears of pure bhakti in his eyes reflecting the warm golden lamp light as he remembers Shri Ram's mercy. Slightly behind him in soft warm focus, Vibhishana ji watches with a deeply reassured, serene and hopeful smile and folded hands beside the softly blurred Tulsi leaves. Hyper-realistic devotional epic style, no text.",
+      "motion_prompt": "The camera holds a gentle drifting push-in as Hanuman ji closes his eyes for a brief reverent moment, golden tears glistening softly in the warm lamp light. In the background, Vibhishana ji nods calmly in reassurance while Tulsi leaves sway gently in the night breeze.",
+      "characters": [
+        "hanuman",
+        "vibhishana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उन्होंने माता सीता का पता और अशोक वाटिका का मार्ग बता दिया।",
+      "visual_prompt": "Atmospheric medium-wide vertical shot on a quiet elevated terrace of the courtyard overlooking night Lanka. Vibhishana ji extends one hand respectfully pointing into the moonlit distance toward a lush dark grove of tall Ashok trees glowing faintly beneath silver moonlight beyond the golden city walls. Hanuman ji stands beside him gazing intently toward the grove with resolute calm. Rich cinematic depth, no text.",
+      "motion_prompt": "A steady tracking shot arcs behind both figures, revealing the distant moonlit grove of Ashok trees across the misty golden ramparts. Night wind gently ripples their sashes and garments as clouds part slightly to cast silver light onto the grove.",
+      "characters": [
+        "hanuman",
+        "vibhishana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अंधेरे में भी सज्जन हैं, सत्संग राह दिखाता है। जय बजरंगबली। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Symbolic serene vertical closing shot of the sacred courtyard in night Lanka: glowing brass earthen diyas encircling the lush Tulsi plant on its carved stone pedestal, radiating warm peaceful golden light outward into the dark starry night. Distant silhouetted golden towers of Lanka rise dimly behind deep indigo mist while soft luminous particles ascend toward the bright full moon. Timeless epic devotional mood, hyper-realistic lighting, no text.",
+      "motion_prompt": "A majestic slow crane-up rises gracefully above the glowing diyas and swaying Tulsi plant into the vast starry indigo sky over Lanka. Warm golden embers and soft light particles float gently upward toward the moon.",
       "characters": [],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "क्रोध छोड़, हनुमान जी ने शत्रु को भी हित की सीख दी।",
-      "visual_prompt": "Vertical 9:16 cinematic over-the-shoulder medium shot from behind the edge of Ravana's golden throne looking across the grand pillared hall toward Hanuman ji standing centered below. Hanuman ji's posture is dignified and calm rather than hostile, bathed in a steady diagonal beam of sunlit gold cutting through the shadowy palace haze.",
-      "motion_prompt": "Slow parallax dolly sliding laterally past Ravana's silhouetted shoulder toward Hanuman ji, shafts of warm light shifting across the polished floor while incense smoke curls slowly upward.",
-      "characters": [
-        "ravana",
-        "hanuman"
-      ],
-      "attire_changes": [
-        {
-          "id": "hanuman",
-          "attire": "same ornate golden crown, necklaces, flower garland, red sash, and teal-blue dhoti with red waist cloth and gold borders, without the gada mace, thick braided golden-tinted rope wrapped loosely around his forearms"
-        }
-      ],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "राम चरन पंकज उर धरहू, लंका अचल राजु तुम्ह करहू।",
-      "visual_prompt": "Vertical 9:16 reverent luminous close-up of Hanuman ji speaking with deep bhakti and peaceful resolve, eyes shining warmly, gentle divine radiance expanding behind his ornate crown and halo inside the hushed golden court. Warm golden pollen-like light particles float softly in the foreground against a softly blurred rich amber background.",
-      "motion_prompt": "Gentle serene push-in as a soft golden aura blossoms outward behind Hanuman ji's head, tiny radiant particles drifting gracefully upward while his eyes gleam in warm steady light.",
-      "characters": [
-        "hanuman"
-      ],
-      "attire_changes": [
-        {
-          "id": "hanuman",
-          "attire": "same ornate golden crown, necklaces, flower garland, red sash, and teal-blue dhoti with red waist cloth and gold borders, without the gada mace, thick braided golden-tinted rope wrapped loosely around his forearms"
-        }
-      ],
-      "shloka": "राम चरन पंकज उर धरहू। लंका अचल राजु तुम्ह करहू॥"
-    },
-    {
-      "narration_hi": "अर्थात श्रीराम को हृदय में बसाओ, तो राज्य सदा अचल रहेगा।",
-      "visual_prompt": "Vertical 9:16 serene symbolic wide shot of two glowing pink lotus blossoms resting peacefully upon dark mirror-still sacred water, illuminated by soft golden dawn rays descending from above, delicate ripples reflecting golden light and faint floating lotus petals. Timeless spiritual mood of surrender, refuge, and enduring peace, no text, no characters.",
-      "motion_prompt": "Smooth slow crane glide downward toward the glowing pink lotuses as concentric golden ripples spread gently across the calm water and shimmering light rays drift through the morning mist.",
-      "characters": [],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "सीता जी को लौटाओ, प्रभु शरणागत को क्षमा करते हैं।",
-      "visual_prompt": "Vertical 9:16 medium shot of Hanuman ji standing firmly in the sunlit grand corridor of Lanka, compassionate yet unwavering expression as he addresses the throne above. Tall carved stone-and-gold archways rise symmetrically behind him, glowing with warm morning light streaming across the palace columns.",
-      "motion_prompt": "Steady confident tracking shot curving gently around Hanuman ji's front profile as bright morning rays sweep across his crown and garland while his red sash flutters softly.",
-      "characters": [
-        "hanuman"
-      ],
-      "attire_changes": [
-        {
-          "id": "hanuman",
-          "attire": "same ornate golden crown, necklaces, flower garland, red sash, and teal-blue dhoti with red waist cloth and gold borders, without the gada mace, thick braided golden-tinted rope wrapped loosely around his forearms"
-        }
-      ],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "सत्य सुनकर रावण हँसा, अपमान किया और मृत्युदंड का आदेश दे दिया।",
-      "visual_prompt": "Vertical 9:16 dramatic tight low-angle shot of Ravana surging slightly upward from his golden throne, furious arrogant gaze across his ten crowned heads, clenched right hand thrust downward in a severe commanding gesture. Fiery orange-red brazier light flares sharply across his heavy golden armour and crimson-black robes, intense storm-like shadows overhead.",
-      "motion_prompt": "Sudden tense push-in as Ravana throws his hand downward in wrath, fiery sparks leaping upward from the braziers and his royal cloak whipping dramatically in the rushing palace draft.",
-      "characters": [
-        "ravana"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "तभी विभीषण ने आगे बढ़कर दूत धर्म की मर्यादा याद दिलाई।",
-      "visual_prompt": "Vertical 9:16 medium two-shot in the grand golden court of Lanka showing Vibhishana stepping forward humbly yet firmly with palms joined in respectful namaste, pleading calmly with righteous conviction toward Ravana seated higher on his golden throne. Ravana turns slightly with tense furrowed brows. Warm amber side-lighting highlights the stark contrast between Vibhishana's cream-and-gold serenity and Ravana's crimson-and-black majesty.",
-      "motion_prompt": "Smooth slow dolly moving gently forward beside Vibhishana as he steps toward the throne with folded hands, robes flowing gracefully while Ravana shifts slightly in the flickering torchlight.",
-      "characters": [
-        "vibhishana",
-        "ravana"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "निर्भय होकर सत्य कहो, पर वाणी में करुणा रखो। जय बजरंगबली। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
-      "visual_prompt": "Vertical 9:16 majestic devotional low-angle hero portrait of Hanuman ji standing triumphant and unbound atop a grand sunlit stone terrace overlooking the golden spires of Lanka at glorious golden dawn, serene compassionate smile, holding his massive golden gada resting proudly on his shoulder. Brilliant warm sunrise halo glowing brightly behind his crown, saffron sky filled with drifting golden clouds and glowing light particles.",
-      "motion_prompt": "Inspiring slow crane rise and gentle pull-back revealing the radiant dawn sky behind Hanuman ji as his red sash, long hair, and garland billow triumphantly in the golden wind while blazing sunbeams fan outward.",
-      "characters": [
-        "hanuman"
-      ],
       "attire_changes": [],
       "shloka": ""
     }
   ],
   "review": {
     "scripture_accuracy": 9,
-    "dignity": 9,
-    "language_quality": 8,
-    "summary": "यह पटकथा अत्यंत सशक्त, भक्तिपूर्ण और विषय के notes के पूर्णतः अनुरूप है। श्रीरामचरितमानस सुंदर कांड की चौपाई ('राम चरन पंकज उर धरहू। लंका अचल राजु तुम्ह करहू॥') अक्षरशः सटीक है, भाषा में उचित सम्मानजनक संबोधन हैं, रावण व विभीषण का चित्रण भव्य और मर्यादित है तथा सभी दृश्यों की शब्द-सीमा सही है। कोई critical या major समस्या नहीं है; केवल दृश्य निरंतरता (scene 10), हल्के कैमरा/मोशन सुधार (scene 4, 7, 11) और सूक्ष्म हिंदी-वर्तनी व भाव-शुद्धि (scene 5, 6, 7, 9, 12) के minor सुझाव दिए गए हैं।"
+    "dignity": 10,
+    "language_quality": 9,
+    "summary": "Approved. This is a faithful, deeply reverent, and tightly paced retelling of Hanuman ji and Vibhishana ji's meeting from Goswami Tulsidas ji's Ramcharitmanas (Sundarkand). It explicitly attributes the source, preserves the canonical emotional beat of Hanuman ji's tearful gratitude ('भरे बिलोचन नीर'), follows all topic notes, uses respectful honorifics throughout, maintains canonical iconography and visual dignity, and hits every scene word-count target cleanly. Only minor refinements are suggested for strict Ramayudha audio-visual alignment, speaker clarity in Scene 9, and lamp phrasing in the visual/motion prompts."
   },
-  "topic_id": "hanuman-ravan-sabha",
+  "topic_id": "hanuman-vibhishan",
   "deity": "hanuman"
 }
