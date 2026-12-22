@@ -24,12 +24,16 @@
   "master": "output/2026-12-22/slot2/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: जब रावण ने पूँछ में आग लगवाई\n\n── YouTube Shorts ──\nTitle: जब रावण ने हनुमान जी की पूँछ में आग लगवाई | Lanka Dahan #shorts\nDescription:\nअशोक वाटिका उजाड़ने के बाद ब्रह्मास्त्र के सम्मान में हनुमान जी स्वयं बँधकर रावण के दरबार पहुँचे। जब अहंकारी रावण ने उनकी पूँछ में आग लगवाई, तो माता सीता के आशीर्वाद से अग्नि शीतल हो गई और स्वर्ण लंका जल उठी। स्रोत: वाल्मीकि रामायण — सुंदर कांड।\n\n── Instagram Reels ──\nरावण के एक अहंकारी दंड ने ही पूरी स्वर्ण लंका को धधका दिया। धर्म और सच्ची भक्ति के आगे अहंकार कभी नहीं टिकता, और माँ का आशीर्वाद हर अग्नि को शीतल कर देता है। स्रोत: वाल्मीकि रामायण — सुंदर कांड।\n\n#HanumanJi #हनुमान #LankaDahan #लंकादहन #SundarKand #सुंदरकांड #ValmikiRamayana #रामायण #JaiBajrangbali #SanatanDharma #Bhakti #Shorts\n\nस्रोत: वाल्मीकि रामायण — सुंदर कांड\n",
   "telegram_file": "output/2026-12-22/slot2/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 59.3
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-22T20:52:20.192102+05:30"
 }
