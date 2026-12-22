@@ -1,23 +1,23 @@
 {
-  "title_hi": "जब हनुमान जी अपनी शक्ति भूल गए",
-  "youtube_title": "जब हनुमान जी अपनी शक्ति भूल गए | जाम्बवान जी की सीख #shorts",
-  "youtube_description": "सौ योजन विशाल समुद्र के सामने पूरी वानर सेना निराश थी और हनुमान जी चुपचाप बैठे थे। तब वृद्ध जाम्बवान जी ने उन्हें बचपन में भूली हुई अपार शक्ति और राम काज का उद्देश्य याद दिलाया। स्रोत: वाल्मीकि रामायण — किष्किंधा कांड; श्री रामचरितमानस — किष्किंधा कांड।",
-  "instagram_caption": "क्या आप जानते हैं, स्वयं हनुमान जी भी कभी अपनी शक्ति भूल गए थे? हर मनुष्य के भीतर अपार बल छिपा है, जिसे एक सच्चा मार्गदर्शक जगा देता है। स्रोत: वाल्मीकि रामायण — किष्किंधा कांड; श्री रामचरितमानस — किष्किंधा कांड",
+  "title_hi": "जब रावण ने पूँछ में आग लगवाई",
+  "youtube_title": "जब रावण ने हनुमान जी की पूँछ में आग लगवाई | Lanka Dahan #shorts",
+  "youtube_description": "अशोक वाटिका उजाड़ने के बाद ब्रह्मास्त्र के सम्मान में हनुमान जी स्वयं बँधकर रावण के दरबार पहुँचे। जब अहंकारी रावण ने उनकी पूँछ में आग लगवाई, तो माता सीता के आशीर्वाद से अग्नि शीतल हो गई और स्वर्ण लंका जल उठी। स्रोत: वाल्मीकि रामायण — सुंदर कांड।",
+  "instagram_caption": "रावण के एक अहंकारी दंड ने ही पूरी स्वर्ण लंका को धधका दिया। धर्म और सच्ची भक्ति के आगे अहंकार कभी नहीं टिकता, और माँ का आशीर्वाद हर अग्नि को शीतल कर देता है। स्रोत: वाल्मीकि रामायण — सुंदर कांड।",
   "hashtags": [
     "HanumanJi",
     "हनुमान",
-    "Jambavan",
-    "जाम्बवान",
-    "Ramayana",
+    "LankaDahan",
+    "लंकादहन",
+    "SundarKand",
+    "सुंदरकांड",
+    "ValmikiRamayana",
     "रामायण",
-    "Ramcharitmanas",
-    "JaiShreeRam",
+    "JaiBajrangbali",
     "SanatanDharma",
     "Bhakti",
-    "HindiKahani",
     "Shorts"
   ],
-  "source_citation": "वाल्मीकि रामायण — किष्किंधा कांड; श्री रामचरितमानस — किष्किंधा कांड",
+  "source_citation": "वाल्मीकि रामायण — सुंदर कांड",
   "music_mood": "epic",
   "characters": [
     {
@@ -26,60 +26,133 @@
       "description": "Lord Hanuman, the divine vanara deity: towering, powerfully muscular heroic build with tawny-brown skin and fine short fur, a noble vanara face with a gentle simian muzzle and deep, intense eyes, dark brown beard and long dark hair falling to the shoulders, white-and-red vertical tilak on the forehead, tall ornate golden mukut crown with a turquoise jewel and a golden halo ring behind his head, round golden earrings, a garland of white and red flowers with golden necklaces, golden armlets and wide golden bracelets, a red sash across the shoulder, an ornate golden belt with a round medallion over a teal-blue dhoti with a red waist cloth and red-and-gold borders, long tail, a massive ornate golden gada (mace) resting on his shoulder; radiant divine aura. Majestic and devotional, never comical."
     },
     {
-      "id": "bal_hanuman",
-      "name": "बाल हनुमान",
-      "description": "Child Hanuman (about 5 years old): small vanara child covered in soft golden-orange fur, round joyful vanara face with a gentle simian muzzle and big bright eyes, small tail, tiny golden necklace and bracelets, little saffron dhoti, small golden crown band; full of energy, innocent and divine."
+      "id": "ravana",
+      "name": "रावण",
+      "description": "Ravana, king of Lanka: powerful, regal and proud with ten crowned heads in a row, thick moustaches, dark complexion, heavy golden armour and jewellery, rich red and black royal robes; imposing but not grotesque."
     },
     {
-      "id": "jambavan",
-      "name": "जाम्बवान जी",
-      "description": "Jambavan: wise, ancient bear king with silver-grey fur, kind deep eyes, golden ornaments and a simple royal sash, leaning on a staff; a respected elder."
+      "id": "sita",
+      "name": "माता सीता",
+      "description": "Mata Sita: graceful, serene young queen with fair complexion, kind gentle eyes, red bindi and sindoor, long braided black hair, modest red silk saree with gold border draped traditionally over both shoulders and head, elegant gold jewellery; an aura of purity and devotion."
     },
     {
-      "id": "angad",
-      "name": "युवराज अंगद",
-      "description": "Angad: noble young vanara prince of Kishkindha: athletic muscular build with warm golden-brown fur on face and body, a vanara face with a gentle simian muzzle and earnest determined eyes, long tail visible, ornate golden mukut crown, golden armlets, necklaces and bracelets, red and gold royal dhoti with a saffron waist sash; dignified, brave and youthful."
+      "id": "vibhishana",
+      "name": "विभीषण",
+      "description": "Vibhishana: noble, righteous younger brother of Ravana, dignified royal appearance, wheatish-dark complexion, calm compassionate eyes, neatly trimmed moustache, vertical Vaishnava tilak on the forehead, ornate golden crown slightly simpler than Ravana's, white-and-gold royal dhoti and saffron-bordered angavastra, layered gold necklaces and armlets; serene composed bearing."
     },
     {
-      "id": "rishi",
-      "name": "आश्रम ऋषि",
-      "description": "Ashram Rishi: elderly revered Vedic sage with serene wise face, fair-wheatish complexion, long white beard and hair tied in a top-knot jata, white vibhuti tilak on forehead, simple saffron and cream bark-cloth dhoti and upper shawl, rudraksha mala around neck, wooden kamandalu nearby; calm, gentle and compassionate."
+      "id": "lanka_guard",
+      "name": "लंका के सैनिक",
+      "description": "Lanka royal guard: tall sturdy Rakshasa soldier of Lanka in ancient epic style, dark bronze complexion, strong stern features, neatly groomed moustache, tall bronze-and-gold conical helm, deep maroon and gold armour plates over a dark dhoti, golden armlets; serious and disciplined, imposing but dignified, never grotesque or horror-like."
     }
   ],
   "scenes": [
     {
-      "narration_hi": "क्या आप जानते हैं, स्वयं हनुमान जी अपनी शक्ति भूल गए थे?",
-      "visual_prompt": "9:16 vertical wide establishing shot of the vast southern ocean at dramatic sunset twilight, towering indigo-blue waves crashing fiercely against dark ancient rocky cliffs beneath fiery crimson, amber and violet clouds. Endless shimmering sea stretching to the misty horizon conveying an insurmountable distance. Far tiny silhouettes of ancient vanara warriors stand at the cliff edge overlooking the roaring waters. Hyper-realistic epic mythological cinema lighting, atmospheric sea spray, awe-inspiring scale and tense anticipation. No text.",
-      "motion_prompt": "Sweeping aerial crane push forward over the rugged cliff edge toward the vast roaring ocean, huge waves rolling and crashing with white foam and misty sea spray drifting rapidly across golden twilight rays.",
+      "narration_hi": "रावण ने एक दंड दिया, और स्वर्ण लंका जल उठी।",
+      "visual_prompt": "9:16 vertical cinematic low-angle hero shot at twilight above ancient golden Lanka. Hanuman ji soars powerfully across the amber-orange sky without his gada, a radiant clean golden flame blazing at the tip of his long curved tail. Far below stand grand empty golden palaces and carved stone domes enveloped in bright golden flames and swirling dark smoke. Absolutely no people visible anywhere below.",
+      "motion_prompt": "A dramatic upward tracking shot glides alongside Hanuman ji as he leaps powerfully forward through rushing embers and amber smoke. His sash, hair, and glowing flame-tipped tail whip smoothly in the wind while golden light illuminates the towering spires below.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "ब्रह्मास्त्र के सम्मान में, हनुमान जी स्वयं बँधकर दरबार पहुँचे।",
+      "visual_prompt": "9:16 vertical wide establishing shot inside the monumental golden throne hall of Ravana in ancient Lanka, lined with towering carved pillars and flickering brass oil lamps. Hanuman ji stands calm, dignified, and empty-handed with luminous golden braided Brahmastra ropes loosely looped around his shoulders and arms, his face fearless and serene. Across the sunlit incense-filled hall, Ravana sits high on an elevated jewelled golden throne.",
+      "motion_prompt": "A slow, reverent dolly push-in moves between towering golden pillars toward Hanuman ji standing calm amid drifting incense haze. Warm oil lamp flames flicker gently as golden dust motes float across the shaft of twilight entering the grand hall.",
+      "characters": [
+        "hanuman",
+        "ravana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "विभीषण ने समझाया कि दूत का वध घोर अधर्म है।",
+      "visual_prompt": "9:16 vertical medium two-shot inside the opulent golden court of Lanka. Vibhishana stands respectfully beside the elevated golden throne with folded palms and a calm, earnest expression, counseling Ravana. Ravana sits tense and proud upon the throne with narrowed eyes and heavy regal posture under glowing amber torchlight.",
+      "motion_prompt": "The camera arcs gently around Vibhishana toward Ravana seated on the elevated throne. Vibhishana nods solemnly with poised stillness while amber torchlight flickers softly across their golden crowns and silk garments.",
+      "characters": [
+        "ravana",
+        "vibhishana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तब रावण ने आदेश दिया, पूँछ में आग लगा दो।",
+      "visual_prompt": "9:16 vertical dramatic over-the-shoulder shot past Hanuman ji in the lower foreground toward Ravana leaning forward angrily on his towering golden throne, raising one arm in an arrogant command. Warm dramatic side-lighting catches Ravana's ten crowned heads and deep shadows across the ornate golden court, while Hanuman ji stands upright and unshaken.",
+      "motion_prompt": "A brisk cinematic push-in rushes past Hanuman ji's steady shoulder toward Ravana's commanding posture on the throne. Silk drapery ripples slightly and flickering embers drift across the high vaulted court.",
+      "characters": [
+        "ravana",
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तेल और कपड़ा लपेटते ही, हनुमान जी की पूँछ बढ़ती गई।",
+      "visual_prompt": "9:16 vertical medium-wide shot in a vast sunlit stone courtyard of ancient golden Lanka bordered by ornate palace arches. Hanuman ji stands serene and majestic without his gada, a subtle knowing smile on his noble face, as his immensely long tail coils in huge loops across the stone floor. A focused Lanka guard carefully wraps long strips of oil-soaked saffron and white cotton cloth around a massive loop of the tail.",
+      "motion_prompt": "A smooth lateral parallax glide tracks across the courtyard as warm late-afternoon breeze stirs Hanuman ji's red sash and hair. Golden dust swirls gently around the endless coiled loops of cloth-wrapped tail stretching into the background.",
+      "characters": [
+        "hanuman",
+        "lanka_guard"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पूरी लंका का कपड़ा कम पड़ा, फिर आग लगाई गई।",
+      "visual_prompt": "9:16 vertical high-angle wide shot of the sweeping golden courtyard of Lanka at dusk. Giant spiralling coils of Hanuman ji's oil-soaked, cloth-wrapped tail fill the courtyard surrounded by emptied wooden carts and overturned clay oil jars. Hanuman ji stands serenely at the center as a clean bright orange flame blooms at the distant outer tip of his tail against the cooling dusk sky.",
+      "motion_prompt": "A majestic crane-up shot rises smoothly above the sprawling cloth-wrapped coils while bright golden flame dances steadily at the distant tip of the tail. Glowing sparks lift into the darkening sky as shadows lengthen across the empty carts.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "माता सीता की प्रार्थना से, लपटें हनुमान जी को शीतल लगीं।",
+      "visual_prompt": "9:16 vertical emotional close-up of Mata Sita seated gracefully beneath the flowering branches of the Ashoka tree in Ashoka Vatika at dusk. Her eyes are peacefully closed with palms joined in sincere prayer, a radiant soft golden glow illuminating her serene face and modest red silk saree as warm shimmering firelight sparkles float gently in the evening air.",
+      "motion_prompt": "An intimate, slow push-in glides toward Mata Sita in serene prayer beneath the swaying Ashoka leaves. Soft golden petals and luminous warm light motes drift gently past her joined hands in the twilight breeze.",
+      "characters": [
+        "sita"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वे सूक्ष्म हो बंधनों से निकले, और विशालकाय बन गए।",
+      "visual_prompt": "9:16 vertical dramatic low-angle hero shot on a towering stone palace parapet overlooking ancient Lanka at twilight. Hanuman ji stands colossal and mighty against the deep indigo sky, loosened golden ropes drifting away empty behind him, eyes glowing with righteous resolve. A luminous radiant golden aura wraps his towering form as the cloth-wrapped tip of his tail blazes cleanly far behind him.",
+      "motion_prompt": "The camera cranes steadily upward from the carved parapet, emphasizing Hanuman ji's immense heroic stature against the starlit twilight sky. His golden aura blooms brightly while loosened ropes drift downward and his sash whips boldly in the high wind.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "महलों पर कूदते हुए, उन्होंने स्वर्ण लंका धधका दी।",
+      "visual_prompt": "9:16 vertical epic wide tracking shot across the sweeping skyline of ancient golden Lanka at night. Hanuman ji leaps powerfully from one ornate golden palace roof toward another, clean golden flames and shimmering embers trailing from his blazing tail tip. Below, grand empty golden palaces, arches, and carved domes glow fiercely in golden fire and billowing amber smoke. Strictly no people visible anywhere.",
+      "motion_prompt": "A sweeping dynamic tracking shot rushes across the rooftops behind Hanuman ji's powerful mid-air leap. Luminous golden flames surge upward from the empty distant palace spires while dense ribbons of embers and amber smoke swirl dramatically across the night sky.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर चारों ओर लपटों में, केवल विभीषण का भवन सुरक्षित रहा।",
+      "visual_prompt": "9:16 vertical wide aerial establishing shot over ancient golden Lanka at night. Swirling golden flames and billowing amber smoke engulf the distant empty royal palaces on the left and right edges, while at the tranquil center stands a single untouched white-and-gold mansion surrounded by lush green garden trees, calm courtyard lamps, and cool silver moonlight reflecting on lotus ponds. Completely empty of people.",
+      "motion_prompt": "A steady, soaring aerial push-in glides toward the peaceful untouched white-and-gold mansion bathed in soft cool moonlight. Distant golden smoke drifts slowly along the outer edges while serene moonlight shimmers across the calm garden pond.",
       "characters": [],
       "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "सामने सौ योजन का विशाल समुद्र, जिसे पार करना असंभव लगा।",
-      "visual_prompt": "9:16 vertical dramatic medium-wide shot on the rocky southern seashore at dusk. Angad and Jambavan stand side by side overlooking the turbulent dark ocean under glowing red-orange evening clouds. Angad gazes across the endless horizon with tense concern while ancient Jambavan leans thoughtfully on his wooden staff beside him. Sea mist rises around wet dark boulders, wind whipping Angad's sash. Hyper-realistic epic film photography, warm rim light contrasting deep twilight blues. No text.",
-      "motion_prompt": "Slow lateral dolly tracking past wet coastal rocks as wind whips Angad's saffron sash and Jambavan's fur, waves surging violently in the background with glowing twilight clouds drifting steadily overhead.",
-      "characters": [
-        "angad",
-        "jambavan"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "अंगद जी बोले, मैं जा सकता हूँ, पर लौटने में संदेह है।",
-      "visual_prompt": "9:16 vertical medium close-up of Angad standing on the windswept rocky shore at sunset, turned slightly three-quarters toward the roaring ocean behind him. His expression blends noble courage with sober uncertainty as he speaks earnestly, looking toward his elders off-frame. Warm golden-crimson dusk light catches his golden mukut crown and fur, sea spray glistening softly in the air against deep violet storm clouds. No text.",
-      "motion_prompt": "Subtle slow push-in toward Angad's resolute yet hesitant face as he slightly turns his head back toward the stormy sea, his sash and crown ornaments fluttering in the strong ocean breeze while glowing clouds drift past.",
-      "characters": [
-        "angad"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "सब निराश थे, और हनुमान जी एक ओर चुपचाप बैठे थे।",
-      "visual_prompt": "9:16 vertical quiet contemplative medium shot on a secluded dark boulder apart from the waves at dusk. Hanuman sits calmly in deep silence with his head slightly bowed and gentle thoughtful eyes, resting peacefully with his massive golden gada leaning beside him against the stone. Fading orange sunset glows faintly on the far horizon while cool indigo twilight shadows cradle the shore. Reverent, serene and poignant atmosphere. No text.",
-      "motion_prompt": "Gentle slow arc orbit around seated Hanuman as the cool evening breeze moves his long dark hair, flower garland and red sash, distant ocean mist drifting softly across the fading amber horizon.",
+      "narration_hi": "फिर विशाल समुद्र में उतरकर, हनुमान जी ने आग बुझाई।",
+      "visual_prompt": "9:16 vertical wide serene cinematic shot at early golden dawn on the vast sparkling seashore beyond Lanka. Hanuman ji stands respectfully knee-deep in the cool turquoise ocean waves without his gada, lowering the tip of his long tail gracefully into the water as a magnificent billow of shimmering silver-white steam rises cleanly into the glowing sunrise sky.",
+      "motion_prompt": "A slow panoramic dolly pull-back reveals the vastness of the sunlit ocean around Hanuman ji. Gentle turquoise waves ripple against the sandy shore while glowing silver steam billows smoothly upward into the soft pink-and-gold dawn sky.",
       "characters": [
         "hanuman"
       ],
@@ -87,83 +160,20 @@
       "shloka": ""
     },
     {
-      "narration_hi": "वाल्मीकि रामायण के अनुसार, बाल हनुमान आश्रम में शरारत करते थे।",
-      "visual_prompt": "9:16 vertical sunlit morning shot inside a lush ancient forest ashram with thatched hermitages, sprawling banyan trees, marigold garlands and a glowing sacred havan kund. Joyful Bal Hanuman hovers playfully a couple of feet above the mossy earth near the hut, eyes sparkling with innocent mischief, while the elderly Ashram Rishi sits serenely on a mat nearby watching in gentle astonishment. Warm golden sunbeams stream diagonally through forest leaves. No text.",
-      "motion_prompt": "Soft cinematic dolly push forward through golden sunbeams as playful Bal Hanuman floats gently mid-air with his small tail swaying, incense smoke curling upward and leaves shimmering lightly in the morning breeze.",
-      "characters": [
-        "bal_hanuman",
-        "rishi"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "ऋषियों ने कोमल श्राप दिया, कोई याद दिलाएगा तभी बल याद आएगा।",
-      "visual_prompt": "9:16 vertical warm medium close-up in the dappled golden forest ashram. The elderly Ashram Rishi sits calmly with a compassionate, gentle expression, softly extending a serene aura of blessing, while innocent Bal Hanuman sits attentively before him with folded hands and wide bright eyes. Tiny shimmering golden light motes float delicately in the warm sunlit air between them under ancient forest trees. Dignified, peaceful and mystical mood. No text.",
-      "motion_prompt": "Slow gentle push-in focusing on the compassionate sage and attentive Bal Hanuman as luminous golden particles drift serenely through diagonal shafts of sunlight and soft incense smoke.",
-      "characters": [
-        "rishi",
-        "bal_hanuman"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "तब वृद्ध जाम्बवान जी उठे, और गम्भीर स्वर में बोले।",
-      "visual_prompt": "9:16 vertical heroic low-angle medium shot on the rocky southern beach at twilight. Ancient Jambavan rises tall and dignified, steadying himself with his wooden staff against the dark wet stone. His wise deep eyes shine with unwavering faith and urgency as golden rim light from the low sunset glows across his silver-grey fur and golden royal sash. Crashing ocean waves and deep blue clouds rise dramatically behind him. No text.",
-      "motion_prompt": "Steady low-angle camera push-in toward Jambavan as he stands tall and turns his resolute gaze forward, ocean wind ruffling his fur and royal sash while crashing waves spray luminous mist behind him.",
-      "characters": [
-        "jambavan"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "रामचरितमानस के अनुसार, का चुप साधि रहेहु बलवाना।",
-      "visual_prompt": "9:16 vertical dramatic side-angle two-shot on the windswept dusk seashore. Wise Jambavan leans forward slightly, speaking with deep heartfelt conviction to seated Hanuman opposite him. As the sacred words reach Hanuman, his head lifts upward in sudden awe, and the faint first shimmer of a radiant golden divine halo begins to awaken softly behind his crown against the darkening indigo sea and glowing amber sky. No text.",
-      "motion_prompt": "Slow dramatic push-in between Jambavan and Hanuman as wind rushes past them across the stone shore, Hanuman lifting his head slightly while warm golden light intensifies softly behind his crown.",
-      "characters": [
-        "jambavan",
-        "hanuman"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "पवनपुत्र, बल में पवन समान हो, राम काज हेतु ही जन्मे हो।",
-      "visual_prompt": "9:16 vertical intense emotional close-up of Hanuman's face at twilight. His deep noble eyes ignite with radiant devotion and unstoppable divine purpose, a luminous golden glow illuminating his white-and-red tilak, golden mukut crown and turquoise jewel. A blazing sacred aura blooms gently behind his head amidst swirling golden dust motes and dark dusk clouds. Hyper-realistic epic mythological cinematography, majestic and reverent. No text.",
-      "motion_prompt": "Confident close-up dolly push forward toward Hanuman's glowing determined eyes as a radiant golden aura expands steadily behind him, wind sweeping his long hair and shimmering embers swirling upward.",
-      "characters": [
-        "hanuman"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "यह सुनते ही हनुमान जी पर्वत जैसे विशाल हुए, गर्जना गूँज उठी।",
-      "visual_prompt": "9:16 vertical breathtaking extreme low-angle epic hero shot of colossal mountain-sized Hanuman standing majestically beside the turbulent southern ocean at dusk. Towering into blazing amber and indigo twilight clouds, his radiant divine form dwarfs the cliffs below as surging waves part dramatically at the shore. His massive golden gada rests powerfully on his shoulder, a blinding celestial golden halo blazing behind his crown and wind whipping his red sash across the sky. No text.",
-      "motion_prompt": "Dramatic upward crane pull-back revealing Hanuman's towering colossal scale against rushing twilight clouds, his red sash and garlands whipping powerfully in the roaring wind as golden energy waves radiate across the stormy sky and crashing sea.",
-      "characters": [
-        "hanuman"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "पूछा, लंका उखाड़ लाऊँ? जाम्बवान जी बोले, बस माता सीता का पता लाओ।",
-      "visual_prompt": "9:16 vertical awe-inspiring wide low-angle shot on the dusk seashore. Towering radiant Hanuman stands above the coastal cliff radiating intense golden light, leaning slightly toward Jambavan with fierce devotion and readiness, while calm dignified Jambavan stands steadfast on the rocky ledge in the foreground with one steady hand raised upward in wise counsel. Glowing ocean spray and dramatic twilight clouds frame their unforgettable exchange. No text.",
-      "motion_prompt": "Slow heroic parallax tracking shot across the rocky ledge highlighting wise Jambavan in the foreground and colossal glowing Hanuman behind him, rushing clouds and surging sea spray illuminated by pulsing golden aura rays.",
+      "narration_hi": "माता सीता से मिलकर, वे चूड़ामणि ले श्रीराम की ओर लौटे।",
+      "visual_prompt": "9:16 vertical devotional medium shot in the serene Ashoka Vatika bathed in soft golden sunrise beams. Mata Sita stands gracefully beneath the flowering Ashoka tree with her right hand gently raised in maternal blessing. At a respectful distance before her, Hanuman ji kneels humbly with serene devotion, carefully cradling a glowing small jewelled golden chudamani ornament within his cupped palms.",
+      "motion_prompt": "A tender slow orbit curves gently around Mata Sita blessing Hanuman ji beneath sun-drenched flowering branches. Soft morning sunbeams sweep through the garden air as glowing golden blossoms drift peacefully around them.",
       "characters": [
         "hanuman",
-        "jambavan"
+        "sita"
       ],
       "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "सबमें शक्ति है, बस मार्गदर्शक चाहिए। जय बजरंगबली, जय श्री राम। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
-      "visual_prompt": "9:16 vertical triumphant epic hero shot of Hanuman standing tall and serene at the southern cliff edge overlooking the vast sparkling ocean turning from twilight indigo to radiant golden dawn. Golden sunbeams pierce through parting clouds behind his magnificent mukut and blazing halo as he rests his massive golden gada at his side, his face filled with peaceful devotion and boundless strength ready to serve Prabhu Shri Rama. Warm celestial glow fills the frame. No text.",
-      "motion_prompt": "Majestic slow crane-up and gentle orbit around heroic Hanuman facing the brightening golden ocean horizon as luminous sunbeams sweep across glistening waves, floating flower petals and saffron cloth drifting softly in the dawn breeze.",
+      "narration_hi": "अहंकार जलता है, भक्ति शीतलता देती है। जय बजरंगबली। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "9:16 vertical radiant heroic medium portrait of Hanuman ji standing serenely on a sunlit rocky cliff at golden sunrise overlooking the calm sparkling ocean. His massive ornate golden gada rests majestically on his shoulder, his expression calm, strong, and deeply compassionate, with a bright luminous golden halo shining behind his crown and delicate petals floating in warm sunbeams.",
+      "motion_prompt": "A majestic slow push-in approaches Hanuman ji as radiant golden sunrise rays bloom brilliantly behind his halo ring. His red sash and flower garland ripple softly in the ocean breeze while golden petals and shimmering motes drift gracefully across the frame.",
       "characters": [
         "hanuman"
       ],
@@ -173,10 +183,10 @@
   ],
   "review": {
     "scripture_accuracy": 9,
-    "dignity": 9,
+    "dignity": 10,
     "language_quality": 9,
-    "summary": "यह स्क्रिप्ट अत्यंत मर्यादित, भक्तिभाव से पूर्ण और रोचक है। सभी दृश्यों की शब्द-सीमा (8–13 शब्द और अंतिम दृश्य 20 शब्द) पूरी तरह सही है, 'का चुप साधि रहेहु बलवाना' पंक्ति श्री रामचरितमानस के अनुसार सटीक है, और बाल हनुमान सहित सभी पात्रों का चित्रण गरिमामय है। कोई गंभीर या प्रमुख समस्या नहीं है, इसलिए स्क्रिप्ट प्रकाशित करने योग्य (approved) है। कुछ छोटे वर्तनी, स्रोत-उद्धरण और प्रवाह संबंधी सुधार ऊपर सुझाए गए हैं जिनसे इसकी गुणवत्ता और निखर जाएगी।"
+    "summary": "The draft script is approved. It faithfully follows the topic notes and Valmiki Ramayana Sundara Kanda narrative, handles the burning of Lanka with strict visual safety (empty palaces, no people harmed), maintains canonical iconography and high reverence across all characters, and delivers crisp 9-11 word Hindi scenes with a strong hook and clear final takeaway."
   },
-  "topic_id": "hanuman-jambavan",
+  "topic_id": "hanuman-lanka-dahan",
   "deity": "hanuman"
 }
