@@ -1,25 +1,25 @@
 {
-  "title_hi": "अशोक वाटिका में श्रीराम की मुद्रिका",
-  "youtube_title": "अशोक वाटिका में माता सीता को मिली श्रीराम की मुद्रिका | Hanuman Story #shorts",
-  "youtube_description": "लंका की अंधेरी रात में जब माता सीता नितांत अकेली थीं, तब हनुमान जी ने मधुर राम कथा गाकर उन्हें प्रभु श्रीराम की मुद्रिका भेंट की और आशा का दीप जलाया। स्रोत: वाल्मीकि रामायण — सुंदर कांड एवं श्रीरामचरितमानस — सुंदर कांड।",
-  "instagram_caption": "लंका की अंधेरी रात में जब हर आशा टूट रही थी, तब माता सीता के पास विश्वास की पहली किरण कैसे पहुँची? विनम्र भक्ति और प्रभु की कृपा घोर अंधकार में भी आशा जगा देती है। स्रोत: वाल्मीकि रामायण — सुंदर कांड; रामचरितमानस — सुंदर कांड",
+  "title_hi": "लंका में राम नाम लिखा घर",
+  "youtube_title": "लंका में राम नाम लिखा घर | हनुमान जी और विभीषण भेंट #shorts",
+  "youtube_description": "रावण की राक्षसी लंका में रात के समय माता सीता को खोजते हनुमान जी को एक शांत भवन मिला, जहाँ तुलसी का पौधा था और राम नाम का जाप हो रहा था। तुलसीदास जी के रामचरितमानस के सुंदर कांड से हनुमान जी और विभीषण जी की यह पावन भेंट हमें सिखाती है कि घोर अंधेरे में भी सज्जन होते हैं और सत्संग से ही सही राह मिलती है। स्रोत: रामचरितमानस — सुंदर कांड।",
+  "instagram_caption": "रावण की अंधेरी लंका में भी एक घर राम नाम की रोशनी से चमक रहा था। घोर अंधेरे में भी सज्जन होते हैं और सच्चा सत्संग हमेशा सही रास्ता दिखाता है। स्रोत: रामचरितमानस — सुंदर कांड",
   "hashtags": [
     "HanumanJi",
-    "हनुमानजी",
-    "MataSita",
-    "मातासीता",
-    "Ramayana",
+    "Vibhishana",
+    "Ramcharitmanas",
     "Sundarkand",
+    "हनुमान",
+    "विभीषण",
+    "रामचरितमानस",
     "सुंदरकांड",
     "JaiShriRam",
-    "जयश्रीराम",
     "SanatanDharma",
     "Bhakti",
     "HindiKahani",
-    "PrabhuLeela",
-    "Shorts"
+    "Shorts",
+    "PrabhuLeela"
   ],
-  "source_citation": "वाल्मीकि रामायण — सुंदर कांड; श्रीरामचरितमानस — सुंदर कांड",
+  "source_citation": "रामचरितमानस — सुंदर कांड",
   "music_mood": "devotional",
   "characters": [
     {
@@ -28,39 +28,24 @@
       "description": "Lord Hanuman, the divine vanara deity: towering, powerfully muscular heroic build with tawny-brown skin and fine short fur, a noble vanara face with a gentle simian muzzle and deep, intense eyes, dark brown beard and long dark hair falling to the shoulders, white-and-red vertical tilak on the forehead, tall ornate golden mukut crown with a turquoise jewel and a golden halo ring behind his head, round golden earrings, a garland of white and red flowers with golden necklaces, golden armlets and wide golden bracelets, a red sash across the shoulder, an ornate golden belt with a round medallion over a teal-blue dhoti with a red waist cloth and red-and-gold borders, long tail, a massive ornate golden gada (mace) resting on his shoulder; radiant divine aura. Majestic and devotional, never comical."
     },
     {
-      "id": "sita",
-      "name": "Mata Sita",
-      "description": "Mata Sita: graceful, serene young queen with fair complexion, kind gentle eyes, red bindi and sindoor, long braided black hair, modest red silk saree with gold border draped traditionally over both shoulders and head, elegant gold jewellery; an aura of purity and devotion."
+      "id": "vibhishana",
+      "name": "Vibhishana",
+      "description": "Vibhishana: noble, serene younger brother of Ravana, dignified middle-aged man with warm dusky-bronze complexion, calm wise eyes brimming with quiet devotion, neat black beard and moustache, dark hair tied back with a modest golden crown band, vertical white tilak on forehead, wearing a spotless ivory-white and saffron-gold silk dhoti with a matching draped angavastra shawl, minimal modest gold armlets and a sacred tulsi mala around his neck; humble, composed and pure-hearted presence."
     }
   ],
   "scenes": [
     {
-      "narration_hi": "लंका की अंधेरी रात में, जब हर आशा टूट रही थी, तभी चमत्कार हुआ।",
-      "visual_prompt": "9:16 vertical hyper-realistic cinematic 3D wide establishing shot of ancient Ashok Vatika garden in Lanka at midnight, towering stone palace walls in the far misty background, a majestic ancient Shinshapa tree covered in crimson Ashoka blossoms glowing under silvery moonlight, soft blue-silver mist drifting over the stone ground, serene and poignant epic mood.",
-      "motion_prompt": "Smooth cinematic crane-down push-in through silver moonlit mist toward the glowing crimson Ashoka tree, as soft night breeze sways the branches and red petals drift gently downward.",
+      "narration_hi": "रावण की लंका में, क्या कोई राम भक्त रह सकता है?",
+      "visual_prompt": "9:16 vertical cinematic wide aerial establishing shot of ancient golden Lanka at midnight, towering opulent dark stone-and-gold palaces gleaming dimly beneath drifting indigo clouds and a silver moon, torches flickering across silent ramparts; amidst the vast shadowed city, a single peaceful white-stone dwelling glows softly with warm serene golden light. Atmospheric, epic mythological realism, dramatic contrast between cool night shadows and one pure beacon of warmth. No text or letters.",
+      "motion_prompt": "Smooth slow crane down pushing steadily toward the single softly glowing house amidst the vast moonlit city of Lanka, while silver clouds drift across the night sky and distant torches flicker gently.",
       "characters": [],
       "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "अशोक वाटिका में पहरे के बीच, दुखी माता सीता श्रीराम का स्मरण करती थीं।",
-      "visual_prompt": "9:16 vertical cinematic 3D medium shot of frail, sorrowful yet dignified Mata Sita seated serenely on a stone platform beneath the gnarled Shinshapa tree, hands resting calmly in quiet prayer, wearing a simple muted yellow-saffron saree, soft silvery moonlight illuminating her face; far in the dark background, distant shadowed silhouettes of female palace guards sleeping quietly in deep shadow, never grotesque or frightening.",
-      "motion_prompt": "Slow reverent dolly-in toward Mata Sita as she bows her head slightly in silent remembrance, gentle moonlight shimmering on her saree and drifting Ashoka leaves swirling softly past in the foreground.",
-      "characters": [
-        "sita"
-      ],
-      "attire_changes": [
-        {
-          "id": "sita",
-          "attire": "simple modest faded yellow-saffron silk saree draped traditionally over both shoulders and head, single long dark braid, minimal subtle ornaments"
-        }
-      ],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "ऊपर पत्तों में छिपे हनुमान जी ने सोचा, अचानक गया तो माँ डर जाएँगी।",
-      "visual_prompt": "9:16 vertical cinematic 3D low-angle medium shot looking up into the dense, crimson-blossomed branches of the moonlit Shinshapa tree; Hanuman ji perched quietly and protectively among the leaves, gazing downward with deep compassion, concern, and noble reverence, soft silver moonlight and warm divine rim-light outlining his silhouette.",
-      "motion_prompt": "Gentle upward parallax camera tilt through rustling Ashoka leaves toward Hanuman ji as he subtly leans forward to look down with watchful tenderness, his hair and garlands swaying lightly in the night wind.",
+      "narration_hi": "तुलसीदास जी के रामचरितमानस के अनुसार, हनुमान जी माता सीता को खोजते थे।",
+      "visual_prompt": "9:16 vertical low-angle medium shot of Hanuman ji crouched alertly on a carved golden palace rooftop balcony in midnight Lanka, gazing intently across sprawling illuminated towers and courtyards bathed in deep blue moonlight. His expression is focused, compassionate and vigilant, warm rim light brushing his shoulder and crown, cool indigo mist drifting through the valley below. Hyper-realistic cinematic mythological lighting.",
+      "motion_prompt": "Confident slow dolly orbit around Hanuman ji as he subtly turns his head scanning the vast moonlit palaces below, his red waist cloth, sash and long hair whipping gently in the night breeze.",
       "characters": [
         "hanuman"
       ],
@@ -68,132 +53,129 @@
       "shloka": ""
     },
     {
-      "narration_hi": "उन्होंने मधुर स्वर में अयोध्या, वनवास, स्वर्ण मृग और सुग्रीव की कथा गाई।",
-      "visual_prompt": "9:16 vertical cinematic 3D emotional close-up of Hanuman ji nestled among dark green leaves and glowing red Ashoka flowers, eyes gently half-closed in serene devotion, singing softly in a calm reverent expression, a faint golden aura glowing warmly around him against the deep indigo night sky.",
-      "motion_prompt": "Slow intimate push-in toward Hanuman ji as his chest rises gently in calm chant and warm golden firefly-like particles of light bloom softly around the moonlit Ashoka blossoms.",
-      "characters": [
-        "hanuman"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "श्रीराम का नाम सुनते ही, माता सीता ने चौंककर ऊपर की ओर देखा।",
-      "visual_prompt": "9:16 vertical cinematic 3D emotional close-up of Mata Sita seated beneath the tree, her tear-rimmed eyes widening with sudden astonishment and hope as she lifts her face upward toward the moonlit canopy, silver moonlight reflecting on her gentle features.",
-      "motion_prompt": "Tight emotional push-in as Mata Sita gracefully lifts her head upward in quiet wonder, her eyes catching the silver moonlight while red Ashoka petals float slowly past.",
-      "characters": [
-        "sita"
-      ],
-      "attire_changes": [
-        {
-          "id": "sita",
-          "attire": "simple modest faded yellow-saffron silk saree draped traditionally over both shoulders and head, single long dark braid, minimal subtle ornaments"
-        }
-      ],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "तभी प्रभु के नाम वाली स्वर्ण मुद्रिका, ऊपर से गोद में आ गिरी।",
-      "visual_prompt": "9:16 vertical cinematic 3D close-up shot focusing on an ornate royal golden signet ring with an intricate sacred emblem glowing with warm divine golden light as it lands softly into Mata Sita's faded yellow-saffron saree lap, crimson Ashoka petals scattered beside it in silver moonlight, no text or letters visible.",
-      "motion_prompt": "Smooth vertical tracking shot following the glowing golden ring as it settles softly into the folds of the yellow saree, radiating warm golden light beams across the petals.",
-      "characters": [
-        "sita"
-      ],
-      "attire_changes": [
-        {
-          "id": "sita",
-          "attire": "simple modest faded yellow-saffron silk saree draped traditionally over both shoulders and head, single long dark braid, minimal subtle ornaments"
-        }
-      ],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "मुद्रिका पहचान माँ रो पड़ीं, पर संदेह हुआ, कहीं रावण की माया न हो।",
-      "visual_prompt": "9:16 vertical cinematic 3D emotional close-up of Mata Sita cradling the radiant golden signet ring gently in both palms near her heart, glistening tears streaming down her cheeks, her expression mixing deep longing and brief hesitant doubt in the cool silver moonlight.",
-      "motion_prompt": "Gentle orbiting close-up around Mata Sita as golden light from the ring illuminates her tearful face, her gaze shifting softly from the glowing ring toward the shadowed tree above.",
-      "characters": [
-        "sita"
-      ],
-      "attire_changes": [
-        {
-          "id": "sita",
-          "attire": "simple modest faded yellow-saffron silk saree draped traditionally over both shoulders and head, single long dark braid, minimal subtle ornaments"
-        }
-      ],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "हनुमान जी हाथ जोड़कर सामने आए और रामदूत के रूप में अपना परिचय दिया।",
-      "visual_prompt": "9:16 vertical cinematic 3D medium shot in moonlit Ashok Vatika showing Hanuman ji standing humbly before Mata Sita at a respectful distance, bowing slightly with both palms joined together in devout namaskar, gentle reassuring eyes and noble serene posture.",
-      "motion_prompt": "Confident medium dolly-in as Hanuman ji lowers his head humbly with joined palms in greeting, golden aura softly glowing behind him and his red sash swaying in the breeze.",
-      "characters": [
-        "hanuman",
-        "sita"
-      ],
-      "attire_changes": [
-        {
-          "id": "sita",
-          "attire": "simple modest faded yellow-saffron silk saree draped traditionally over both shoulders and head, single long dark braid, minimal subtle ornaments"
-        }
-      ],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "उन्होंने प्रभु का संदेश सुनाया, और लक्ष्मण जी की चिंता भी बताई।",
-      "visual_prompt": "9:16 vertical cinematic 3D medium two-shot under the crimson-blossomed Shinshapa tree: Mata Sita seated gracefully with the glowing ring held gently in her hand, her face filled with quiet relief and attentiveness, while Hanuman ji bows respectfully before her with folded hands, speaking gently in warm moonlit glow.",
-      "motion_prompt": "Slow sweeping arc camera movement connecting Hanuman ji and Mata Sita, warm golden light softly brightening the space between them as gentle wind stirs the hanging Ashoka blossoms.",
-      "characters": [
-        "hanuman",
-        "sita"
-      ],
-      "attire_changes": [
-        {
-          "id": "sita",
-          "attire": "simple modest faded yellow-saffron silk saree draped traditionally over both shoulders and head, single long dark braid, minimal subtle ornaments"
-        }
-      ],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "भावुक माँ ने आशीर्वाद दिया, अजर अमर गुननिधि सुत होहू।",
-      "visual_prompt": "9:16 vertical cinematic 3D medium close-up of Mata Sita smiling through tears of maternal grace, raising her right hand gently in abhaya mudra blessing toward Hanuman ji, warm golden divine radiance flowing softly from her palm in the moonlit garden.",
-      "motion_prompt": "Reverent push-in on Mata Sita as she raises her hand smoothly in blessing, soft golden light rays expanding gently outward and glowing embers of divine grace drifting through the air.",
-      "characters": [
-        "sita"
-      ],
-      "attire_changes": [
-        {
-          "id": "sita",
-          "attire": "simple modest faded yellow-saffron silk saree draped traditionally over both shoulders and head, single long dark braid, minimal subtle ornaments"
-        }
-      ],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "अंधेरी लंका में वह मुद्रिका, आशा की पहली किरण बन गई।",
-      "visual_prompt": "9:16 vertical cinematic 3D heroic low-angle medium shot of Hanuman ji bowing his head gracefully with closed eyes and folded hands, bathed in warm golden divine light piercing through the dark moonlit canopy, crimson Ashoka petals swirling gently around his radiant halo.",
-      "motion_prompt": "Majestic low-angle crane-up and slow orbit around Hanuman ji as golden light rays pour down through the branches and crimson petals swirl smoothly around his serene form.",
-      "characters": [
-        "hanuman"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "विनम्र भक्ति अंधकार में भी आशा जगाती है। जय बजरंगबली। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
-      "visual_prompt": "9:16 vertical cinematic 3D wide serene shot of the ancient Shinshapa tree in Ashok Vatika bathed in radiant golden-silver light piercing the midnight clouds, glowing crimson Ashoka flowers and shimmering golden particles filling the peaceful garden with hope and devotion.",
-      "motion_prompt": "Slow majestic pull-back and crane-up above the luminous Ashoka canopy as golden moonbeams sweep across the dark sky and glowing petals rise gently into the night.",
+      "narration_hi": "हर महल में राक्षसी वैभव था, पर एक शांत भवन अलग दिखा।",
+      "visual_prompt": "9:16 vertical wide tracking perspective down a grand ancient cobbled avenue of midnight Lanka lined with imposing, heavy gold-and-obsidian palatial facades glowing with fiery red torches, leading the eye straight to a remarkably modest, graceful white-stone dwelling at the end of the lane radiating quiet warm golden lamp light. Deep shadows, serene contrast, rich epic textures, no text or watermarks.",
+      "motion_prompt": "Steady gliding forward dolly shot down the shadowed grand lane toward the tranquil illuminated white-stone house, floating dust motes and warm light rays shimmering gently around its entrance.",
       "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वहाँ राम नाम अंकित था, आँगन में तुलसी, भीतर मधुर राम जाप।",
+      "visual_prompt": "9:16 vertical serene medium shot inside a quiet traditional white-stone courtyard at night; a lush green sacred tulsi plant grows in a carved sandstone pedestal surrounded by glowing clay ghee diyas and marigold garlands, leading to an arched wooden doorway intricately carved with a glowing golden bow-and-arrow emblem and lotus motifs. Warm honey-toned diya illumination radiates peaceful devotion against the cool starlit sky. Strictly no text, no letters, no captions.",
+      "motion_prompt": "Slow gentle push-in toward the carved glowing bow-and-arrow doorway past the sacred tulsi plant, as warm ghee diya flames sway softly, delicate jasmine incense smoke curls upward and tiny golden light particles drift through the courtyard.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हनुमान जी चकित हुए, इस अंधेरी नगरी में यह सज्जन कौन है?",
+      "visual_prompt": "9:16 vertical emotional close-up shot of Hanuman ji standing just outside the softly lit courtyard entrance at night, his noble face illuminated on one side by warm golden diya glow and on the other by cool silver moonlight. His deep eyes shine with gentle wonder, reverence and peaceful curiosity, subtle awe touching his expression. Shallow depth of field, soft golden bokeh behind him.",
+      "motion_prompt": "Intimate slow push-in toward Hanuman ji as his eyes soften with wonder and he tilts his head slightly toward the courtyard glow, warm golden light flickering delicately across his brow and ornaments.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "ब्राह्मण वेश में वे पुकारे, तो भीतर से विभीषण जी बाहर आए।",
+      "visual_prompt": "9:16 vertical medium two-shot at the softly lit courtyard threshold at night; Hanuman ji dressed humbly in brahmin disguise stands calmly on the left near the blooming tulsi pedestal, while Vibhishana steps reverently out through the arched white-stone doorway on the right surrounded by warm glowing ghee diyas. Both carry serene, dignified expressions of quiet surprise and mutual respect. Modest traditional attire, rich night lighting, no text.",
+      "motion_prompt": "Gentle parallax tracking shot moving slowly across the courtyard as Vibhishana steps calmly into the warm diya glow and brings his palms together in greeting, flickering lamplight dancing across the sandstone pillars.",
+      "characters": [
+        "hanuman",
+        "vibhishana"
+      ],
+      "attire_changes": [
+        {
+          "id": "hanuman",
+          "attire": "simple humble white cotton dhoti and cream angavastra shawl draped across both shoulders, no crown, no heavy golden jewellery or gada, wearing a simple tulsi mala and holding a wooden walking staff"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वे बोले, मैं रावण का छोटा भाई, पर मन से राम भक्त हूँ।",
+      "visual_prompt": "9:16 vertical emotional medium close-up of Vibhishana standing in the tranquil night courtyard, hands folded earnestly over his chest in humble devotion, gentle glistening eyes filled with sincere longing for Shri Rama, sacred tulsi mala resting on his ivory-and-saffron shawl. Soft warm diya light illuminates his noble face with deep shadowed spires of distant Lanka faintly blurred behind him.",
+      "motion_prompt": "Tender slow push-in on Vibhishana as he bows his head slightly with deep humility and quiet longing, warm lamplight glowing gently across his folded hands while soft night air stirs his draped shawl.",
+      "characters": [
+        "vibhishana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जैसे दाँतों के बीच बेचारी जीभ, वैसे ही इन राक्षसों में रहता हूँ।",
+      "visual_prompt": "9:16 vertical poignant side two-shot inside the peaceful moonlit courtyard; Vibhishana stands speaking earnestly with calm vulnerability and hands gently opened, while Hanuman ji in simple brahmin attire listens intently with deep empathy and warm reassuring eyes. The sacred tulsi plant glows between them beneath towering dark shadowed silhouettes of Lanka palaces rising ominously behind the low courtyard wall.",
+      "motion_prompt": "Slow contemplative dolly slide from left to right framing both Vibhishana and Hanuman ji against the looming dark palace towers behind the courtyard wall, gentle breeze rustling the tulsi leaves and golden diya shadows rippling along the stone floor.",
+      "characters": [
+        "hanuman",
+        "vibhishana"
+      ],
+      "attire_changes": [
+        {
+          "id": "hanuman",
+          "attire": "simple humble white cotton dhoti and cream angavastra shawl draped across both shoulders, no crown, no heavy golden jewellery or gada, wearing a simple tulsi mala and holding a wooden walking staff"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हनुमान जी बोले, प्रभु शरणागत पर कृपा करते हैं, मुझ साधारण वानर पर भी।",
+      "visual_prompt": "9:16 vertical majestic low-angle hero shot of Hanuman ji standing inside the quiet courtyard revealed in his radiant true divine form with golden crown, teal-and-red dhoti and ornate gada resting calmly at his side, one hand raised gently in gracious reassurance and blessing, a luminous warm golden aura blooming around him behind the sacred tulsi plant. Serene, compassionate, powerful cinematic realism.",
+      "motion_prompt": "Inspiring slow crane rise and push-in on Hanuman ji as his radiant golden halo intensifies smoothly, warm divine light rays sweeping outward across the courtyard and glowing petals drifting softly through the night air.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हर्षित विभीषण जी ने अशोक वाटिका में माता सीता का पता बताया।",
+      "visual_prompt": "9:16 vertical warm medium two-shot in the glowing courtyard; Vibhishana beams with joyful relief and reverent devotion, turning slightly to gesture respectfully toward a distant lush moonlit garden grove beyond the courtyard terrace, while Hanuman ji watches intently with a calm, deeply grateful smile. Warm golden diya light embraces both figures against the silver-lit night sky.",
+      "motion_prompt": "Smooth slow arc dolly linking Vibhishana and Hanuman ji as Vibhishana raises his arm gracefully toward the distant silver-lit grove and Hanuman ji nods with resolute gratitude, soft golden embers and jasmine petals drifting past.",
+      "characters": [
+        "hanuman",
+        "vibhishana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सत्संग से राह पाकर, हनुमान जी अशोक वाटिका की ओर बढ़ चले।",
+      "visual_prompt": "9:16 vertical dynamic wide low-angle hero shot of Hanuman ji standing atop a high moonlit stone terrace above Lanka, poised to move forward toward a vast dense emerald garden canopy (Ashoka Vatika) shimmering under cool moonlight in the distance. His saffron-red sash, long hair and tail sweep heroically in the rushing wind, glowing golden aura outlining his silhouette against deep indigo clouds.",
+      "motion_prompt": "Sweeping cinematic pull-back and upward tilt tracking Hanuman ji as his sash, hair and tail billow strongly in the wind and he launches forward in a graceful straight-bodied heroic leap across the moonlit sky toward the distant grove.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सीख यही, अंधेरे में भी सज्जन होते हैं, सत्संग से राह मिलती है।",
+      "visual_prompt": "9:16 vertical serene poetic close-up cutaway of a single glowing clay ghee diya resting beside the lush sacred tulsi plant on a carved sandstone pedestal, its steady golden flame shining warmly and purely against the vast dark midnight silhouettes of Lanka in the background. Quiet reverence, soft golden rays, timeless mythological beauty, no text or watermarks.",
+      "motion_prompt": "Calm slow push-in toward the steady golden flame of the clay diya beside the tulsi leaves, warm light expanding gently outward into the surrounding darkness as delicate golden particles float upward like prayers.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जय बजरंगबली, जय श्री राम। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "9:16 vertical triumphant epic medium low-angle shot of Hanuman ji standing gracefully upon a high golden spire overlooking Lanka just as the very first soft saffron rays of dawn touch the distant horizon; his eyes are serene and full of bhakti, palms joined humbly in namaste with his golden gada resting against his shoulder, radiant divine halo glowing softly behind his crown. Uplifting, majestic, devotional closing frame.",
+      "motion_prompt": "Grand slow crane push-in circling slightly toward Hanuman ji standing with folded hands as the first golden dawn light sweeps across his face and crown, clouds rushing softly behind him and luminous light motes drifting across the frame.",
+      "characters": [
+        "hanuman"
+      ],
       "attire_changes": [],
       "shloka": ""
     }
   ],
   "review": {
-    "scripture_accuracy": 8,
-    "dignity": 9,
+    "scripture_accuracy": 9,
+    "dignity": 10,
     "language_quality": 8,
-    "summary": "Approved. This is a deeply reverent, emotionally resonant, and visually dignified script that faithfully follows the topic notes, honors canonical restraint (Mata Sita in a simple faded yellow-saffron saree with a single braid, non-grotesque shadowed rakshasis, zero gore, respectful distance and namaskar), quotes the Ramcharitmanas blessing accurately, and stays cleanly within short-form word limits. Only minor polish suggestions are noted: clarifying the Valmiki/Tulsidas blending in the caption/description, smoothing a few Hindi phrasing and TTS comma choices, tightening the Scene 1 hook, aligning Scene 11's visual with its narration about the ring, and verifying whether Hanuman ji's dhoti color is intentionally locked in the channel registry."
+    "summary": "This is a deeply reverent, accurate, well-paced script that faithfully follows Tulsidas's Ramcharitmanas (Sundarkand) and explicitly cites the source as requested. Every note from the topic brief is honored, dignity and visual modesty are exemplary, there are no invented verses or English words in narration, and scene lengths stay within limits. Approved with only minor Hindi polish, scriptural-nuance and AI-motion refinements suggested."
   },
-  "topic_id": "hanuman-ashok-vatika",
+  "topic_id": "hanuman-vibhishan",
   "deity": "hanuman"
 }
