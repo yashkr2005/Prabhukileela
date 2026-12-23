@@ -1,80 +1,141 @@
 {
-  "title_hi": "किस ऋतु में बसते हैं श्रीकृष्ण?",
-  "youtube_title": "गीता 10.35: महीनों में मार्गशीर्ष, ऋतुओं में वसंत मैं हूँ | Shri Krishna #shorts",
-  "youtube_description": "कुरुक्षेत्र में अर्जुन के प्रश्न पर भगवान श्रीकृष्ण ने अपनी दिव्य विभूतियों का वर्णन किया। श्रीकृष्ण बताते हैं कि सामवेद के गीतों में बृहत्साम, छंदों में गायत्री, महीनों में पावन मार्गशीर्ष और ऋतुओं में फूलों वाला वसंत वे स्वयं हैं। स्रोत: श्रीमद्भगवद्गीता — अध्याय 10, श्लोक 35।",
-  "instagram_caption": "क्या आपने कभी सोचा है, श्रीकृष्ण किन दिव्य रूपों में सबसे पहले दिखते हैं? श्रीकृष्ण कहते हैं कि पावन मंत्रों, मार्गशीर्ष की धुंधली सुबह और खिलते वसंत में प्रभु स्वयं बसते हैं, बस हर सुंदर पल में ईश्वर को देखने की दृष्टि चाहिए। स्रोत: श्रीमद्भगवद्गीता — अध्याय 10, श्लोक 35",
+  "title_hi": "स्वर्ग का पारिजात वृक्ष द्वारका कैसे आया",
+  "youtube_title": "स्वर्ग का पारिजात वृक्ष द्वारका कैसे आया? | Shri Krishna Leela #shorts",
+  "youtube_description": "नरकासुर विजय के बाद जब भगवान श्री कृष्ण और सत्यभामा जी स्वर्गलोक पहुँचे, तब माता अदिति के कुंडल लौटाकर वे देवताओं का प्रिय पारिजात वृक्ष द्वारका कैसे ले आए? जानिए यह दिव्य और प्रेरणादायक कथा, जिसका वर्णन श्रीमद्भागवत महापुराण के दशम स्कंध अध्याय 59 में मिलता है।",
+  "instagram_caption": "जानिए, देवराज इंद्र का अहंकार मिटाकर स्वर्ग का अमर पारिजात वृक्ष द्वारका के आँगन में कैसे पहुँचा। इस पावन लीला की सीख है कि अहंकार नहीं, विनम्रता ही मनुष्य की सच्ची शोभा है। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 59)",
   "hashtags": [
-    "BhagavadGita",
-    "श्रीमद्भगवद्गीता",
     "ShriKrishna",
     "श्रीकृष्ण",
-    "GitaJayanti",
-    "गीताजयंती",
-    "GitaGyan",
-    "Margashirsha",
+    "ParijatVriksha",
+    "पारिजात",
+    "Dwarka",
+    "ShrimadBhagavatam",
+    "KrishnaLeela",
     "SanatanDharma",
     "Bhakti",
-    "GayatriMantra",
-    "PrabhuLeela",
+    "HindiKahani",
+    "Prabhulila",
     "Shorts"
   ],
-  "source_citation": "श्रीमद्भगवद्गीता — अध्याय 10, श्लोक 35",
+  "source_citation": "श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 59)",
   "music_mood": "devotional",
   "characters": [
     {
       "id": "krishna",
-      "name": "Bhagwan Shri Krishna",
-      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, peacock feather set in a golden mukut, tilak on forehead, yellow silk pitambar dhoti and dupatta, vaijayanti flower garland, golden ornaments, a bansuri (flute) in hand or tucked at the waist; radiant serene aura."
+      "name": "भगवान श्री कृष्ण",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura."
     },
     {
-      "id": "arjuna",
-      "name": "Arjuna",
-      "description": "Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, focused determined eyes, golden mukut, polished golden armour over white and gold attire, holding the mighty bow Gandiva, quiver of arrows on his back."
+      "id": "satyabhama",
+      "name": "माता सत्यभामा",
+      "description": "Satyabhama ji: graceful young queen of Dwarka, warm fair complexion, expressive lotus eyes, red bindi and sindoor, long dark hair adorned with jasmine and gold hair ornaments, modest royal emerald-green and gold silk saree draped traditionally over both shoulders, ornate golden crown band, layered gold necklaces, bangles and earrings; dignified, joyful and loving presence."
     },
     {
-      "id": "sage_devotee",
-      "name": "Vedic Rishi",
-      "description": "Ancient Vedic rishi, man in his fifties with fair wheatish complexion, serene meditative face, silver-streaked beard and hair tied in a top-knot, sandalwood tilak on forehead, simple unstitched saffron-white dhoti and cotton angavastra draped over the shoulder, rudraksha mala around the neck and in hand; calm and deeply devotional."
+      "id": "indra",
+      "name": "देवराज इंद्र",
+      "description": "Indra, king of the devas: regal, fair complexion, ornate golden crown and armour, holding the glowing vajra (thunderbolt), seated on the white multi-tusked elephant Airavata among the clouds."
     },
     {
-      "id": "farmer",
-      "name": "Ancient Indian Farmer",
-      "description": "Humble ancient Indian farmer in his forties, warm brown wheatish complexion, gentle weathered face with a grateful smile, short dark hair, simple unstitched off-white cotton dhoti and light ochre shoulder cloth, barefoot on the earthy field path; dignified and timeless."
+      "id": "aditi",
+      "name": "माता अदिति",
+      "description": "Mata Aditi: serene venerable mother of the devas, radiant fair complexion, gentle compassionate eyes, silver-streaked dark hair tied gracefully, modest cream-white and gold silk saree draped over her shoulders and head, subtle golden jewellery and forehead bindi; maternal, divine and luminous aura."
+    },
+    {
+      "id": "garuda",
+      "name": "गरुड़ जी",
+      "description": "Garuda ji: majestic divine golden eagle mount of Lord Vishnu and Shri Krishna, colossal wingspan of gleaming gold and deep crimson feathers, noble sharp golden beak, radiant fierce yet devoted eyes, small golden crown on head and golden ankle rings; grand, powerful and reverent."
     }
   ],
   "scenes": [
     {
-      "narration_hi": "क्या आपने कभी सोचा है, श्रीकृष्ण किन रूपों में सबसे पहले दिखते हैं?",
-      "visual_prompt": "Wide establishing cinematic vertical shot at dawn, a cold misty morning over an ancient tranquil river ghat with carved stone steps and flowering trees, a single brass diya glowing warmly on the steps, pale golden sunbeams piercing thick winter fog, serene and contemplative mood, no text or modern objects.",
-      "motion_prompt": "Slow gentle push-in over the misty river toward the glowing diya as winter fog drifts softly across the water and golden light rays brighten between the trees.",
+      "narration_hi": "क्या आप जानते हैं, स्वर्ग का पारिजात वृक्ष द्वारका कैसे पहुँचा?",
+      "visual_prompt": "Wide low-angle establishing shot in a vertical 9:16 frame of a breathtaking celestial Parijat tree standing in a grand ancient gold-and-marble courtyard of Dwarka at golden twilight. Its lush branches glow softly with countless delicate white star-shaped blossoms with bright saffron-orange stems. Fragrant petals drift gently through warm amber light beams above flickering brass oil lamps. Regal, mystical and wondrous mood, hyper-realistic cinematic 3D epic look.",
+      "motion_prompt": "A slow upward crane shot tilts along the glowing trunk toward the blossoming canopy while golden light rays sweep across the courtyard and white-and-orange flowers drift softly in the warm breeze.",
       "characters": [],
       "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "कुरुक्षेत्र में अर्जुन के मन में भी, यही पावन जिज्ञासा उठी थी।",
-      "visual_prompt": "Wide dramatic low-angle vertical shot on the vast ancient battlefield of Kurukshetra just before dawn, an ornate golden chariot halted between distant silhouettes of army banners, Arjuna seated thoughtfully with his bow resting lowered, conflicted earnest expression, soft amber sunrise breaking through swirling dust and mist.",
-      "motion_prompt": "Slow cinematic dolly arc around the golden chariot as dawn mist and dust swirl gently past and distant battle banners ripple in the morning wind.",
+      "narration_hi": "नरकासुर विजय के बाद, श्रीकृष्ण और सत्यभामा जी स्वर्गलोक पहुँचे।",
+      "visual_prompt": "Wide majestic aerial shot in a vertical 9:16 frame of Krishna and Satyabhama riding serenely atop Garuda as they soar above sunlit sea of fluffy golden clouds toward gleaming white-marble and gold palaces of Swarga floating in the bright dawn sky. Krishna looks calmly ahead with a serene smile while Satyabhama admires the heavenly realm. Grand, luminous and joyful mood.",
+      "motion_prompt": "A sweeping tracking shot flies smoothly alongside Garuda as his massive golden wings sweep steadily through swirling golden clouds and glowing sunbeams rush past, Krishna and Satyabhama's silk garments flowing in the high-altitude wind.",
       "characters": [
-        "arjuna"
+        "krishna",
+        "satyabhama",
+        "garuda"
       ],
       "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "उन्होंने पूछा, हे प्रभु, इस विशाल संसार में आपका ध्यान कैसे करूँ?",
-      "visual_prompt": "Emotional medium close-up vertical shot of Arjuna inside the golden chariot on Kurukshetra, hands folded in humble reverence, earnest searching eyes gazing upward toward a warm golden glow, wind softly brushing his hair and golden ornaments, quiet sunrise light.",
-      "motion_prompt": "Gentle push-in toward Arjuna's face as he tilts his gaze slightly upward with reverent eyes and his hair and garments sway smoothly in the breeze.",
+      "narration_hi": "वहाँ उन्होंने माता अदिति को, उनके दिव्य कुंडल सादर लौटाए।",
+      "visual_prompt": "Warm medium shot inside an ornate pillared celestial palace hall of Swarga with glowing marble arches and floral garlands. Krishna stands humbly bowing slightly as He presents a radiant pair of gleaming golden sun-like earrings on a golden lotus platter to Mata Aditi, who smiles warmly with tearful gratitude and maternal blessing. Soft golden morning sunlight streams across the hall.",
+      "motion_prompt": "A gentle push-in moves closer to the glowing earrings as Krishna bows His head respectfully and Mata Aditi raises her hand slowly in a loving blessing, sunlit dust motes floating through the warm rays.",
       "characters": [
-        "arjuna"
+        "krishna",
+        "aditi"
       ],
       "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "तब भगवान श्रीकृष्ण ने मुस्कुराते हुए, अपनी दिव्य विभूतियों का रहस्य बताया।",
-      "visual_prompt": "Heroic low-angle medium vertical shot of Bhagwan Shri Krishna standing calmly on the ornate golden chariot on Kurukshetra, serene knowing smile, radiant golden halo blooming gently behind His peacock-feathered crown, warm sunrise illuminating His flowing yellow silk dupatta and flower garland against glowing morning clouds.",
-      "motion_prompt": "Confident slow upward crane and push-in as golden light expands behind Bhagwan Shri Krishna, His yellow dupatta billowing softly while warm dust motes shimmer around Him.",
+      "narration_hi": "देवराज इंद्र ने प्रसन्न होकर, प्रभु का भव्य सत्कार किया।",
+      "visual_prompt": "Grand wide regal shot in the sunlit marbled courtyard of Indraloka decorated with hanging marigold garlands, glowing brass lamps and ornate golden pillars. Indra stands beside his royal entrance welcoming Krishna and Satyabhama with folded hands and a pleased respectful expression. Krishna offers a calm benevolent smile while Satyabhama stands gracefully beside Him. Bright celebratory pastel morning sky.",
+      "motion_prompt": "A smooth slow orbit curves across the welcoming courtyard as fragrant flower petals shower gently from above and Indra bows slightly with folded hands while silk banners flutter softly behind them.",
+      "characters": [
+        "indra",
+        "krishna",
+        "satyabhama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तभी सत्यभामा जी की दृष्टि, सुगंधित पारिजात वृक्ष पर पड़ी।",
+      "visual_prompt": "Enchanting medium-wide shot inside Indra's lush celestial garden bathed in soft golden afternoon light. Satyabhama stands looking upward in pure wonder and delight beneath the towering luminous Parijat tree laden with dense star-shaped snowy-white blossoms with bright saffron-orange stems. Delicate sparkling mist rises softly from the blooming branches and carpet of fallen blossoms.",
+      "motion_prompt": "A graceful dolly-in glides toward Satyabhama as she gently turns her gaze upward in awe, glowing mist swirling around the swaying flowering branches and white-and-orange blossoms drifting softly down around her.",
+      "characters": [
+        "satyabhama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उन्होंने प्रेम से, इस वृक्ष को द्वारका ले जाने की इच्छा जताई।",
+      "visual_prompt": "Warm medium two-shot beneath the glowing flowering canopy of the Parijat tree in Swarga. Satyabhama turns lovingly toward Krishna, gesturing gracefully toward the radiant branches above with an eager gentle smile. Krishna listens intently with an affectionate knowing smile and sparkling lotus eyes. Warm dappled golden sunlight illuminates their faces and silks.",
+      "motion_prompt": "A slow intimate parallax moves subtly around Krishna and Satyabhama as petals drift past their shoulders and golden shafts of sunlight shimmer across the blossoms overhead while Satyabhama softly gestures toward the tree.",
+      "characters": [
+        "krishna",
+        "satyabhama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भगवान श्री कृष्ण ने, वह पावन वृक्ष गरुड़ जी पर रख लिया।",
+      "visual_prompt": "Heroic low-angle wide shot in the sunlit garden of Swarga. Krishna effortlessly guides the massive radiant Parijat tree, its golden-lit roots glowing softly with divine energy and its full canopy bursting with white-and-orange flowers, gently onto the broad back of Garuda hovering reverently in the sky beside Him. Swirling golden dust and blooming petals rise around them in a grand divine aura.",
+      "motion_prompt": "A confident low-angle push-in pulls upward as radiant golden particles swirl gracefully around the glowing roots and branches while Garuda steadies his mighty golden wings in midair and Krishna's yellow pitambar ripples in the breeze.",
+      "characters": [
+        "krishna",
+        "garuda"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तभी अभिमानवश देवराज इंद्र ने, उन्हें तुरंत रोक दिया।",
+      "visual_prompt": "Dramatic low-angle shot against gathering silver-gold storm clouds in the celestial sky. Indra sits high and imposing on the white elephant Airavata, holding his glowing vajra raised in stubborn pride, brows furrowed and expression arrogant as distant faint flashes of golden lightning ripple behind the clouds. Tense yet dignified mythological mood.",
+      "motion_prompt": "A slow dramatic crane-up rises toward Indra as dark silver clouds billow briskly behind him, faint lightning glowing softly around the vajra and his royal cloak rippling powerfully in the rising wind.",
+      "characters": [
+        "indra"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर श्रीकृष्ण के दिव्य तेज से, उनका अहंकार पल भर में टूटा।",
+      "visual_prompt": "Epic radiant wide shot in the high celestial skies. Krishna stands completely calm and serene with a gentle unshakeable smile as a magnificent blazing golden halo and expanding concentric waves of pure peaceful white-gold divine light radiate from Him, effortlessly sweeping away the dark storm clouds across the heavens. Majestic, luminous and completely non-violent display of supreme power.",
+      "motion_prompt": "A sweeping pullback reveals immense concentric waves of shimmering golden light expanding outward from Krishna, clearing the billowing clouds smoothly while bright sparks of pure light whirl through the sky and His peacock feather and silks ripple gently.",
       "characters": [
         "krishna"
       ],
@@ -82,86 +143,52 @@
       "shloka": ""
     },
     {
-      "narration_hi": "बृहत्साम तथा साम्नां गायत्री छन्दसामहम्। मासानां मार्गशीर्षोऽहमृतूनां कुसुमाकरः॥",
-      "visual_prompt": "Majestic vertical medium shot of Bhagwan Shri Krishna bathed in transcendent celestial morning light, right hand gently raised in peaceful blessing and teaching posture, luminous golden particles swirling gracefully in the air, serene sunlit sky framing His radiant form over Kurukshetra.",
-      "motion_prompt": "Smooth slow orbit around Bhagwan Shri Krishna as glowing golden light rays sweep across the clouds and radiant particles spiral softly upward around His aura.",
+      "narration_hi": "प्रभु की महिमा याद कर, इंद्र लज्जित होकर नतमस्तक हो गए।",
+      "visual_prompt": "Emotional medium shot under serene clearing golden skies in Swarga. Indra stands humbled on a marble cloud terrace, his head bowed deeply in shame and reverence, hands folded humbly in repentance while soft warm beams of divine sunlight fall peacefully across his golden armour and crown. Quiet, moving and deeply respectful mood.",
+      "motion_prompt": "A gentle slow push-in moves toward Indra as he lowers his head respectfully with folded hands, warm sunlit rays brightening softly around him while faint wisps of white clouds drift calmly past.",
       "characters": [
-        "krishna"
-      ],
-      "attire_changes": [],
-      "shloka": "बृहत्साम तथा साम्नां गायत्री छन्दसामहम्। मासानां मार्गशीर्षोऽहमृतूनां कुसुमाकरः॥"
-    },
-    {
-      "narration_hi": "श्रीकृष्ण बोले, सामवेद के गीतों में बृहत्साम और छंदों में गायत्री मैं हूँ।",
-      "visual_prompt": "Serene medium vertical shot at a quiet ancient riverside ashram during misty blue dawn, sage_devotee seated peacefully on a woven grass mat with closed eyes and rudraksha mala resting calmly in his hands, chanting softly beside a glowing clay diya, fragrant white incense smoke rising through golden sunrise beams beneath banyan branches.",
-      "motion_prompt": "Gentle tracking push-in through warm dawn light beams as delicate curls of incense smoke drift upward and the diya flame flickers softly before the peaceful sage.",
-      "characters": [
-        "sage_devotee"
+        "indra"
       ],
       "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "महीनों में पावन मार्गशीर्ष, जहाँ ठंडी धुंधली सुबह मन को शांत करती है।",
-      "visual_prompt": "Atmospheric wide vertical shot of a crisp cold misty morning in ancient Bharat, silver winter fog gliding over a tranquil sacred river and old stone temple steps adorned with marigold garlands, soft pale golden sun rising behind distant forested hills, flock of birds gliding peacefully across amber mist, no text.",
-      "motion_prompt": "Smooth gliding aerial dolly over the calm river as cool morning mist rolls gently over the water and birds fly softly through the rising golden light.",
+      "narration_hi": "श्रीकृष्ण ने वह वृक्ष, द्वारका में सत्यभामा जी के आँगन में लगाया।",
+      "visual_prompt": "Grand sweeping wide shot of Dwarka's magnificent sea-facing golden palace courtyard at luminous dusk, with calm ocean waves glistening far beyond ornate arched balconies. The radiant Parijat tree stands newly planted at the center ringed by glowing brass oil lamps and garlands. Krishna and Satyabhama stand peacefully side by side admiring the blossoms as gentle twilight light fills the marble courtyard.",
+      "motion_prompt": "A majestic slow crane-down glides into the glowing courtyard as golden twilight settles over the sea, warm lamp flames flickering gently while fragrant flowers shower peacefully over Krishna and Satyabhama.",
+      "characters": [
+        "krishna",
+        "satyabhama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "स्वर्गिक फूलों की दिव्य सुगंध से, पूरा द्वारका धाम महक उठा।",
+      "visual_prompt": "Enchanting close-up symbolic shot in a vertical 9:16 frame looking through glowing branches of the Parijat tree overloaded with dewy star-shaped white blossoms with vivid saffron-orange stems. Soft golden particles of light and fragrant blossoms cascade in slow motion past carved sandstone palace arches glowing in warm evening twilight.",
+      "motion_prompt": "A silky dreamy macro dolly-through glides between glistening flowering branches as white-and-orange Parijat petals rain gently in slow motion through shimmering golden mist and soft evening rays.",
       "characters": [],
       "attire_changes": [],
       "shloka": ""
     },
     {
-      "narration_hi": "इसी मार्गशीर्ष महीने की शुक्ल एकादशी को, पावन गीता जयंती मनाई जाती है।",
-      "visual_prompt": "Reverent vertical close-up symbolic shot of a closed ancient palm-leaf manuscript bound neatly with sacred red thread resting upon a carved stone pedestal decorated with fresh yellow marigolds and green tulsi leaves, flanked by two glowing brass diyas, warm golden sunlight piercing through morning mist across the shrine, no visible writing or letters.",
-      "motion_prompt": "Slow intimate push-in toward the sacred manuscript and glowing diyas as golden sun rays sweep gently across the marigold petals and soft morning mist drifts past.",
-      "characters": [],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "और ऋतुओं में, मैं फूलों वाला सुंदर वसंत हूँ।",
-      "visual_prompt": "Breathtaking wide vertical shot of an ancient sacred garden in full vibrant spring bloom, fresh pink lotuses floating on a crystal clear pond, blooming golden mustard fields and fragrant mango blossoms framing the view under crisp radiant morning sunshine, delicate petals drifting gently through the air.",
-      "motion_prompt": "Sweeping crane up from the lotus pond toward the sunlit blooming canopy as gentle wind sweeps through golden flowers and pink petals float gracefully across the frame.",
-      "characters": [],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "जैसे कोई किसान सुबह की धूप में, खिली फसलों को देख मुस्कुरा उठता है।",
-      "visual_prompt": "Warm emotional medium vertical shot of farmer standing peacefully at the edge of a golden blooming mustard field on a misty spring morning, palms gently joined in silent gratitude, warm serene smile as soft golden sunrise illuminates his face and swaying blossoms fill the foreground, timeless ancient rural Bharat.",
-      "motion_prompt": "Gentle parallax push-in past softly swaying golden mustard blossoms as morning sunlight brightens the farmer's peaceful smiling face and his shoulder cloth flutters in the breeze.",
+      "narration_hi": "सीख यही, अहंकार नहीं विनम्रता सच्ची शोभा है। जय श्री कृष्ण, ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Peaceful grand wide closing shot of Dwarka's royal courtyard at golden sunset beneath the fully blooming celestial Parijat tree. Krishna and Satyabhama stand serenely side by side under the flowering canopy, Krishna raising one hand in a calm benevolent blessing toward the viewer as warm glowing dusk rays illuminate the golden pillars, flickering diyas and flower-carpeted marble floor.",
+      "motion_prompt": "A slow graceful pullback widens the radiant golden scene as Krishna softly keeps His hand raised in blessing, glowing petals floating serenely across the sunlit twilight courtyard and distant sea.",
       "characters": [
-        "farmer"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "अर्जुन समझ गए, हर सुंदर क्षण और मधुर मंत्र में प्रभु का वास है।",
-      "visual_prompt": "Emotional medium close-up vertical shot of Arjuna standing calmly on the golden chariot at Kurukshetra, all worry vanished from his serene illumined face, eyes glistening with quiet devotion, palms joined softly in namaskar as glowing golden dawn light washes over him.",
-      "motion_prompt": "Slow reverent push-in toward Arjuna's serene face as warm golden light softly intensifies across his armour and subtle breeze moves his hair.",
-      "characters": [
-        "arjuna"
-      ],
-      "attire_changes": [],
-      "shloka": ""
-    },
-    {
-      "narration_hi": "हर सुंदर पल में ईश्वर को देखें। जय श्री कृष्ण। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
-      "visual_prompt": "Radiant closing vertical medium shot of Bhagwan Shri Krishna smiling compassionately with His right hand raised softly in abhaya blessing mudra, luminous divine aura glowing warmly behind Him, delicate blooming spring flower petals drifting gracefully through misty golden morning sunbeams against a serene sky.",
-      "motion_prompt": "Graceful slow pull-back as golden aura light blooms softly behind Bhagwan Shri Krishna and fragrant flower petals drift gently past the camera in warm sunlit air.",
-      "characters": [
-        "krishna"
+        "krishna",
+        "satyabhama"
       ],
       "attire_changes": [],
       "shloka": ""
     }
   ],
   "review": {
-    "scripture_accuracy": 10,
+    "scripture_accuracy": 9,
     "dignity": 10,
     "language_quality": 9,
-    "summary": "The draft script is scripturally faithful to Shrimad Bhagavad Gita 10.35, reproduces the supplied Sanskrit shloka character for character, includes all required notes (Shri Krishna as speaker, Gita Jayanti on Margashirsha Shukla Ekadashi, blooming flowers, Gayatri chanting, and cold misty morning), maintains full reverence and canonical iconography, and follows the word-count and visual-dignity guidelines."
+    "summary": "This script is faithful to Shrimad Bhagavatam 10.59 and the topic notes, thoroughly dignified in both narration and visual direction, and well paced for a vertical Short with exact word counts and natural Hindi. There are no critical or major issues; the script is approved with only minor refinements suggested for image-prompt consistency, canonical Airavata detail, and TTS punctuation."
   },
-  "topic_id": "gita-10-35",
-  "deity": "gita"
+  "topic_id": "krishna-parijat",
+  "deity": "krishna"
 }
