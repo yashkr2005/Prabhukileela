@@ -24,12 +24,16 @@
   "master": "output/2026-12-23/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: स्वर्ग का पारिजात वृक्ष द्वारका कैसे आया\n\n── YouTube Shorts ──\nTitle: स्वर्ग का पारिजात वृक्ष द्वारका कैसे आया? | Shri Krishna Leela #shorts\nDescription:\nनरकासुर विजय के बाद जब भगवान श्री कृष्ण और सत्यभामा जी स्वर्गलोक पहुँचे, तब माता अदिति के कुंडल लौटाकर वे देवताओं का प्रिय पारिजात वृक्ष द्वारका कैसे ले आए? जानिए यह दिव्य और प्रेरणादायक कथा, जिसका वर्णन श्रीमद्भागवत महापुराण के दशम स्कंध अध्याय 59 में मिलता है।\n\n── Instagram Reels ──\nजानिए, देवराज इंद्र का अहंकार मिटाकर स्वर्ग का अमर पारिजात वृक्ष द्वारका के आँगन में कैसे पहुँचा। इस पावन लीला की सीख है कि अहंकार नहीं, विनम्रता ही मनुष्य की सच्ची शोभा है। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 59)\n\n#ShriKrishna #श्रीकृष्ण #ParijatVriksha #पारिजात #Dwarka #ShrimadBhagavatam #KrishnaLeela #SanatanDharma #Bhakti #HindiKahani #Prabhulila #Shorts\n\nस्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 59)\n",
   "telegram_file": "output/2026-12-23/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 58.633333
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-23T23:42:42.145075+05:30"
 }
