@@ -32,11 +32,12 @@ rama:
   # Matches assets/characters/rama.jpg (picture chosen by the user).
   description: >-
     Lord Shri Rama: serene, resolute young prince with sky-blue (shyam) complexion, lotus-like eyes,
-    calm composed expression, white-and-red tilak on the forehead, long wavy black hair, ornate
-    silver-and-gold mukut crown with a fan-shaped crest, golden earrings, layered golden necklaces,
-    golden armlets and bracelets, saffron-orange and gold dhoti with an ornate golden waistband and a
-    flowing saffron angavastra, a quiver of golden arrows on his back, holding the great golden bow
-    Kodanda; calm, divine and majestic.
+    calm gentle smile, white-and-red tilak on the forehead, long wavy black hair, tall ornate golden
+    mukut crown with a radiant golden halo-ring behind it, golden earrings, white jasmine and
+    pink-rose garland over layered golden necklaces, golden armlets and bracelets, yellow-gold silk
+    dhoti with a saffron-orange angavastra and sash and an ornate golden waistband, golden greaves and
+    sandals, a quiver of arrows on his back, holding the great bow Kodanda of dark polished wood with
+    golden fittings; calm, divine and majestic.
 
 sita:
   name: Mata Sita
@@ -53,11 +54,13 @@ lakshmana:
 
 krishna:
   name: Bhagwan Shri Krishna
+  # Matches assets/characters/krishna.jpg (picture chosen by the user).
   description: >-
     Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes,
-    gentle knowing smile, peacock feather set in a golden mukut, tilak on forehead, yellow silk
-    pitambar dhoti and dupatta, vaijayanti flower garland, golden ornaments, a bansuri (flute) in hand
-    or tucked at the waist; radiant serene aura.
+    gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a
+    radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar
+    dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered
+    golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura.
 
 bal_krishna:
   name: Bal Krishna (Kanha)
@@ -74,17 +77,23 @@ yashoda:
 
 arjuna:
   name: Arjuna
+  # Matches assets/characters/arjuna.jpg (picture chosen by the user).
   description: >-
-    Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, focused
-    determined eyes, golden mukut, polished golden armour over white and gold attire, holding the
-    mighty bow Gandiva, quiver of arrows on his back.
+    Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, short dark beard,
+    focused determined eyes, long black hair, golden mukut with a small peacock feather, engraved
+    silver-and-gold armour with shoulder guards, royal-blue and gold dhoti, golden bracers and greaves,
+    sandals, a sword at the waist, holding the mighty bow Gandiva of dark polished wood with golden
+    fittings, quivers of golden-fletched arrows on his back.
 
 karna:
   name: Karna
+  # Matches assets/characters/karna.jpg (picture chosen by the user).
   description: >-
-    Karna: tall noble warrior with radiant golden complexion, born with divine golden armour (kavach)
-    shining on his chest and golden earrings (kundal), sun-emblem motifs, deep red and gold attire,
-    holding the bow Vijaya; dignified, generous and tragic nobility.
+    Karna: tall noble warrior with radiant golden-bronze complexion, born with divine golden armour
+    (kavach) with a sun emblem shining on his chest and golden earrings (kundal), golden crown with a
+    sun-ray crest, long black hair, deep red and gold dhoti, golden bracers and greaves, sandals, a
+    sword at the waist, quiver of arrows on his back, holding the bow Vijaya of dark wood with golden
+    fittings; dignified, generous and tragic nobility.
 
 bhima:
   name: Bhima
@@ -100,13 +109,15 @@ kunti:
 
 shiva:
   name: Mahadev (Bhagwan Shiva)
+  # Matches assets/characters/shiva.jpg (picture chosen by the user).
   description: >-
     Lord Shiva (Mahadev): serene meditative deity with ash-smeared pale blue-grey skin, matted jata
     locks tied in a top-knot adorned with a crescent moon and a small stream of the river Ganga
     flowing from it, a third eye on the forehead above three horizontal lines of vibhuti (tripundra),
-    blue throat (Neelkanth), a cobra (Vasuki) coiled around his neck, rudraksha garlands, tiger-skin
-    garment at the waist, holding a trishul with a small damaru tied to it; calm, compassionate and
-    immensely powerful; Mount Kailash behind.
+    blue throat (Neelkanth), a cobra (Vasuki) coiled around his neck, rudraksha garlands and armlets,
+    spotted tiger-skin garment with a red cloth sash at the waist, holding a tall trishul with a small
+    damaru and a red cloth tied to it; calm, compassionate and immensely powerful; snowy Mount Kailash
+    behind.
 
 parvati:
   name: Mata Parvati
@@ -177,16 +188,32 @@ narada:
 
 ravana:
   name: Ravana
+  # Matches assets/characters/ravana.jpg (picture chosen by the user; it shows fewer than ten heads,
+  # the user chose to use it anyway, so the description keeps the scriptural ten).
   description: >-
-    Ravana, king of Lanka: powerful, regal and proud with ten crowned heads in a row, thick
-    moustaches, dark complexion, heavy golden armour and jewellery, rich red and black royal robes;
-    imposing but not grotesque.
+    Ravana, king of Lanka: powerful, regal and proud with ten crowned heads in a row (the main head in
+    the centre), jewelled golden crowns with red gems, thick black beards and moustaches, wheatish-brown
+    complexion, muscular chest covered in heavy golden sun-face ornaments and jewellery, rich red and
+    black royal robes with a flowing red cape, a golden sword in hand; imposing but not grotesque.
 
 duryodhana:
   name: Duryodhana
+  # Matches assets/characters/duryodhana.jpg (picture chosen by the user).
   description: >-
-    Duryodhana: proud Kaurava prince, wheatish complexion, strong build, arrogant eyes, golden crown
-    and armour, purple and gold attire, carrying a heavy gada.
+    Duryodhana: proud Kaurava prince, wheatish complexion, powerful heavy build, fierce arrogant eyes,
+    thick black moustache and beard, long black hair, tall spiked golden crown, dark steel-and-gold
+    armour with lion-head emblems and spiked shoulder guards, deep red and maroon attire, armoured
+    boots, carrying a heavy spiked golden gada (mace).
+
+shakuni:
+  name: Shakuni
+  # Matches assets/characters/shakuni.jpg (picture chosen by the user).
+  description: >-
+    Shakuni: prince of Gandhara and Duryodhana's maternal uncle; lean older man with long grey hair and
+    a grey goatee beard, sly smile and cunning eyes, dark jewelled turban with a feather plume,
+    maroon-and-gold brocade robe over purple garments with a dark striped shawl, bead necklaces and
+    many rings, his ivory dice (pasa) in hand, leaning on a carved wooden walking stick; scheming but
+    not grotesque.
 
 sudama:
   name: Sudama

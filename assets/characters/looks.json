@@ -48,8 +48,8 @@
   "sha256": "dc1190745ff7df5c"
  },
  "duryodhana": {
-  "made_by": "free",
-  "sha256": "39035208f4cf03e3"
+  "made_by": "user",
+  "sha256": "511022391ed2e93a"
  },
  "farmer": {
   "made_by": "free",
@@ -109,7 +109,11 @@
  },
  "rama": {
   "made_by": "user",
-  "sha256": "4e51020fdda212a0"
+  "sha256": "1fddc0621e6bed57"
+ },
+ "ravana": {
+  "made_by": "user",
+  "sha256": "cb268533617495f0"
  },
  "rishi": {
   "made_by": "free",
@@ -122,6 +126,10 @@
  "satyabhama": {
   "made_by": "free",
   "sha256": "c3e929433cce3967"
+ },
+ "shakuni": {
+  "made_by": "user",
+  "sha256": "0b418269dfe94610"
  },
  "shiva": {
   "made_by": "user",
