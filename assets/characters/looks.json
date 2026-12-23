@@ -4,8 +4,8 @@
   "sha256": "6d19f460199488c6"
  },
  "arjuna": {
-  "made_by": "free",
-  "sha256": "0b842c27f9de63bd"
+  "made_by": "user",
+  "sha256": "6bb90af3a55be87b"
  },
  "bal_hanuman": {
   "made_by": "free",
@@ -74,6 +74,10 @@
  "jambavan": {
   "made_by": "free",
   "sha256": "de207a37935a66d0"
+ },
+ "karna": {
+  "made_by": "user",
+  "sha256": "6cfd5e17dfd33d66"
  },
  "krishna": {
   "made_by": "user",
