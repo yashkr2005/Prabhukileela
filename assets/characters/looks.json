@@ -19,6 +19,10 @@
   "made_by": "free",
   "sha256": "b0486f260e1d52e5"
  },
+ "bhumi_devi": {
+  "made_by": "free",
+  "sha256": "35cff74f6bd8c6e2"
+ },
  "brahma": {
   "made_by": "free",
   "sha256": "7622bb0500e0cebc"
@@ -50,6 +54,10 @@
  "farmer": {
   "made_by": "free",
   "sha256": "18b4b914b3c1017d"
+ },
+ "garuda": {
+  "made_by": "free",
+  "sha256": "7156cc7ee3a181a6"
  },
  "gurudruh": {
   "made_by": "free",
@@ -87,6 +95,10 @@
   "made_by": "free",
   "sha256": "947b411931ba587a"
  },
+ "narakasura": {
+  "made_by": "free",
+  "sha256": "187017b008d042c2"
+ },
  "prahlad": {
   "made_by": "free",
   "sha256": "72b4b0af3fa335e7"
@@ -102,6 +114,10 @@
  "sage_devotee": {
   "made_by": "free",
   "sha256": "f627a8b28131d207"
+ },
+ "satyabhama": {
+  "made_by": "free",
+  "sha256": "c3e929433cce3967"
  },
  "shiva": {
   "made_by": "free",

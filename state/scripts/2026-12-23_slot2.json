@@ -1,0 +1,190 @@
+{
+  "title_hi": "छोटी दिवाली पर क्यों जलते हैं दीप?",
+  "youtube_title": "छोटी दिवाली का रहस्य: नरकासुर वध और 16,100 कन्याओं की मुक्ति #shorts",
+  "youtube_description": "जानिए श्रीमद्भागवत महापुराण के अनुसार नरकासुर के अंत और सोलह हज़ार एक सौ राजकुमारियों की सम्मानजनक मुक्ति की पावन कथा। इस कथा से हमें सीख मिलती है कि सच्चा धर्म सबके सम्मान और रक्षा में है। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 59)।",
+  "instagram_caption": "छोटी दिवाली केवल दीपों का उत्सव नहीं, बल्कि सोलह हज़ार एक सौ जीवन की मुक्ति और सम्मान का पावन दिन है। सच्चा धर्म शक्ति के प्रदर्शन में नहीं, बल्कि निर्बल की रक्षा और सम्मान में है। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 59)",
+  "hashtags": [
+    "ShriKrishna",
+    "श्रीकृष्ण",
+    "ChhotiDiwali",
+    "NarakaChaturdashi",
+    "छोटीदिवाली",
+    "Narakasura",
+    "ShrimadBhagavat",
+    "श्रीमद्भागवत",
+    "SanatanDharma",
+    "सनातनधर्म",
+    "Bhakti",
+    "HindiKahani",
+    "Shorts"
+  ],
+  "source_citation": "श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 59)",
+  "music_mood": "epic",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "Bhagwan Shri Krishna",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, peacock feather set in a golden mukut, tilak on forehead, yellow silk pitambar dhoti and dupatta, vaijayanti flower garland, golden ornaments, a bansuri (flute) in hand or tucked at the waist; radiant serene aura."
+    },
+    {
+      "id": "indra",
+      "name": "Devraj Indra",
+      "description": "Indra, king of the devas: regal, fair complexion, ornate golden crown and armour, holding the glowing vajra (thunderbolt), seated on the white multi-tusked elephant Airavata among the clouds."
+    },
+    {
+      "id": "satyabhama",
+      "name": "Devi Satyabhama",
+      "description": "Graceful, resolute royal queen in her twenties with warm golden-fair complexion, calm determined lotus eyes, red bindi and sindoor, long dark hair adorned with jasmine flowers, ornate golden mukut crown, traditional modest crimson-red and gold silk saree draped securely over both shoulders, layered gold necklaces, bangles and earrings; dignified, courageous and regal warrior-queen presence."
+    },
+    {
+      "id": "garuda",
+      "name": "Garuda Dev",
+      "description": "Majestic divine eagle deity: towering, noble winged being with powerful golden-white feathered wings of immense span, sharp regal avian face with a curved golden beak and fierce devoted golden eyes, strong humanoid torso with radiant fair complexion, ornate golden crown, chest ornaments and armlets, red and gold silk dhoti, radiating golden light; heroic and deeply reverent as the vahana of Shri Krishna."
+    },
+    {
+      "id": "narakasura",
+      "name": "Narakasura (Bhaumasura)",
+      "description": "Imposing, proud ancient asura king with dark bronze complexion, tall broad-shouldered warrior build, thick dark moustache and beard, stern arrogant eyes, tall dark-iron and gold spiked crown, heavy dark-bronze and crimson battle armour with golden armlets, deep charcoal and dark-red royal robes; powerful and menacing yet dignified and regal, never grotesque or comical."
+    },
+    {
+      "id": "bhumi_devi",
+      "name": "Bhumi Devi",
+      "description": "Serene, compassionate earth goddess in her thirties with warm wheatish complexion, gentle tearful eyes filled with devotion, red bindi, long braided black hair, traditional modest emerald-green and gold silk saree draped gracefully over both shoulders and head, delicate gold crown and floral-gold jewellery, holding a golden tray with radiant celestial earrings; radiant motherly grace."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "छोटी दिवाली केवल उत्सव नहीं, यह मुक्ति और सम्मान का पावन दिन है।",
+      "visual_prompt": "Vertical 9:16 cinematic establishing shot of ancient stone palace steps and a tranquil mirror-like courtyard pool illuminated by hundreds of glowing terracotta oil diyas at dusk, marigold garlands draped along carved pillars, warm golden light rising into a deep indigo twilight sky, photorealistic epic devotional mood, no text or modern objects.",
+      "motion_prompt": "The camera glides slowly upward along the glowing rows of terracotta diyas while flames flicker gently in the evening breeze, golden reflections ripple across the still water, and tiny glowing embers drift into the twilight air.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "श्रीमद्भागवत के अनुसार, अधर्मी नरकासुर ने माता अदिति के दिव्य कुंडल छीन लिए।",
+      "visual_prompt": "Vertical 9:16 dramatic medium low-angle shot in a celestial palace among swirling silver clouds: Narakasura stands beside a glowing white-marble lotus pedestal, triumphantly lifting a pair of radiant golden celestial earrings that cast intense golden rays across his stern, arrogant face, thunderclouds gathering in the heaven behind him, moody epic lighting.",
+      "motion_prompt": "The camera pushes steadily toward Narakasura as golden light pulses from the lifted earrings, dark storm clouds sweep across the celestial pillars, and his dark royal cape billows heavily in the high-altitude wind.",
+      "characters": [
+        "narakasura"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उसके कारागार में सोलह हज़ार एक सौ निर्दोष राजकुमारियाँ बंद थीं।",
+      "visual_prompt": "Vertical 9:16 wide atmospheric shot inside a grand shadowed ancient stone courtyard behind colossal ornate bronze-and-gold locked gates: numerous dignified ancient Indian princesses dressed in modest traditional silk sarees draped securely over their shoulders and heads sit peacefully yet sorrowfully in quiet dignity, looking upward toward a single hopeful beam of golden sunlight piercing the high arches.",
+      "motion_prompt": "The camera cranes slowly backward past the towering bronze gates as dust motes float downward through the golden sunbeam, soft saree drapes shift gently in the breeze, and the women look upward with quiet hope.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "देवराज इंद्र की पुकार पर, भगवान श्रीकृष्ण तुरंत रक्षा के लिए उठे।",
+      "visual_prompt": "Vertical 9:16 wide heroic shot on the elevated golden balcony of Dwarka overlooking the shimmering Arabian Sea at sunset: Shri Krishna stands calm and radiant in the foreground while Devraj Indra appears among swirling golden-white clouds in the sky, leaning forward with urgent reverence to appeal for help, warm amber light reflecting off marble domes.",
+      "motion_prompt": "The camera arcs gracefully around Shri Krishna toward Devraj Indra in the golden clouds as sea breezes whip Krishna's yellow dupatta, ocean waves shimmer far below, and luminous clouds drift rapidly across the sunset horizon.",
+      "characters": [
+        "krishna",
+        "indra"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सत्यभामा जी के संग, प्रभु गरुड़ पर सवार होकर प्रागज्योतिषपुर पहुँचे।",
+      "visual_prompt": "Vertical 9:16 sweeping aerial low-angle hero shot high above dark rolling clouds: Garuda soars powerfully forward with immense golden-white wings fully spread, carrying Shri Krishna and Devi Satyabhama seated serenely and resolutely on his back, flying toward a distant towering dark-stone fortress city encircled by mountain peaks and lightning clouds, blazing divine aura trailing behind them.",
+      "motion_prompt": "The camera tracks dynamically alongside Garuda as his giant wings sweep majestically through rushing storm clouds, Krishna's and Satyabhama's silk garments whip back in the fierce wind, and golden light trails behind them toward the fortress.",
+      "characters": [
+        "krishna",
+        "satyabhama",
+        "garuda"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दुर्ग की हर बाधा प्रभु की दिव्य शक्ति से धराशायी हो गई।",
+      "visual_prompt": "Vertical 9:16 epic wide shot outside the colossal black-stone fortress walls of Pragjyotishpur surrounded by towering crags and swirling mystic fire and water barriers: radiant golden energy waves erupt outward from the sky above, cleanly shattering the dark barriers and toppling stone ramparts into glowing golden dust and rising embers, dramatic dusk storm lighting.",
+      "motion_prompt": "The camera sweeps forward through drifting golden sparks as massive beams of divine light descend from the clouds, mystic walls of water and fire dissolve into glowing mist, and stone dust billows outward.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अहंकारी नरकासुर के सामने आते ही, भगवान ने सुदर्शन चक्र धारण किया।",
+      "visual_prompt": "Vertical 9:16 dramatic low-angle two-shot on a grand ancient stone rampart silhouetted against dark swirling storm clouds: Shri Krishna stands completely serene and radiant on the elevated terrace, right hand raised summoning a brilliantly spinning golden Sudarshan Chakra beaming like a second sun, while Narakasura stares upward in awe and defiance across the glowing divide.",
+      "motion_prompt": "The camera orbits slowly behind Shri Krishna's glowing halo as the blazing Sudarshan Chakra spins rapidly above his raised hand, golden sparks cascade across the terrace, and storm winds toss their royal garments.",
+      "characters": [
+        "krishna",
+        "narakasura"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दिव्य प्रकाश की उस तेजस्वी आभा में अधर्म का अंत हो गया।",
+      "visual_prompt": "Vertical 9:16 symbolic ultra-epic wide shot above the fortress peaks of Pragjyotishpur: an enormous, radiant mandala of pure golden-white divine light expands smoothly across the entire dark sky, completely dissolving storm clouds and heavy shadows into warm glowing dawn rays, awe-inspiring devotional symbolism with no violence or figures harmed.",
+      "motion_prompt": "The camera pulls smoothly backward as the blinding golden mandala expands rapidly outward across the sky, dark clouds melt into shimmering ribbons of light, and tranquil golden dawn washes across the mountain peaks.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भूमि देवी ने स्तुति की, और माता अदिति के कुंडल लौटा दिए।",
+      "visual_prompt": "Vertical 9:16 emotional medium shot in the calm golden morning light on a marble terrace adorned with lotus petals: Bhumi Devi kneels gracefully with deep reverence and folded posture, offering a gleaming golden tray bearing the radiant celestial earrings toward Shri Krishna, who stands smiling gently and compassionately in blessing under clear rosy dawn clouds.",
+      "motion_prompt": "The camera pushes gently inward as warm sunrise rays brighten the glowing earrings on the golden tray, marigold and lotus petals drift softly down around them, and Shri Krishna subtly inclines his head in benevolent grace.",
+      "characters": [
+        "krishna",
+        "bhumi_devi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कारागार से मुक्त होते ही, उन्होंने श्रीकृष्ण के चरणों में शरण माँगी।",
+      "visual_prompt": "Vertical 9:16 uplifting wide shot at the sunlit palace courtyard where massive bronze gates stand wide open to fresh morning sky: Shri Krishna stands serenely bathed in golden sunlight in the center background while rows of liberated ancient Indian princesses in modest colorful traditional silk sarees step forward into the light with deeply relieved faces and hands folded in heartfelt devotion.",
+      "motion_prompt": "The camera glides forward through the wide open gates as soft morning light floods the courtyard, shimmering silk sarees flutter gently in the fresh breeze, and grateful flower petals rise and swirl around the path.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उन्हें पूर्ण सम्मान देने के लिए, प्रभु ने उन सबको अपना लिया।",
+      "visual_prompt": "Vertical 9:16 majestic medium shot inside a bright sandstone-and-gold courtyard decorated with white jasmine and marigold garlands: Shri Krishna stands tall with a serene compassionate smile and right hand raised gently in blessing (abhaya mudra), surrounded by warm radiant sunlight as a softly blurred group of dignified royal women stand respectfully behind him in peace and honor.",
+      "motion_prompt": "The camera drifts smoothly upward toward Shri Krishna's serene face as golden sunbeams illuminate his radiant aura, garland petals sway softly from ornate pillars, and gentle sparkles of light float through the air.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "मान्यता है, तभी से नरक चतुर्दशी पर मुक्ति के दीप जलते हैं।",
+      "visual_prompt": "Vertical 9:16 enchanting wide aerial shot of an ancient sacred Indian river city bathed in twilight: thousands of warm golden earthen diyas illuminate every temple spire, sandstone balcony, carved ghat step, and tiny floating lotus lamp drifting down the calm dark-blue river, creating a sea of devotional light under a starry indigo sky.",
+      "motion_prompt": "The camera cranes smoothly upward and back across the glowing riverfront as thousands of oil lamps shimmer warmly, tiny lotus lamps glide gently downstream, and soft golden light reflects across the water.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सच्चा धर्म सम्मान और रक्षा में है। जय श्री कृष्ण। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 devotional close-up portrait of Shri Krishna smiling warmly with infinite compassion and serene grace, golden peacock feather crown gleaming against a soft bokeh background of hundreds of twinkling terracotta diyas and warm amber twilight glow, fine floating golden light particles, hyper-realistic epic devotional cinematic finish.",
+      "motion_prompt": "The camera executes a slow, reverent push-in toward Shri Krishna's compassionate lotus eyes while warm golden lamp light flickers softly across his crown and shimmering golden particles drift peacefully around his radiant aura.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 8,
+    "summary": "A very strong, dignified, and scripturally faithful draft that accurately follows Shrimad Bhagavata Mahapurana 10.59 without blending alternative versions. The battle is handled symbolically without violence, women and deities are depicted with complete modesty and reverence, all scene word counts meet the short-form limits, and the Narakachaturdashi lamp tradition is honestly framed with 'मान्यता है'. Only minor polish items are suggested for narration flow, caption grammar, and visual prompt clarity."
+  },
+  "topic_id": "krishna-narakasur",
+  "deity": "krishna"
+}
