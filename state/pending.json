@@ -25,12 +25,16 @@
   "master": "output/2026-12-24/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: कैसा था प्रभु श्रीराम का राम राज्य?\n\n── YouTube Shorts ──\nTitle: राम राज्य कैसा था? दैहिक दैविक भौतिक तापा | Ram Rajya #shorts\nDescription:\nश्रीरामचरितमानस के उत्तरकांड में वर्णित प्रभु श्रीराम के पावन राम राज्य की झलक। ऐसा आदर्श शासन जहाँ न कोई दुख था, न दरिद्रता, और प्रकृति भी प्रेम बरसाती थी। स्रोत: श्रीरामचरितमानस — उत्तरकांड।\n\n── Instagram Reels ──\nक्या कभी ऐसा युग था जहाँ किसी को शरीर, भाग्य या प्रकृति का कोई दुख न हो? राम राज्य की सच्ची सीख है सबका सुख, न्याय और दया। स्रोत: श्रीरामचरितमानस — उत्तरकांड\n\n#RamRajya #रामराज्य #ShriRam #प्रभुश्रीराम #Ramcharitmanas #रामचरितमानस #SanatanDharma #सनातनधर्म #Bhakti #HindiKahani #Ayodhya #JaiShriRam #Shorts\n\nस्रोत: श्रीरामचरितमानस — उत्तरकांड\n",
   "telegram_file": "output/2026-12-24/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 58.3
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-24T15:00:08.432456+05:30"
 }
