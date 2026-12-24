@@ -1,0 +1,153 @@
+{
+  "title_hi": "कैसा था प्रभु श्रीराम का राम राज्य?",
+  "youtube_title": "राम राज्य कैसा था? दैहिक दैविक भौतिक तापा | Ram Rajya #shorts",
+  "youtube_description": "श्रीरामचरितमानस के उत्तरकांड में वर्णित प्रभु श्रीराम के पावन राम राज्य की झलक। ऐसा आदर्श शासन जहाँ न कोई दुख था, न दरिद्रता, और प्रकृति भी प्रेम बरसाती थी। स्रोत: श्रीरामचरितमानस — उत्तरकांड।",
+  "instagram_caption": "क्या कभी ऐसा युग था जहाँ किसी को शरीर, भाग्य या प्रकृति का कोई दुख न हो? राम राज्य की सच्ची सीख है सबका सुख, न्याय और दया। स्रोत: श्रीरामचरितमानस — उत्तरकांड",
+  "hashtags": [
+    "RamRajya",
+    "रामराज्य",
+    "ShriRam",
+    "प्रभुश्रीराम",
+    "Ramcharitmanas",
+    "रामचरितमानस",
+    "SanatanDharma",
+    "सनातनधर्म",
+    "Bhakti",
+    "HindiKahani",
+    "Ayodhya",
+    "JaiShriRam",
+    "Shorts"
+  ],
+  "source_citation": "श्रीरामचरितमानस — उत्तरकांड",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "rama",
+      "name": "Prabhu Shri Rama",
+      "description": "Lord Shri Rama: serene, resolute young prince with sky-blue (shyam) complexion, lotus-like eyes, calm gentle smile, white-and-red tilak on the forehead, long wavy black hair, tall ornate golden mukut crown with a radiant golden halo-ring behind it, golden earrings, white jasmine and pink-rose garland over layered golden necklaces, golden armlets and bracelets, yellow-gold silk dhoti with a saffron-orange angavastra and sash and an ornate golden waistband, golden greaves and sandals, a quiver of arrows on his back, holding the great bow Kodanda of dark polished wood with golden fittings; calm, divine and majestic."
+    },
+    {
+      "id": "sita",
+      "name": "Mata Sita",
+      "description": "Mata Sita: graceful, serene young queen with fair complexion, kind gentle eyes, red bindi and sindoor, long braided black hair, modest red silk saree with gold border draped traditionally over both shoulders and head, elegant gold jewellery; an aura of purity and devotion."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "क्या कभी ऐसा युग था, जहाँ किसी को कोई दुख न हो?",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D aerial wide establishing shot of ancient golden Ayodhya at sunrise. Gleaming carved stone-and-gold palaces, majestic temple spires with fluttering saffron flags, lush flowering gardens, and the sparkling Sarayu river winding softly beside marble ghats. Warm golden sunbeams break through soft morning mist; peaceful, timeless, majestic mood.",
+      "motion_prompt": "The camera sweeps smoothly forward and gently descends over the gleaming golden palaces toward the river, while morning mist drifts past, temple flags ripple in the warm breeze, and golden sunlight glints across the water.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "श्रीरामचरितमानस के उत्तरकांड में ऐसे ही पावन राम राज्य का वर्णन है।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D medium-wide shot inside the sunlit royal court of ancient Ayodhya. Prabhu Shri Rama and Mata Sita sit serenely side by side with quiet dignity on a grand ornate golden throne beneath carved sandstone arches draped with fresh marigold garlands. Diagonal shafts of warm morning sunlight illuminate floating golden dust motes; reverent and grand atmosphere.",
+      "motion_prompt": "A slow, regal dolly push-in moves toward the golden throne as shafts of sunlit mist shimmer through the pillared hall, soft marigold petals drift down gently, and the royal drapes sway lightly in the breeze.",
+      "characters": [
+        "rama",
+        "sita"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दैहिक दैविक भौतिक तापा, राम राज नहिं काहुहि ब्यापा।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D radiant close-up of Prabhu Shri Rama seated in the royal hall, looking gently toward the viewer with lotus-like eyes and a calm, compassionate smile. Soft warm golden backlighting highlights his face and divine halo, with softly blurred ornate golden pillars behind him; deeply peaceful and luminous mood.",
+      "motion_prompt": "A subtle slow push-in focuses on Prabhu Shri Rama's serene face as warm golden light blooms softly behind him, tiny luminous particles drift slowly upward, and his hair and garland stir faintly in a gentle breeze.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [],
+      "shloka": "दैहिक दैविक भौतिक तापा, राम राज नहिं काहुहि ब्यापा"
+    },
+    {
+      "narration_hi": "अर्थात शरीर, भाग्य या प्रकृति का कोई कष्ट किसी को नहीं था।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D peaceful symbolic medium shot of an ancient Ayodhya home courtyard bathed in warm morning sunlight. A glowing brass diya burns steadily beside blooming lotus petals in a copper urli on a carved stone pedestal, framed by flowering jasmine creepers and sunlit wooden doorways in the background; serene, healthy, harmonious mood.",
+      "motion_prompt": "The camera glides gracefully with soft parallax past the sunlit jasmine vines toward the glowing brass diya, its warm flame flickering steadily while floating pollen and rose petals drift through the golden light.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सब अपने धर्म का पालन करते, प्रेम और सद्भाव से रहते थे।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D vibrant medium-wide shot of a prosperous ancient Bharat marketplace in warm daytime light along a wide stone street. Traditionally dressed townsfolk and merchants gracefully exchange earthen pots, silk textiles, fresh fruits, and flower garlands, greeting each other respectfully with folded hands beneath colourful cloth awnings and carved balconies; joyful, orderly, dignified atmosphere.",
+      "motion_prompt": "A smooth tracking camera glides down the bustling stone market street while townsfolk turn gently in respectful greetings, silk banners and flower garlands ripple overhead in the warm breeze, and sunlight filters cleanly across the stalls.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तुलसीदास जी लिखते हैं, नहिं दरिद्र कोउ दुखी न दीना, कोई अशिक्षित न था।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D heartwarming medium shot of a sunlit ancient gurukul courtyard beneath a sprawling banyan tree. Cheerful young children in simple modest cotton dhotis and traditional attire sit attentively on woven reed mats holding palm-leaf manuscripts, smiling peacefully as a kind elder sage in simple saffron-white robes teaches them with a calm expression; bright golden morning light filtering through leaves.",
+      "motion_prompt": "The camera slowly cranes down beneath the leafy banyan canopy toward the calm elder guru and attentive children, as dappled sunlight dances across the woven mats and gentle breezes rustle the hanging roots and leaves.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "प्रभु श्रीराम स्वयं सभा में बैठकर प्रजा की हर बात सुनते थे।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D low-angle medium-wide shot inside the grand sunlit pillared assembly hall of Ayodhya. Prabhu Shri Rama sits attentively on the ornate golden throne leaning slightly forward with compassionate focus, listening respectfully as humble ancient citizens standing respectfully below speak with folded hands; warm stately light and dignified mood.",
+      "motion_prompt": "A smooth sideways dolly shot reveals the grandeur of the assembly hall with strong parallax between carved stone columns, while Prabhu Shri Rama tilts his head slightly in attentive listening and shafts of warm sunlight drift across the marble floor.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "प्रभु ने कहा, मेरी कोई बात गलत लगे, तो निडर होकर टोकना।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D dignified medium hero shot of Prabhu Shri Rama standing gracefully on the sunlit marble steps before his throne in the royal hall. His face holds serene humility and fearless honesty, one hand raised gently open in reassuring invitation as he addresses the assembly out of frame; golden rays pouring behind him.",
+      "motion_prompt": "A confident slow push-in rises slightly toward Prabhu Shri Rama as he gently raises his open hand in reassurance, his silk sash and garland billowing softly in the breeze while radiant golden sunbeams sweep across the pillars behind him.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "धर्म के शासन में प्रकृति भी प्रसन्न होकर अपना प्रेम बरसाती थी।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D sweeping wide landscape shot of endless lush emerald agricultural fields in ancient Bharat under golden clouds and gentle sun-lit monsoon rain. A soft natural rainbow arcs faintly above distant ancient temple spires and tree lines as sunlit raindrops shimmer over the rich green harvest; joyful and abundant mood.",
+      "motion_prompt": "The camera cranes smoothly upward over the swaying green fields as shimmering raindrops slant down through golden sunbeams, clouds roll gracefully across the sunlit sky, and waves of breeze ripple across the crops.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "समय पर वर्षा होती, और वृक्ष सदा मीठे फलों से लदे रहते।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D lush medium-wide shot inside an ancient orchard along a clear river during golden hour. Heavy branches of flourishing mango and fruit trees hang laden with vibrant ripe golden-orange fruits and glossy green leaves glistening with rain droplets, white birds gliding softly past warm sunbeams; abundant and tranquil mood.",
+      "motion_prompt": "A slow upward tilting camera glides gently beneath the fruit-laden branches as glistening leaves and ripe fruits sway softly in the breeze, golden droplets fall slowly, and white birds soar across the glowing backdrop.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "शेर और गाय भी एक ही घाट पर निडर होकर जल पीते।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D iconic serene wide shot at a quiet ancient stone ghat on the crystal-clear Sarayu river at dawn. A majestic golden lion and a gentle white cow stand calmly side by side at the water's edge, peacefully drinking from the shimmering river together amid floating pink lotuses. Soft dawn mist rises across distant golden temple spires reflected in the water; deeply spiritual and harmonious mood.",
+      "motion_prompt": "The camera glides slowly forward and laterally across the mirror-like river water as both the lion and the cow gently sip peacefully, soft circular ripples spread around lotus flowers, and luminous morning mist drifts across the golden dawn reflection.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सीख है सबका सुख, न्याय और दया। जय श्री राम। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D heroic sunset wide-medium shot of Prabhu Shri Rama and Mata Sita standing serenely side by side with quiet dignity on an elevated marble palace terrace overlooking gleaming ancient Ayodhya glowing with hundreds of warm oil lamps at dusk. Radiant golden-orange sky behind them, gentle flower petals drifting in the wind; timeless, devotional, inspiring finale.",
+      "motion_prompt": "A majestic crane shot pulls slowly back and rises slightly to reveal the glowing lamp-lit city beneath Prabhu Shri Rama and Mata Sita, as warm golden light flares gently behind them, saffron banners billow, and drifting flower petals swirl peacefully through the dusk sky.",
+      "characters": [
+        "rama",
+        "sita"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 9,
+    "language_quality": 9,
+    "summary": "This is a reverent, well-paced, visually dignified script on Ram Rajya grounded in Shri Ramcharitmanas (Uttarkand). The supplied chaupai matches character for character, all topic notes and requested visuals (prosperous Ayodhya, joyful children, marketplace, fields, river ghat) are faithfully covered without any political framing, honorifics and attire standards are fully respected, and every scene meets format and word-count guidelines. Only minor scholarly, TTS-rhythm, punctuation, and visual-prompt refinements are suggested."
+  },
+  "topic_id": "rama-ram-rajya",
+  "deity": "rama"
+}
