@@ -25,12 +25,16 @@
   "master": "output/2026-12-24/slot2/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: सत्यनारायण व्रत: एक झूठ, डूबती नाव\n\n── YouTube Shorts ──\nTitle: सत्यनारायण की कथा: एक झूठ और छूटा प्रसाद बना संकट | Satyanarayan #shorts\nDescription:\nस्कंद पुराण (रेवा खंड) की परंपरा के अनुसार, श्री सत्यनारायण व्रत कथा में साधु वणिक के एक झूठ और कलावती के प्रसाद भूल जाने से पूरी नाव संकट में पड़ जाती है। यह पावन कथा हमें सिखाती है कि सदा सत्य बोलें, दिया वचन निभाएँ और प्रभु के प्रसाद का कभी अनादर न करें। जय श्री हरि।\n\n── Instagram Reels ──\nएक झूठ और भूला हुआ प्रसाद, धन से भरी नाव को कैसे डूबने की कगार पर ले आया? सत्य निभाएँ, वचन पूरा करें और प्रभु के प्रसाद का सदा आदर करें। स्रोत: स्कंद पुराण (रेवा खंड) की परंपरा — श्री सत्यनारायण व्रत कथा\n\n#SatyanarayanKatha #सत्यनारायण #ShriHariVishnu #जयश्रीहरि #Vishnu #SkandaPurana #SanatanDharma #Bhakti #HindiKahani #PrabhuLeela #DevotionalShorts #VratKatha #Shorts\n\nस्रोत: स्कंद पुराण (रेवा खंड) की परंपरा — श्री सत्यनारायण व्रत कथा\n",
   "telegram_file": "output/2026-12-24/slot2/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 60.366667
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-24T10:18:34.111315+05:30"
 }
