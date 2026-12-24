@@ -1,0 +1,188 @@
+{
+  "title_hi": "सत्यनारायण व्रत: एक झूठ, डूबती नाव",
+  "youtube_title": "सत्यनारायण की कथा: एक झूठ और छूटा प्रसाद बना संकट | Satyanarayan #shorts",
+  "youtube_description": "स्कंद पुराण (रेवा खंड) की परंपरा के अनुसार, श्री सत्यनारायण व्रत कथा में साधु वणिक के एक झूठ और कलावती के प्रसाद भूल जाने से पूरी नाव संकट में पड़ जाती है। यह पावन कथा हमें सिखाती है कि सदा सत्य बोलें, दिया वचन निभाएँ और प्रभु के प्रसाद का कभी अनादर न करें। जय श्री हरि।",
+  "instagram_caption": "एक झूठ और भूला हुआ प्रसाद, धन से भरी नाव को कैसे डूबने की कगार पर ले आया? सत्य निभाएँ, वचन पूरा करें और प्रभु के प्रसाद का सदा आदर करें। स्रोत: स्कंद पुराण (रेवा खंड) की परंपरा — श्री सत्यनारायण व्रत कथा",
+  "hashtags": [
+    "SatyanarayanKatha",
+    "सत्यनारायण",
+    "ShriHariVishnu",
+    "जयश्रीहरि",
+    "Vishnu",
+    "SkandaPurana",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "PrabhuLeela",
+    "DevotionalShorts",
+    "VratKatha",
+    "Shorts"
+  ],
+  "source_citation": "स्कंद पुराण (रेवा खंड) की परंपरा — श्री सत्यनारायण व्रत कथा",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "vishnu",
+      "name": "श्री हरि विष्णु",
+      "description": "Lord Vishnu: serene supreme deity with blue complexion and exactly four arms. Upper right hand holds the spinning golden Sudarshan Chakra, upper left the white Panchajanya conch, lower right a pink lotus, lower left the Kaumodaki gada. Tall golden kirit-mukut, yellow silk pitambar, Kaustubha gem and vanamala garland, Shrivatsa mark on the chest; calm benevolent smile; divine light."
+    },
+    {
+      "id": "narada",
+      "name": "देवर्षि नारद",
+      "description": "Devarshi Narada: celestial sage with fair complexion, calm smile, hair tied in a top-knot, white and saffron robes, tulsi garland, carrying a veena on his shoulder and chanting \"Narayan\"."
+    },
+    {
+      "id": "sadhu_vaniya",
+      "name": "साधु वणिक",
+      "description": "Sadhu Vaniya (merchant): a prosperous ancient Indian merchant in his forties, wheatish complexion, medium-sturdy build, neat black beard and moustache, worried yet sincere expressive eyes, dark hair under a cream-and-gold silk turban, wearing an ivory silk dhoti, a maroon-and-gold embroidered angavastra shawl, small gold ear studs, a gold chain and modest rings; traditional dignified ancient attire, no modern objects."
+    },
+    {
+      "id": "sanyasi",
+      "name": "दंडी संन्यासी",
+      "description": "Dandi Sanyasi (wandering ascetic): serene elderly Indian ascetic with a radiant wheatish face, calm piercing compassionate eyes, shaven head with a peaceful smile, sacred ash tripundra lines on his forehead, wearing simple saffron-ochre cotton robes, a wooden rudraksha mala around his neck, barefoot, holding a tall smooth bamboo staff (danda) and a small brass kamandalu; quiet divine presence."
+    },
+    {
+      "id": "lilavati",
+      "name": "लीलावती",
+      "description": "Lilavati: a graceful devoted ancient Indian homemaker in her late thirties, fair-wheatish complexion, gentle expressive eyes, small red bindi and sindoor, long dark braided hair, modest saffron-yellow silk saree with crimson-and-gold border draped traditionally over both shoulders and head, subtle gold bangles, necklace and earrings; dignified and serene."
+    },
+    {
+      "id": "kalavati",
+      "name": "कलावती",
+      "description": "Kalavati: a graceful young ancient Indian woman of about twenty, fair-wheatish complexion, bright earnest eyes, small red bindi, long black braided hair adorned with a few jasmine buds, modest rose-pink silk saree with wide golden border draped traditionally over both shoulders, delicate gold necklaces and bangles; pure and devotional demeanour."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "एक झूठ, भूला प्रसाद, और धन से भरी नाव डूबने लगी।",
+      "visual_prompt": "Vertical cinematic high-angle wide shot of a grand ancient carved wooden merchant boat tilting dangerously in churning dark emerald river waves under bruised twilight storm clouds, green creeping vines and leaves spilling out from an open wooden chest on its wet deck, dramatic amber lightning rim-light illuminating swirling water spray, epic mythological realism, no text.",
+      "motion_prompt": "A dramatic fast crane-down pushes toward the tilting wooden boat as heavy river waves surge over the bow, spray bursts into the air, and wind whips storm clouds rapidly across the sky.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "स्कंद पुराण की कथा में, नारद जी ने श्री हरि से उपाय पूछा।",
+      "visual_prompt": "Vertical wide establishing celestial shot in the radiant golden realm above softly swirling clouds, Devarshi Narada standing humbly with hands folded in reverence before Shri Hari Vishnu seated calmly on a luminous glowing pink lotus pedestal, warm golden heavenly god-rays pouring through the mist, serene devotional mood, ancient epic realism, no text.",
+      "motion_prompt": "The camera slowly orbits around the glowing lotus realm as golden light rays sweep gently through billowing clouds, rose petals drift lazily downward, and Narada bows slightly in quiet reverence.",
+      "characters": [
+        "narada",
+        "vishnu"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भगवान ने श्रद्धा और सत्य से, सत्यनारायण व्रत करने का मार्ग बताया।",
+      "visual_prompt": "Vertical heroic low-angle medium shot of Shri Hari Vishnu framed against a shimmering golden sky and luminous celestial mist, serenely smiling while holding his four canonical attributes, a blazing divine golden halo expanding behind his jewelled crown, warm rim light highlighting his yellow silk pitambar and garland, majestic and deeply compassionate mood, no text.",
+      "motion_prompt": "A confident slow push-in toward Shri Hari Vishnu as his golden halo softly pulses outward, radiant golden dust motes swirl gracefully around him, and his yellow silk drapery ripples gently in a heavenly breeze.",
+      "characters": [
+        "vishnu"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "साधु वणिक ने मनौती माँगी, कलावती जन्मी, विवाह भी हुआ, पर पूजन टाला।",
+      "visual_prompt": "Vertical warm medium shot inside the sunlit sandstone courtyard of an ancient Indian merchant haveli adorned with carved wooden pillars and hanging marigold garlands, Sadhu Vaniya standing with folded hands gazing earnestly toward the morning sky while holding a quiet hopeful expression, brass oil lamps burning softly on a stone ledge nearby, golden morning shafts of light, no text.",
+      "motion_prompt": "The camera gently tracks sideways around Sadhu Vaniya as morning sunbeams slice through courtyard dust, marigold garlands sway softly in the breeze, and the merchant slowly lowers his head in reflection.",
+      "characters": [
+        "sadhu_vaniya"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दामाद संग व्यापार यात्रा में संन्यासी से झूठ बोला, नाव में बस लता पत्ते हैं।",
+      "visual_prompt": "Vertical medium two-shot on a misty dawn ancient river ghat beside a moored wooden merchant boat loaded with brass-bound wooden cargo chests and woven cloth sacks, Sadhu Vaniya standing defensively beside the hull with a tense evasive expression, facing the calm Dandi Sanyasi standing barefoot on the stone steps with serene knowing eyes and his bamboo staff, cool blue dawn mist with warm amber horizon light, no text.",
+      "motion_prompt": "A steady dolly-in closes the distance between Sadhu Vaniya and the Dandi Sanyasi as river mist drifts rapidly across the stone ghat, water laps against the wooden hull, and saffron cloth ripples in the wind.",
+      "characters": [
+        "sadhu_vaniya",
+        "sanyasi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तभी सचमुच, उसका सारा धन लता पत्तों में बदल गया।",
+      "visual_prompt": "Vertical dramatic top-down close-up shot looking straight into an open ornate brass-bound wooden treasure chest resting on the damp planks of the ancient river boat, piled overflowing with lush tangled green creeping vines and broad wet forest leaves while a faint ethereal shimmer of fading golden dust rises upward from between the leaves, moody overcast river light, hyper-realistic textures, no text.",
+      "motion_prompt": "A tense slow push-in toward the open wooden chest as shimmering golden sparkle particles drift upward and vanish from the wet green leaves while a brisk river breeze rustles the tangled vines.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "आगे चोरी के झूठे आरोप में, राजा ने उसे बंदी बना लिया।",
+      "visual_prompt": "Vertical emotional medium shot inside a dignified dimly lit ancient sandstone royal prison chamber with thick carved stone pillars and a high arched stone-barred window, Sadhu Vaniya seated barefoot on a simple woven reed mat with folded hands and tearful repentant eyes, gazing upward toward a single dramatic diagonal beam of warm sunlight filtering through the window, humble sorrowful atmosphere with no torture or violence, no text.",
+      "motion_prompt": "The camera cranes slowly downward while pushing in on Sadhu Vaniya as fine dust motes drift steadily through the slanted shaft of sunlight and he tilts his head upward in silent prayer.",
+      "characters": [
+        "sadhu_vaniya"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "घर पर पत्नी लीलावती और कलावती ने केले के मंडप में पूजन किया।",
+      "visual_prompt": "Vertical warm devotional medium shot inside an ancient home courtyard pavilion built of fresh arching green banana leaves and bright orange marigold garlands, Lilavati and Kalavati seated modestly and barefoot on woven mats before a sacred brass kalash topped with mango leaves and coconut, a gleaming brass bowl of milky panchamrit, fruit offerings, and rows of glowing clay oil diyas, rich warm golden evening candlelight, no text.",
+      "motion_prompt": "A gentle sweeping parallax tracks across the glowing banana-leaf mandap as warm diya flames flicker softly, delicate wisps of incense smoke coil upward, and both women sit serenely with heads slightly bowed in devotion.",
+      "characters": [
+        "lilavati",
+        "kalavati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "प्रभु की कृपा से वणिक धन सहित छूटे, और नाव घर लौटने लगी।",
+      "visual_prompt": "Vertical serene wide landscape shot of the ornate ancient carved wooden merchant boat carrying gleaming brass-bound cargo chests stacked securely on its deck, sailing smoothly and upright across a broad tranquil river glowing with amber and rose-gold late-afternoon sunlight, distant sandstone temple spires and flowering riverbanks framed by lush green trees, birds gliding across the warm golden sky, peaceful triumphant mood, no text.",
+      "motion_prompt": "A sweeping aerial tracking shot glides alongside the returning wooden boat as ripples fan smoothly across the golden water, cream cloth sails billow gently, and distant birds soar toward the sunset.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "लौटते पति और पिता को देखने की जल्दी में, कलावती प्रसाद छोड़कर दौड़ पड़ी।",
+      "visual_prompt": "Vertical dynamic medium tracking shot along ancient stone courtyard steps sloping toward a glowing riverside ghat at golden hour, Kalavati hurrying swiftly forward with eager joyful expression, her modest rose-pink and gold saree flowing gracefully behind her, while in the soft-focused background sits the illuminated green banana-leaf puja mandap with an untouched brass bowl of white prasad beside flickering diyas, warm urgent golden light, no text.",
+      "motion_prompt": "A lively tracking camera sweeps alongside Kalavati as she moves eagerly down the stone steps toward the river, her saree and long braid streaming back in motion while the glowing mandap recedes softly behind her.",
+      "characters": [
+        "kalavati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अचानक नदी तट पर उनकी धन भरी नाव डूबने लगी।",
+      "visual_prompt": "Vertical dramatic low-angle shot from just above the churning riverbank near ancient stone ghat steps, the heavy wooden merchant boat lurching violently sideways into deep swirling indigo waves with white foam crashing against its carved wooden prow, dark overcast reflection rippling across the water while glowing dusk light breaks faintly at the horizon, intense cinematic suspense, no text.",
+      "motion_prompt": "A dynamic low-angle push-in follows the heaving river surface as massive swirling waves rock the listing wooden boat, frothy white splashes rise across the dark timber, and storm mist races overhead.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भूल समझकर कलावती ने प्रसाद लिया, और नाव फिर सुरक्षित हो गई।",
+      "visual_prompt": "Vertical radiant emotional medium close-up at the decorated green banana-leaf puja mandap overlooking the river at sunset, Kalavati standing gracefully with humble tearful relief and gently closed eyes, respectfully holding a gleaming white-and-gold prasad offering resting on a fresh green banana leaf in both cupped palms, brilliant divine golden sunbeams breaking downward from the clouds behind her, serene reverent aura, no text.",
+      "motion_prompt": "The camera pushes smoothly closer to Kalavati as radiant golden light rays sweep warmly through the mandap, delicate jasmine petals drift past her in a calm breeze, and soft warm light blooms over the river behind her.",
+      "characters": [
+        "kalavati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सत्य निभाएँ, प्रसाद का आदर करें। जय श्री हरि। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical majestic symbolic closing shot from a calm stone riverbank ghat at radiant sunrise, in the sharp warm foreground a traditional brass kalash, gleaming brass bowl of milky panchamrit, prasad on a fresh green banana leaf, marigold petals, and glowing clay oil diyas; across the tranquil shimmering golden river behind it the carved wooden merchant boat sails steadily and peacefully toward the rising sun, divine devotional atmosphere, no text.",
+      "motion_prompt": "A slow reverent crane-up lifts above the glowing brass diyas and banana-leaf prasad as golden sunrise rays expand over the mirror-calm river, wisps of incense smoke rise gently, and the wooden boat glides serenely forward.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 8,
+    "dignity": 9,
+    "language_quality": 8,
+    "summary": "This is a reverent, well-paced, and visually dignified script that faithfully follows the Skanda Purana (Reva Khanda) tradition summary and topic notes. Iconography for Shri Hari Vishnu is accurate, women and sensitive moments (imprisonment, sinking boat) are handled with complete modesty and zero violence, word counts and TTS flow fit the shorts format well, and no English or sensational bait appears. Only minor polish items are suggested—most notably separating the leaves-chest motif from the sinking boat in scene 1, clarifying 'बेटी कलावती' in scene 8, tightening Hindi hyphenation and verb agreement, and adding 'वचन' to the closing lesson."
+  },
+  "topic_id": "vishnu-satyanarayan",
+  "deity": "vishnu"
+}

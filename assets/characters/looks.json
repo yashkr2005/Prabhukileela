@@ -79,6 +79,10 @@
   "made_by": "free",
   "sha256": "de207a37935a66d0"
  },
+ "kalavati": {
+  "made_by": "free",
+  "sha256": "f6078f2b5c8ee47b"
+ },
  "karna": {
   "made_by": "user",
   "sha256": "6cfd5e17dfd33d66"
@@ -90,6 +94,10 @@
  "lakshmana": {
   "made_by": "free",
   "sha256": "63f1c4f5f7534907"
+ },
+ "lilavati": {
+  "made_by": "free",
+  "sha256": "c2c77267694fbdf1"
  },
  "mainaka": {
   "made_by": "free",
@@ -122,6 +130,10 @@
  "rishi": {
   "made_by": "free",
   "sha256": "9deb960b5383229a"
+ },
+ "sadhu_vaniya": {
+  "made_by": "free",
+  "sha256": "5ffbefafdc79abdd"
  },
  "sage_devotee": {
   "made_by": "free",
