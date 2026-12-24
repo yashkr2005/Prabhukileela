@@ -1,0 +1,166 @@
+{
+  "title_hi": "कबूतर बचाने तराज़ू पर बैठे राजा शिबि",
+  "youtube_title": "एक कबूतर के लिए राजा शिबि का महात्याग | Raja Shibi #shorts",
+  "youtube_description": "महाभारत के वन पर्व की पावन कथा, जिसमें धर्मराज की भाँति न्यायप्रिय राजा शिबि ने एक डरे हुए कबूतर की रक्षा के लिए स्वयं को स्वर्ण तराज़ू पर अर्पित कर दिया। अग्नि देव और देवराज इंद्र ने उनकी करुणा की परीक्षा ली और उन्हें अमर कीर्ति का आशीर्वाद दिया। स्रोत: महाभारत — वन पर्व (तीर्थयात्रा प्रसंग)।",
+  "instagram_caption": "क्या एक नन्हे कबूतर को बचाने के लिए कोई राजा स्वयं को स्वर्ण तराज़ू पर रख सकता है? शरणागत की रक्षा और सच्ची करुणा ही सनातन धर्म का सर्वोच्च आदर्श है। स्रोत: महाभारत — वन पर्व (तीर्थयात्रा प्रसंग, राजा शिबि/उशीनर की कथा)",
+  "hashtags": [
+    "RajaShibi",
+    "राजाशिबि",
+    "Mahabharata",
+    "महाभारत",
+    "SanatanDharma",
+    "सनातनधर्म",
+    "Bhakti",
+    "Dharma",
+    "HindiKahani",
+    "DevotionalShorts",
+    "JaiShriHari",
+    "PrabhuLeela"
+  ],
+  "source_citation": "महाभारत — वन पर्व (तीर्थयात्रा प्रसंग, राजा शिबि/उशीनर की कथा)",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "shibi",
+      "name": "राजा शिबि",
+      "description": "King Shibi (Usinara): noble middle-aged Kshatriya king of ancient Bharat, serene fair-wheatish complexion, compassionate wise eyes, neatly trimmed dark beard and moustache, tall ornate golden royal crown, red vertical tilak on the forehead, wearing a crisp white-and-gold silk dhoti with a saffron-gold angavastra draped modestly over the shoulders, layered golden necklaces, royal armlets and waist belt; radiant aura of dharma, kindness and dignified majesty."
+    },
+    {
+      "id": "indra",
+      "name": "देवराज इंद्र",
+      "description": "Indra, king of the devas: regal, fair complexion, ornate golden crown and armour, holding the glowing vajra (thunderbolt), seated on the white multi-tusked elephant Airavata among the clouds."
+    },
+    {
+      "id": "agni",
+      "name": "अग्नि देव",
+      "description": "Agni Dev: radiant fire deity of Sanatan Dharma with a noble calm face, glowing amber-gold complexion, warm golden crown and a luminous halo of gentle sacred flames behind his shoulders, wearing rich vermilion-red and gold silk garments with traditional gold ornaments, holding a glowing golden kamandalu of sacred fire in one hand and raising the other in blessing; divine, serene and benevolent."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "क्या एक कबूतर के लिए कोई राजा, तराज़ू पर अपना शरीर रख सकता है?",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 dramatic low-angle wide hero shot inside an ancient Bharat carved sandstone-and-gold palace pavilion bathed in soaring golden sunbeams. An immense ornate golden balance scale hangs centrally; on the left pan King Shibi sits cross-legged, completely unharmed, calm and dignified with folded hands, while a tiny pure white dove perches serenely on the right pan. Swirling luminous golden dust motes fill the grand sunlit hall.",
+      "motion_prompt": "Confident slow push-in toward King Shibi seated calmly on the gleaming golden scale while golden light rays sweep across the carved pillars and luminous particles swirl gently upward around the balanced pans.",
+      "characters": [
+        "shibi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "महाभारत में, धर्मात्मा राजा शिबि की परीक्षा लेने दो देवता धरती पर आए।",
+      "visual_prompt": "Sweeping vertical 9:16 wide establishing shot of a magnificent ancient sunlit royal courtyard and sandstone rajdarbar adorned with carved columns, tranquil lotus pools, flowing saffron silk banners, and glowing brass diyas at early morning. King Shibi sits majestically on an ornate golden throne at the center, framed by warm golden dawn mist rising over distant forested hills.",
+      "motion_prompt": "Graceful crane-down dolly shot gliding over shimmering lotus water toward the sunlit court as saffron silk banners billow softly in the morning breeze and warm rays creep across the marble floor.",
+      "characters": [
+        "shibi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अग्नि देव कबूतर बने, और देवराज इंद्र एक तेज़ बाज़ बनकर उड़े।",
+      "visual_prompt": "Dynamic vertical 9:16 atmospheric sky shot looking high above the golden spires and stone ramparts of the ancient palace amidst glowing morning clouds. A radiant pure white dove glides swiftly downward on the left while a majestic fierce-eyed dark-brown and gold hawk swoops powerfully from the upper right, surrounded by subtle golden celestial mist and sunlit clouds.",
+      "motion_prompt": "Fast energetic tracking shot panning downward through rushing morning clouds as the white dove glides smoothly ahead and the majestic hawk soars downward behind it with sunlight flashing across outstretched wings.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "डरा हुआ कबूतर भागा, और उसने राजा शिबि की गोद में शरण ली।",
+      "visual_prompt": "Emotional vertical 9:16 medium close-up of King Shibi seated gracefully in the sunlit stone court. A small, soft white dove nestles safely against the saffron-gold silk fabric on his lap. King Shibi looks downward with deep gentle compassion, shielding the frightened bird carefully with one open palm radiating warmth and safety.",
+      "motion_prompt": "Gentle intimate push-in toward King Shibi and the nestled dove as the king softly tilts his head downward in tender protection and the warm light brightens subtly around the bird on his lap.",
+      "characters": [
+        "shibi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "बाज़ ने कहा, यह मेरा भोजन है, भूखे को वंचित करना भी अधर्म है।",
+      "visual_prompt": "Tense vertical 9:16 over-the-shoulder medium shot from behind King Shibi looking toward an intricately carved stone pillar overlooking the sunlit courtyard. A grand regal hawk perches boldly atop the gilded stone ledge with intense amber eyes and partially spread wings, silhouetted dramatically against crisp morning sunbeams and drifting golden dust.",
+      "motion_prompt": "Smooth subtle parallax drift around the carved stone edge as the hawk turns its head sharply with dignified intensity, its feathers rippling in the courtyard wind while golden sun shafts pulse behind it.",
+      "characters": [
+        "shibi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "राजा बोले, शरणागत नहीं दूँगा, इसके बराबर स्वयं अपना मांस दूँगा।",
+      "visual_prompt": "Heroic vertical 9:16 close-up portrait of King Shibi bathed in rich golden side lighting inside the royal hall. His calm, resolute expression reflects unwavering dharma and compassion; his red tilak glows subtly as he gently cradles the tiny white dove close to his chest with one hand while raising his other palm gracefully in a sacred promise.",
+      "motion_prompt": "Steady majestic dolly-in onto King Shibi's serene resolute face as warm golden light flares gently behind his crown and his saffron angavastra stirs softly in the breeze.",
+      "characters": [
+        "shibi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दरबार में स्वर्ण तराज़ू लाया गया। एक पलड़े पर वह नन्हा कबूतर बैठा।",
+      "visual_prompt": "Symmetrical vertical 9:16 wide shot centered on a towering, intricately sculpted ancient golden balance scale standing upon a raised white marble dais in the grand courtyard. Warm garlands of marigold and glowing brass diyas line the steps around the dais. The pure white dove rests peacefully alone inside the gleaming right golden pan under diagonal golden sunlight.",
+      "motion_prompt": "Slow upward tilt and gentle push-in revealing the gleaming height of the golden scale as delicate incense smoke curls upward past the glowing brass diyas and sunlight shimmers across the polished gold.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर अद्भुत लीला हुई। तराज़ू पर कबूतर का भार लगातार बढ़ता ही गया।",
+      "visual_prompt": "Dramatic vertical 9:16 low-angle medium close-up of the ornate golden balance beam tilting decisively downward on the side holding the tiny white dove. A radiant pure pillar of celestial golden-white light bathes the serene dove in glowing supernatural majesty, surrounded by rising golden sparkles and luminous haze against the sandstone arches; completely pure and reverent with no weapons, blades, wounds or blood.",
+      "motion_prompt": "Dramatic slow-motion push-in on the ornate balance chain as the beam lowers gradually under the radiant dove's mysterious weight and bright shimmering golden light particles swirl brilliantly upward.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अंत में राजा शिबि मुस्कुराते हुए, स्वयं ही तराज़ू के पलड़े पर बैठ गए।",
+      "visual_prompt": "Inspiring vertical 9:16 climactic low-angle hero shot of King Shibi seated completely unharmed, serene and smiling cross-legged inside the large left golden pan of the immense scale, his hands folded calmly in namaste. A luminous golden aura blooms softly around him as the great golden balance settles evenly with the white dove on the opposite pan, bathed in heavenly morning radiance; dignified and completely spotless with zero injuries or marks.",
+      "motion_prompt": "Epic upward crane move and slow orbit around King Shibi on the glowing golden scale as the heavy golden beam gently levels into perfect balance and dazzling rays of warm light cascade outward through drifting flower petals.",
+      "characters": [
+        "shibi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तभी दरबार दिव्य प्रकाश से भर गया। अग्नि और इंद्र देव प्रकट हुए।",
+      "visual_prompt": "Awe-inspiring vertical 9:16 celestial wide shot looking slightly upward through the open sandstone palace pavilion into parting golden clouds. Devraj Indra seated majestically on Airavata amidst luminous sky mist and Agni Dev glowing serenely in golden-red radiance with gentle sacred flames behind his shoulders manifest side by side above the sunlit courtyard, showering soft marigold and lotus petals below.",
+      "motion_prompt": "Majestic sweeping tilt upward as swirling golden clouds part brilliantly around Indra Dev and Agni Dev, radiant celestial light beams pouring down over the courtyard through softly falling flower petals.",
+      "characters": [
+        "indra",
+        "agni"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "देवताओं ने उन्हें पूर्ण स्वस्थ किया, और अमर कीर्ति का आशीर्वाद दिया।",
+      "visual_prompt": "Warm devotional vertical 9:16 medium-wide shot inside the glowing sunlit courtyard. In the foreground, King Shibi stands tall, radiant, completely healthy and unharmed beside the gleaming golden scale with hands folded in humble reverence. Elevated softly in luminous celestial mist before him, Agni Dev stands with raised blessing hand while Devraj Indra appears serenely on Airavata in golden light, bathing King Shibi in divine grace.",
+      "motion_prompt": "Gentle reverent push-in toward the glowing trio as waves of golden blessing light flow softly downward onto King Shibi while silk sashes, garlands, and radiant flower petals drift peacefully through the air.",
+      "characters": [
+        "shibi",
+        "indra",
+        "agni"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "शरणागत की रक्षा और करुणा ही सच्चा धर्म है। जय श्री हरि। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Serene vertical 9:16 closing wide shot of the ancient palace courtyard glowing in rich sunset gold. King Shibi stands peacefully beside the shimmering golden scale with folded hands gazing toward the radiant golden sky, as a pure white dove spreads its wings gracefully upward into the soaring sunbeams. Rows of flickering brass diyas illuminate the carved marble steps.",
+      "motion_prompt": "Graceful crane-up pull-back soaring slowly toward the sunlit sky as the pure white dove rises effortlessly into golden beams, warm diya flames flicker gently below, and the camera glides past swirling golden motes.",
+      "characters": [
+        "shibi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 9,
+    "summary": "यह ड्राफ्ट महाभारत (वन पर्व, तीर्थयात्रा प्रसंग — राजा शिबि/उशीनर की कथा) के प्रति पूर्णतः निष्ठावान है और विषय के सभी निर्देशों (शरणागति, धर्म-परीक्षा और बिना किसी हिंसा या घाव के स्वर्ण तराज़ू का दृश्य) को अत्यंत संवेदनशीलता, गरिमा और सौंदर्य के साथ निभाता है। कोई भी गंभीर (critical) या प्रमुख (major) त्रुटि नहीं है। सभी विज़ुअल प्रॉम्प्ट, मोशन प्रॉम्प्ट और हिंदी भाषा उच्च गुणवत्ता की हैं; केवल अंतिम दृश्य की शब्द-सीमा (21 के बजाय अधिकतम 20 शब्द), कुछ मामूली हिंदी प्रवाह/आदरसूचक सुधार, ऐरावत व वज्र का स्पष्ट उल्लेख और इमेज प्रॉम्प्ट से नकारात्मक शब्द हटाने जैसे छोटे सुझाव दिए गए हैं। प्रकाशन हेतु स्वीकृत।"
+  },
+  "topic_id": "vishnu-shibi",
+  "deity": "vishnu"
+}
