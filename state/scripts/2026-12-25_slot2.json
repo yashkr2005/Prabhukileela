@@ -1,0 +1,179 @@
+{
+  "title_hi": "गणगौर: ईसर-गौर की पावन कथा",
+  "youtube_title": "गणगौर उत्सव: ईसर और गौर की पावन लोक परंपरा | Gangaur #shorts",
+  "youtube_description": "होली के अगले दिन से अठारह दिनों तक मनाया जाने वाला गणगौर पर्व माता पार्वती और महादेव के पावन प्रेम और श्रद्धा का प्रतीक है। इस कथा में जानिए ईसर-गौर पूजा, मायके आगमन की मान्यता, गोर-गोर गोमती गीत और भव्य शोभायात्रा का महत्व। स्रोत: लोक परंपरा (राजस्थान)।",
+  "instagram_caption": "होली के अगले दिन से अठारह दिनों तक राजस्थान में गणगौर की धूम क्यों होती है?\nयह पावन लोक उत्सव सिखाता है कि सच्चा प्रेम और श्रद्धा ही हर रिश्ते का सबसे बड़ा सौभाग्य है।\nस्रोत: लोक परंपरा (राजस्थान)",
+  "hashtags": [
+    "Gangaur",
+    "गणगौर",
+    "MataParvati",
+    "मातापार्वती",
+    "Mahadev",
+    "महादेव",
+    "Rajasthan",
+    "राजस्थान",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "Shorts"
+  ],
+  "source_citation": "लोक परंपरा (राजस्थान)",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "parvati",
+      "name": "Mata Parvati",
+      "description": "Mata Parvati: graceful, serene divine mother goddess with warm fair complexion, kind eyes, red bindi and sindoor, long black hair, elegant red silk saree with gold border modestly draped over the shoulders, golden mukut and traditional jewellery, a lotus in hand; gentle compassionate smile."
+    },
+    {
+      "id": "shiva",
+      "name": "Mahadev (Bhagwan Shiva)",
+      "description": "Lord Shiva (Mahadev): serene meditative deity with ash-smeared pale blue-grey skin, matted jata locks tied in a top-knot adorned with a crescent moon and a small stream of the river Ganga flowing from it, a third eye on the forehead above three horizontal lines of vibhuti (tripundra), blue throat (Neelkanth), a cobra (Vasuki) coiled around his neck, rudraksha garlands and armlets, spotted tiger-skin garment with a red cloth sash at the waist, holding a tall trishul with a small damaru and a red cloth tied to it; calm, compassionate and immensely powerful; snowy Mount Kailash behind."
+    },
+    {
+      "id": "suhagin",
+      "name": "Rajasthani Suhagin Devotee",
+      "description": "Rajasthani married woman devotee in her late twenties, warm wheatish complexion, graceful serene face, red bindi and sindoor, modest traditional crimson-and-gold lahariya ghaghra-choli with a matching odhni draped fully over both shoulders and head, traditional golden borla forehead ornament, glass bangles and silver anklets; dignified and devotional."
+    },
+    {
+      "id": "kanya",
+      "name": "Rajasthani Kanya Devotee",
+      "description": "Young unmarried Rajasthani maiden about seventeen years old, warm wheatish complexion, gentle joyful eyes, small red bindi, long braided black hair, modest traditional yellow-and-pink lahariya ghaghra-choli with a colourful odhni draped fully over her shoulders and head, light traditional gold earrings and bangles; innocent and reverent."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "होली के अगले दिन से, अठारह दिन कौन सा उत्सव मनाते हैं?",
+      "visual_prompt": "Low-angle wide vertical 9:16 establishing shot of a sunlit ancient sandstone palace courtyard in Rajasthan at golden dawn, Suhagin walking gracefully carrying a gleaming brass kalash pot adorned with mango leaves on her head beneath a flower-garlanded stone archway, other women softly out of focus behind her, warm sunbeams streaming through mist and drifting marigold petals, rich epic cinematic look.",
+      "motion_prompt": "Smooth crane-up push-in following the sunlit archway as Suhagin walks steadily forward, her crimson lahariya odhni fluttering softly in the morning breeze and marigold petals swirling through golden shafts of light.",
+      "characters": [
+        "suhagin"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "राजस्थान की पावन लोक परंपरा में, यह पर्व गणगौर कहलाता है।",
+      "visual_prompt": "Medium vertical devotional shot inside a carved sandstone haveli courtyard bathed in warm spring morning light, small traditional painted Rajasthani clay idols of Isar and Gauri dressed in miniature crimson and yellow silk seated reverently high on a raised wooden chowki draped with red velvet cloth, surrounded by fresh marigold garlands, green durva grass, and glowing brass oil lamps, shallow depth of field.",
+      "motion_prompt": "Gentle slow orbit around the raised silk-draped altar while diya flames flicker softly and delicate wisps of fragrant incense curl upward through warm slanted sunbeams.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "यहाँ गण अर्थात ईसर महादेव, और गौर अर्थात माता पार्वती हैं।",
+      "visual_prompt": "Radiant divine medium-wide vertical shot set atop serene snow-clad Mount Kailash bathed in warm golden sunrise light, Mahadev and Mata Parvati standing side by side with tranquil compassionate smiles, soft golden clouds and celestial mist glowing softly behind the peaks, reverent and majestic epic cinematography.",
+      "motion_prompt": "Slow heroic push-in as golden sunrise rays sweep across the snowy peaks, gently billowing Mahadev's waist sash and Mata Parvati's silk drape while shimmering light particles drift upward.",
+      "characters": [
+        "shiva",
+        "parvati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "मान्यता है कि, विवाह के बाद माता गौरी इन दिनों मायके आती हैं।",
+      "visual_prompt": "Warm cinematic medium vertical shot of Mata Parvati walking gracefully along a flower-strewn carved stone terrace of an ancient royal mountain palace during spring morning, gentle welcoming smile on her face, rose and marigold petals drifting softly around her under glowing sunlight, majestic arches and flowering trees in the background.",
+      "motion_prompt": "Smooth tracking dolly moving slightly ahead of Mata Parvati as she glides forward calmly, soft spring wind lifting the border of her red silk saree while crimson and golden petals fall slowly through the air.",
+      "characters": [
+        "parvati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उनके आगमन की खुशी में, घर आँगन गीतों से गूँज उठते हैं।",
+      "visual_prompt": "High-angle vertical establishing shot looking down into an ancient carved sandstone Rajasthani haveli courtyard glowing in crisp morning sunlight, vibrant saffron, crimson and yellow silk banners draped along carved balconies, brass oil lamps gleaming along raised ledges, delicate geometric flower-petal rangoli spread across the clean courtyard floor, festive serene atmosphere.",
+      "motion_prompt": "Confident slow crane-down with subtle parallax past the sandstone balcony railings as colourful silk drapes sway gently in the breeze and rose petals drift across the sunlit courtyard below.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कन्याएँ अच्छे और योग्य वर की कामना से, गणगौर व्रत रखती हैं।",
+      "visual_prompt": "Soft medium close-up vertical shot of Kanya kneeling reverently beside a raised red-silk-covered wooden altar in a sunlit sandstone courtyard, holding a glowing brass aarti diya safely in both hands near chest level, eyes gently closed in peaceful prayer with a serene hopeful smile, warm golden rim light highlighting her yellow and pink lahariya odhni.",
+      "motion_prompt": "Intimate slow push-in toward Kanya's peaceful expression as the warm diya flame flickers softly, illuminating the golden border of her odhni while soft floating dust motes sparkle in the morning air.",
+      "characters": [
+        "kanya"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वहीं सुहागिन स्त्रियाँ, अपने अखंड सौभाग्य के लिए माता को पूजती हैं।",
+      "visual_prompt": "Emotional medium vertical shot of Suhagin standing respectfully beside a raised flower-decorated wooden chowki on a carved stone veranda, her hands folded softly in prayer toward the sunlit altar, expression full of deep devotion and gratitude, warm afternoon sunlight illuminating her crimson lahariya odhni, marigold garlands and brass kalash framing the foreground.",
+      "motion_prompt": "Gentle dolly arc from left to right revealing the glowing altar and marigold garlands in parallax while Suhagin bows her head subtly in reverence and warm breeze stirs her odhni and nearby blossoms.",
+      "characters": [
+        "suhagin"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "मिट्टी की गौर बनाकर, वे प्रेम से गोर गोर गोमती गीत गाती हैं।",
+      "visual_prompt": "Poetic close-up vertical shot of a finely handcrafted traditional painted clay Gauri figurine dressed in bright miniature red chunari and tiny golden jewellery resting high upon a velvet-draped raised pedestal, adorned with fresh marigold and jasmine blossoms, flanked by glowing earthen diyas and brass bowls of vermilion and rice offerings, radiant soft bokeh sunlight behind.",
+      "motion_prompt": "Slow macro push-in toward the serene clay Gauri figurine as flickering lamp light dances across the tiny golden ornaments and fine wisps of incense curl peacefully upward past fresh marigold petals.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अंतिम दिन, महादेव स्वयं माता गौरी को विदा कराने पधारते हैं।",
+      "visual_prompt": "Majestic low-angle heroic vertical shot of Mahadev standing serene and radiant atop a high sandstone terrace overlooking distant desert hills and palace domes against a dramatic amber-gold sunset sky, calm compassionate expression, crescent moon gleaming softly in his matted locks, golden twilight clouds swirling behind him with subtle divine aura.",
+      "motion_prompt": "Powerful slow crane-up and slight push-in as evening wind rushes across the ramparts, billowing Mahadev's red waist cloth and hair while radiant golden dusk rays break through drifting clouds.",
+      "characters": [
+        "shiva"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तब रंग बिरंगी लहरिया और कलश संग, भव्य शोभायात्रा निकाली जाती है।",
+      "visual_prompt": "Sweeping vertical wide shot of a grand traditional procession moving along a wide ancient sandstone palace avenue lined with ornate jharokha balconies at warm late afternoon, Suhagin and Kanya walking proudly in the foreground carrying gleaming brass kalash pots on their heads in vibrant lahariya attire, behind them a gilded flower-decked wooden palanquin carried high with great reverence amidst silk flags and showering marigold petals.",
+      "motion_prompt": "Dynamic forward tracking shot slightly angled upward as Suhagin and Kanya move gracefully with the sunlit procession, colourful silk banners fluttering overhead and dense clouds of rose and marigold petals drifting through warm golden haze.",
+      "characters": [
+        "suhagin",
+        "kanya"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जलाशय किनारे नम आँखों से, माता गौरी को भावभीनी विदाई दी जाती है।",
+      "visual_prompt": "Serene wide vertical shot at golden-orange sunset along the broad carved stone steps of an ancient royal lake and chhatri pavilions in Rajasthan, Suhagin standing respectfully near the middle step with hands folded in tender farewell looking out over the shimmering calm water, dozens of glowing earthen diyas and floating marigold petals drifting peacefully across the golden lake reflection.",
+      "motion_prompt": "Poetic slow pull-back and gentle crane rise revealing the full glowing lake and sandstone pavilions as lit diyas and petals drift gracefully across rippling water reflections under the warm twilight sky.",
+      "characters": [
+        "suhagin"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भक्तों की सच्ची श्रद्धा से प्रसन्न हो, ईसर गौर सुख समृद्धि देते हैं।",
+      "visual_prompt": "Radiant celestial medium-wide vertical shot of Mahadev and Mata Parvati standing side by side above the soft golden twilight glow of ancient palace domes and calm reflecting water below, both serene and gently raising their right hands in blessing, soft golden divine light and swirling luminous petals surrounding them in deep dusk blue and amber sky.",
+      "motion_prompt": "Reverent slow push-in toward Mahadev and Mata Parvati as a radiant golden aura blooms gently around them, luminous particles and pink lotus petals drifting peacefully upward through the twilight clouds.",
+      "characters": [
+        "shiva",
+        "parvati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "श्रद्धा ही सच्चा सौभाग्य है। जय माँ पार्वती, हर हर महादेव। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Majestic vertical closing hero shot of a tranquil ancient Rajasthani sandstone temple courtyard at twilight, a large ornate brass diya shining brightly on a high carved stone pedestal framed by glowing rows of small oil lamps and pink lotus flowers, soft golden celestial light glowing in the deep indigo evening sky above the ornate temple shikhar, peaceful devotional finale.",
+      "motion_prompt": "Smooth slow crane-up and gentle pullback revealing the warm lamp-lit sandstone temple illuminated against the twilight sky as gentle golden light particles rise upward like silent prayers.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 9,
+    "language_quality": 8,
+    "summary": "A reverent, accurate, and visually dignified script that faithfully presents Rajasthan's Gangaur folk tradition and covers every point in the topic notes. Folk belief is appropriately framed with 'मान्यता है कि' and the source is clearly cited. Honorifics, iconography, modesty rules, word counts (11–13 words per scene, 20 in the closing scene), hook, and final lesson/salutation/CTA all pass with no critical or major issues. Approved with minor Hindi polish and prompt-hygiene suggestions."
+  },
+  "topic_id": "parvati-gangaur",
+  "deity": "parvati"
+}
