@@ -25,12 +25,16 @@
   "master": "output/2026-12-25/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: जब भक्त संग डाकोर आए रणछोड़राय\n\n── YouTube Shorts ──\nTitle: एक नथ ने तौल दिया प्रभु का भार! द्वारका से डाकोर की पावन कथा #shorts\nDescription:\nगुजरात की भक्ति परंपरा के अनुसार वृद्ध भक्त बोडाणा के निस्वार्थ प्रेम से प्रसन्न होकर भगवान श्री कृष्ण द्वारका से डाकोर चले आए और एक सोने की नथ से तराजू बराबर हो गया। यह कथा सिखाती है कि ईश्वर धन से नहीं, सच्चे प्रेम से बंधे होते हैं। स्रोत: भक्ति परंपरा (गुजरात)।\n\n── Instagram Reels ──\nक्या एक सोने की नथ भगवान के भार को तौल सकती है? गुजरात की भक्ति परंपरा कहती है कि सच्चा प्रेम हर धन से भारी होता है। स्रोत: भक्ति परंपरा (गुजरात)\n\n#Dakor #Ranchhodrai #ShriKrishna #Bhakti #रणछोड़राय #डाकोर #कृष्णभक्ति #भक्तबोडाणा #SanatanDharma #HindiKahani #Devotional #Shorts #PrabhuLeela\n\nस्रोत: भक्ति परंपरा (गुजरात)\n",
   "telegram_file": "output/2026-12-25/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 54.366667
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-25T15:00:08.307521+05:30"
 }
