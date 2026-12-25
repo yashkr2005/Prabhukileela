@@ -71,6 +71,10 @@
   "made_by": "free",
   "sha256": "6d16b6017d83613f"
  },
+ "gwal_bal": {
+  "made_by": "free",
+  "sha256": "d27ca2d82dffb4f8"
+ },
  "hanuman": {
   "made_by": "user",
   "sha256": "d6d55e02b9dc5e96"
@@ -126,6 +130,10 @@
  "prahlad": {
   "made_by": "free",
   "sha256": "72b4b0af3fa335e7"
+ },
+ "radha": {
+  "made_by": "free",
+  "sha256": "1d9b1aff3ae0e114"
  },
  "rama": {
   "made_by": "user",

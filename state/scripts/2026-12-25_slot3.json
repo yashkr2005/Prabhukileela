@@ -1,0 +1,172 @@
+{
+  "title_hi": "बरसाने की लठमार होली की कहानी",
+  "youtube_title": "बरसाने की लठमार होली कैसे शुरू हुई? कान्हा की प्यारी परंपरा #shorts",
+  "youtube_description": "ब्रज की लोक परंपरा के अनुसार जानिए कि कैसे भगवान श्रीकृष्ण और राधा रानी की प्रेम भरी होली से बरसाने की प्रसिद्ध लठमार होली की शुरुआत हुई। यह पावन परंपरा आज भी आनंद, रंग और सम्मान का संदेश देती है। स्रोत: लोक परंपरा (ब्रज)",
+  "instagram_caption": "ब्रज में लाठियों से भी प्रेम की होली खेली जाती है, जानिए बरसाने की अनोखी लठमार होली की कथा। सच्चा प्रेम हमेशा हँसी, आनंद और सम्मान में बसता है। स्रोत: लोक परंपरा (ब्रज)",
+  "hashtags": [
+    "LathmarHoli",
+    "Barsana",
+    "लठमारहोली",
+    "बरसाना",
+    "RadhaKrishna",
+    "राधाकृष्ण",
+    "ShriKrishna",
+    "श्रीकृष्ण",
+    "BrajKiHoli",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "Shorts"
+  ],
+  "source_citation": "लोक परंपरा (ब्रज)",
+  "music_mood": "joyful",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "भगवान श्रीकृष्ण",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura."
+    },
+    {
+      "id": "radha",
+      "name": "श्री राधा रानी",
+      "description": "Shri Radha Rani (young adult): divinely graceful young woman of Barsana, warm fair complexion, serene lotus-shaped eyes, gentle joyful smile, red bindi and delicate sindoor, long braided black hair adorned with fresh white jasmine flowers, modest traditional red and saffron-gold silk lehenga-choli with a heavily embroidered red odhani draped modestly over her head and both shoulders, elegant gold necklaces, bangles and jhumka earrings; pure, radiant devotional aura."
+    },
+    {
+      "id": "gwal_bal",
+      "name": "ग्वाल बाल",
+      "description": "Cowherd friend of Nandgaon (young adult): cheerful young villager in his early twenties, wheatish complexion, friendly expressive face with a neat moustache, simple traditional saffron turban (pagri), loose white cotton kurta and yellow dhoti, a colourful sash around the waist, humble bead necklace and simple bangles; joyful and loyal."
+    },
+    {
+      "id": "sakhi",
+      "name": "बरसाने की सखी",
+      "description": "Sakhi of Barsana (young adult): graceful young woman in her early twenties, wheatish complexion, bright smiling eyes, braided black hair with small yellow flowers, modest traditional emerald-green and gold-bordered silk saree draped fully over both shoulders and covering her head, delicate gold earrings and colourful glass bangles; playful, respectful and dignified."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "क्या आप जानते हैं, ब्रज में लाठियों से प्रेम की होली खेली जाती है?",
+      "visual_prompt": "Vertical 9:16 dramatic low-angle shot in an ancient sunlit sandstone courtyard of Barsana. Vibrant clouds of pink, saffron, and golden gulal explode brightly through diagonal morning sunbeams. In the foreground, smooth wooden sticks tied with colourful cloth ribbons are raised playfully over round painted wooden shields, symbolizing festive joy with no harshness. Carved traditional stone arches and marigold garlands frame the warm, euphoric scene.",
+      "motion_prompt": "A rapid, confident low-angle push-in cuts through thick billowing clouds of magenta and saffron gulal swirling in sunlit air. Ribboned wooden sticks and marigold petals shimmer in slow-motion parallax against glowing golden sunbeams.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "ब्रज की लोक परंपरा के अनुसार, यह अनोखी प्रथा बरसाने में शुरू हुई।",
+      "visual_prompt": "Vertical 9:16 wide establishing shot of timeless ancient Braj at golden sunrise. A grand carved sandstone temple crowns the rocky green hill of Barsana, surrounded by flowering kadamba trees, peaceful earthen pathways, and traditional stone dwellings bathed in soft misty morning light. Serene, grand mythological epic atmosphere.",
+      "motion_prompt": "A sweeping crane shot glides slowly upward from blossoming kadamba treetops toward the sunlit sandstone temple atop Barsana hill. Soft morning mist drifts across the valley as golden sunrays spread over the ancient stone walls.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "मान्यता है कि श्रीकृष्ण, ग्वाल बालों संग होली खेलने बरसाने आते थे।",
+      "visual_prompt": "Vertical 9:16 medium hero shot of Shri Krishna standing in a sunlit stone courtyard of ancient Nandgaon. He smiles warmly and playfully, holding a gleaming brass pichkari resting near his waist while small brass bowls overflowing with bright rose and yellow gulal sit on a carved stone ledge beside him. Soft morning light highlights his radiant aura.",
+      "motion_prompt": "A smooth dolly push-in approaches Shri Krishna as he gently turns his head with a bright knowing smile. His yellow dupatta and peacock feather flutter softly in the morning breeze while golden dust motes drift through warm sunlight.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वे ढोल मंजीरे बजाते, नाचते गाते राधा रानी की नगरी पहुँचते थे।",
+      "visual_prompt": "Vertical 9:16 wide tracking shot along a picturesque ancient earthen road lined with blooming kadamba and marigold groves leading toward Barsana hill. Shri Krishna walks joyfully alongside his cheerful gwal_bal friend carrying a small clay pot filled with saffron gulal and a traditional wooden dholak slung by his side. Warm golden afternoon sunlight filters through the trees, radiating celebration.",
+      "motion_prompt": "A lively side-tracking camera moves alongside Shri Krishna and his gwal_bal friend as they stride cheerfully down the sunlit path toward Barsana. Flower petals fall gently around them while scarves and garments sway energetically in the breeze.",
+      "characters": [
+        "krishna",
+        "gwal_bal"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वहाँ राधा रानी और सखियाँ, रंग लिए तैयार खड़ी रहती थीं।",
+      "visual_prompt": "Vertical 9:16 medium shot of Shri Radha Rani and her smiling sakhi standing gracefully on an ornate carved sandstone balcony in Barsana overlooking a sunlit courtyard. Together they hold gleaming brass platters heaped with bright pink, yellow, and orange gulal and fresh marigold petals. Both share serene, joyful, dignified expressions in glowing afternoon light.",
+      "motion_prompt": "A gentle arcing orbit moves across the sunlit balcony as Shri Radha Rani and her sakhi gaze down with radiant smiles. Their embroidered odhanis ripple softly in the breeze while fine wisps of colourful gulal drift off the brass platters.",
+      "characters": [
+        "radha",
+        "sakhi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कान्हा शरारत से गुलाल उड़ाते, और गली गली में हँसी गूँज उठती।",
+      "visual_prompt": "Vertical 9:16 dynamic medium-wide shot inside a sunlit sandstone courtyard in Barsana. Standing at a respectful, playful distance from one another, Shri Krishna joyfully sweeps a bright glowing arc of rose and saffron gulal through the air toward a radiant, laughing Shri Radha Rani standing beside her smiling sakhi. Luminous clouds of coloured powder glow brilliantly in diagonal golden sunbeams.",
+      "motion_prompt": "A smooth cinematic dolly-in glides across the courtyard as brilliant arcs of pink and golden gulal bloom and swirl through sunlit air. Shri Krishna, Shri Radha Rani, and her sakhi laugh gracefully as silk odhanis and garlands billow softly.",
+      "characters": [
+        "krishna",
+        "radha",
+        "sakhi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तब सखियाँ हँसी से, लाठियाँ उठाकर कान्हा को प्यार से खदेड़ती थीं।",
+      "visual_prompt": "Vertical 9:16 energetic low-angle medium shot framed by a carved stone archway in Barsana. Shri Radha Rani's smiling sakhi steps forward playfully holding a smooth wooden lathi decorated with bright silk ribbons overhead, beaming with pure laughter, while Shri Radha Rani stands gracefully beside her with a serene, amused smile. Floating rose gulal glows in warm afternoon light.",
+      "motion_prompt": "A slight upward crane push frames the cheerful sakhi as she steps lightly forward with the ribboned wooden stick held high in joyful play. Coloured ribbons and silky odhanis ripple briskly as pink gulal swirls through golden light rays.",
+      "characters": [
+        "radha",
+        "sakhi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कान्हा और ग्वाल बाल, ढाल उठाकर हँसते हुए अपना बचाव करते थे।",
+      "visual_prompt": "Vertical 9:16 bright medium-wide shot in the sunlit Barsana courtyard. Shri Krishna laughs joyfully as he gracefully leans back, playfully holding up a round ornate painted shield in front of him while his gwal_bal friend crouches cheerfully beside him with a big grin holding his own wooden shield. Vibrant yellow and magenta gulal swirls beautifully around them with zero harm or violence.",
+      "motion_prompt": "A crisp tracking camera pulls back slightly as Shri Krishna and his gwal_bal friend pivot smoothly with bright laughs behind their raised painted shields. Dense waves of sunlit pink and yellow gulal burst and rush across the foreground.",
+      "characters": [
+        "krishna",
+        "gwal_bal"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "आज भी वही परंपरा, ब्रज के आँगन में जीवंत हो उठती है।",
+      "visual_prompt": "Vertical 9:16 sweeping high-angle establishing shot looking down into a grand timeless sandstone temple courtyard in Barsana filled with traditional Braj villagers celebrating joyfully. Men wear classic white and yellow dhotis with colourful pagris, and women wear modest traditional red, green, and saffron sarees with odhanis covering their heads and shoulders. Massive luminous clouds of pink, orange, and yellow gulal float across the entire courtyard under bright golden sunlight.",
+      "motion_prompt": "A majestic slow crane shot glides high over the vibrant ancient courtyard as towering clouds of magenta, gold, and saffron gulal expand and drift upward in shimmering sunlight. The joyful sea of traditional colours ripples gently below.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "नंदगाँव के हुरियारे ढाल लाते हैं, बरसाने की हुरियारिनें प्रेम बरसाती हैं।",
+      "visual_prompt": "Vertical 9:16 cinematic medium shot in a historic sunlit stone lane of Barsana. Traditional Nandgaon men in yellow and white cotton dhotis and bright saffron pagris kneel and crouch cheerfully holding round painted shields high with wide joyful smiles, while Barsana women in modest red and green traditional sarees and odhanis playfully hold ribboned wooden sticks raised high in festive rhythm, laughing warmly. No harsh contact or injury; pure colour, devotion, and delight.",
+      "motion_prompt": "A lively side-parallax dolly tracks across the radiant courtyard as smiling women hold ribboned sticks aloft in graceful festive rhythm above gleaming shields. Coloured powders and marigold petals float brightly through the glowing sunbeams.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "रसिया गीतों और गुलाल से, हर मन आनंद से भर जाता है।",
+      "visual_prompt": "Vertical 9:16 warm close-up symbolic cutaway resting on carved sandstone temple steps bathed in late golden sunlight. Traditional earthen bowls overflow with radiant crimson, saffron, yellow, and emerald gulal alongside a classic carved wooden dholak, small gleaming brass cymbals (manjira), and lush garlands of orange marigolds and red roses. Peaceful devotional splendour.",
+      "motion_prompt": "A slow, reverent macro push-in glides toward the vibrant bowls of natural gulal and brass manjira resting on warm sunlit stone. Fine sparkling dust of saffron and pink powder floats gently across bright diagonal light rays.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "प्रेम में आनंद और सम्मान है। जय श्री कृष्ण, राधे राधे। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 serene golden-hour wide shot in a peaceful sunlit temple courtyard framed by ancient carved sandstone arches. Shri Krishna and Shri Radha Rani stand gracefully and respectfully side by side at a calm dignified distance, gazing serenely with gentle blissful smiles. Soft glowing pink and golden gulal lingers peacefully in the warm sunset air as fresh marigold and rose petals float softly down around them.",
+      "motion_prompt": "A slow, reverent dolly pull-back reveals the divine stillness around Shri Krishna and Shri Radha Rani standing bathed in radiant sunset gold. Rose petals and shimmering sunlit gulal drift peacefully across the warm frame as their silk garments sway gently.",
+      "characters": [
+        "krishna",
+        "radha"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 9,
+    "language_quality": 8,
+    "summary": "Approved with only minor polish suggestions. The draft accurately, joyfully, and reverently presents Braj's Lathmar Holi tradition, honestly frames it as लोक परंपरा, keeps every visual modest and completely free of harm or injury, follows word-count limits cleanly, and ends with a positive lesson, salutation, and call to action."
+  },
+  "topic_id": "krishna-lathmar-holi",
+  "deity": "krishna"
+}
