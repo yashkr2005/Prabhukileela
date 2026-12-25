@@ -1,40 +1,36 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slot": 1,
-  "topic_id": "rama-ram-rajya",
-  "title": "कैसा था प्रभु श्रीराम का राम राज्य?",
-  "youtube_title": "राम राज्य कैसा था? दैहिक दैविक भौतिक तापा | Ram Rajya #shorts",
-  "caption": "क्या कभी ऐसा युग था जहाँ किसी को शरीर, भाग्य या प्रकृति का कोई दुख न हो? राम राज्य की सच्ची सीख है सबका सुख, न्याय और दया। स्रोत: श्रीरामचरितमानस — उत्तरकांड",
+  "topic_id": "krishna-dakor-bodana",
+  "title": "जब भक्त संग डाकोर आए रणछोड़राय",
+  "youtube_title": "एक नथ ने तौल दिया प्रभु का भार! द्वारका से डाकोर की पावन कथा #shorts",
+  "caption": "क्या एक सोने की नथ भगवान के भार को तौल सकती है? गुजरात की भक्ति परंपरा कहती है कि सच्चा प्रेम हर धन से भारी होता है। स्रोत: भक्ति परंपरा (गुजरात)",
   "hashtags": [
-    "RamRajya",
-    "रामराज्य",
-    "ShriRam",
-    "प्रभुश्रीराम",
-    "Ramcharitmanas",
-    "रामचरितमानस",
-    "SanatanDharma",
-    "सनातनधर्म",
+    "Dakor",
+    "Ranchhodrai",
+    "ShriKrishna",
     "Bhakti",
+    "रणछोड़राय",
+    "डाकोर",
+    "कृष्णभक्ति",
+    "भक्तबोडाणा",
+    "SanatanDharma",
     "HindiKahani",
-    "Ayodhya",
-    "JaiShriRam",
-    "Shorts"
+    "Devotional",
+    "Shorts",
+    "PrabhuLeela"
   ],
-  "source": "श्रीरामचरितमानस — उत्तरकांड",
-  "local_file": "output/2026-12-24/slot1/final_whatsapp.mp4",
-  "master": "output/2026-12-24/slot1/final_master.mp4",
+  "source": "भक्ति परंपरा (गुजरात)",
+  "local_file": "output/2026-12-25/slot1/final_whatsapp.mp4",
+  "master": "output/2026-12-25/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": true,
-  "post_text": "शीर्षक: कैसा था प्रभु श्रीराम का राम राज्य?\n\n── YouTube Shorts ──\nTitle: राम राज्य कैसा था? दैहिक दैविक भौतिक तापा | Ram Rajya #shorts\nDescription:\nश्रीरामचरितमानस के उत्तरकांड में वर्णित प्रभु श्रीराम के पावन राम राज्य की झलक। ऐसा आदर्श शासन जहाँ न कोई दुख था, न दरिद्रता, और प्रकृति भी प्रेम बरसाती थी। स्रोत: श्रीरामचरितमानस — उत्तरकांड।\n\n── Instagram Reels ──\nक्या कभी ऐसा युग था जहाँ किसी को शरीर, भाग्य या प्रकृति का कोई दुख न हो? राम राज्य की सच्ची सीख है सबका सुख, न्याय और दया। स्रोत: श्रीरामचरितमानस — उत्तरकांड\n\n#RamRajya #रामराज्य #ShriRam #प्रभुश्रीराम #Ramcharitmanas #रामचरितमानस #SanatanDharma #सनातनधर्म #Bhakti #HindiKahani #Ayodhya #JaiShriRam #Shorts\n\nस्रोत: श्रीरामचरितमानस — उत्तरकांड\n",
-  "telegram_file": "output/2026-12-24/slot1/final_telegram.mp4",
+  "sent": false,
+  "post_text": "शीर्षक: जब भक्त संग डाकोर आए रणछोड़राय\n\n── YouTube Shorts ──\nTitle: एक नथ ने तौल दिया प्रभु का भार! द्वारका से डाकोर की पावन कथा #shorts\nDescription:\nगुजरात की भक्ति परंपरा के अनुसार वृद्ध भक्त बोडाणा के निस्वार्थ प्रेम से प्रसन्न होकर भगवान श्री कृष्ण द्वारका से डाकोर चले आए और एक सोने की नथ से तराजू बराबर हो गया। यह कथा सिखाती है कि ईश्वर धन से नहीं, सच्चे प्रेम से बंधे होते हैं। स्रोत: भक्ति परंपरा (गुजरात)।\n\n── Instagram Reels ──\nक्या एक सोने की नथ भगवान के भार को तौल सकती है? गुजरात की भक्ति परंपरा कहती है कि सच्चा प्रेम हर धन से भारी होता है। स्रोत: भक्ति परंपरा (गुजरात)\n\n#Dakor #Ranchhodrai #ShriKrishna #Bhakti #रणछोड़राय #डाकोर #कृष्णभक्ति #भक्तबोडाणा #SanatanDharma #HindiKahani #Devotional #Shorts #PrabhuLeela\n\nस्रोत: भक्ति परंपरा (गुजरात)\n",
+  "telegram_file": "output/2026-12-25/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
-    "duration": 58.3
-  },
-  "sent_to": [
-    "telegram"
-  ],
-  "sent_at": "2026-12-24T15:00:08.432456+05:30"
+    "duration": 54.366667
+  }
 }

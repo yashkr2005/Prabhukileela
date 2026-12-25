@@ -1,0 +1,175 @@
+{
+  "title_hi": "जब भक्त संग डाकोर आए रणछोड़राय",
+  "youtube_title": "एक नथ ने तौल दिया प्रभु का भार! द्वारका से डाकोर की पावन कथा #shorts",
+  "youtube_description": "गुजरात की भक्ति परंपरा के अनुसार वृद्ध भक्त बोडाणा के निस्वार्थ प्रेम से प्रसन्न होकर भगवान श्री कृष्ण द्वारका से डाकोर चले आए और एक सोने की नथ से तराजू बराबर हो गया। यह कथा सिखाती है कि ईश्वर धन से नहीं, सच्चे प्रेम से बंधे होते हैं। स्रोत: भक्ति परंपरा (गुजरात)।",
+  "instagram_caption": "क्या एक सोने की नथ भगवान के भार को तौल सकती है? गुजरात की भक्ति परंपरा कहती है कि सच्चा प्रेम हर धन से भारी होता है। स्रोत: भक्ति परंपरा (गुजरात)",
+  "hashtags": [
+    "Dakor",
+    "Ranchhodrai",
+    "ShriKrishna",
+    "Bhakti",
+    "रणछोड़राय",
+    "डाकोर",
+    "कृष्णभक्ति",
+    "भक्तबोडाणा",
+    "SanatanDharma",
+    "HindiKahani",
+    "Devotional",
+    "Shorts",
+    "PrabhuLeela"
+  ],
+  "source_citation": "भक्ति परंपरा (गुजरात)",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "Bhagwan Shri Krishna",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura."
+    },
+    {
+      "id": "bodana",
+      "name": "Bhakt Bodana",
+      "description": "Elderly Hindu devotee in his late 70s, frail yet serene build, warm wheatish-brown wrinkled complexion, kind tearful devoted eyes, white moustache and short trimmed white beard, shaven head with a white shikha tuft, prominent white-and-red vertical Vaishnava tilak on the forehead, wearing a simple clean off-white cotton dhoti and cream upper shawl, rudraksha and tulsi bead mala around his neck, carrying a simple wooden walking staff; humble, radiant with pure devotion."
+    },
+    {
+      "id": "bodana_wife",
+      "name": "Wife of Bhakt Bodana",
+      "description": "Elderly Hindu woman in her early 70s, warm wheatish-brown complexion with gentle weathered features, kind serene eyes, small red bindi and subtle sindoor, silver-grey hair neatly tied back in a bun, modest maroon-and-cream handloom cotton saree draped fully over both shoulders and loosely covering her head, simple traditional glass bangles, wearing one small traditional gold nose ring on the left nostril; dignified, calm and deeply devoted."
+    },
+    {
+      "id": "dwarka_priest",
+      "name": "Chief Priest of Dwarka",
+      "description": "Dignified middle-aged Hindu temple priest in his 50s, wheatish complexion, composed stern expression, short grey-streaked hair tied in a top-knot, broad white-and-red vertical Vaishnava tilak on the forehead, wearing a traditional saffron-bordered white silk dhoti and cream cotton angavastra draped over one shoulder, tulsi bead garland, sacred thread across the chest; stately and traditional."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "गुजरात की भक्ति मान्यता है, भक्त संग रणछोड़राय द्वारका छोड़ चले आए।",
+      "visual_prompt": "Wide low-angle epic cinematic shot, 9:16 vertical, hyper-realistic 3D mythological film style. At twilight against a deep indigo-and-saffron sky, the grand ancient sandstone spires of Dwarka temple glow beside a misty ocean in the far background. In the foreground on a raised coastal road, krishna stands bathed in warm golden radiance, glancing back serenely with a gentle smile beside a rustic lantern-lit wooden bullock cart. Dramatic golden rim lighting, sacred mystical atmosphere, no text.",
+      "motion_prompt": "Slow confident crane push-in toward krishna as twilight sea mist and saffron clouds sweep swiftly behind the towering spires of Dwarka, his royal-blue dupatta and flower garland rippling softly in the coastal breeze while golden particles drift upward.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "डाकोर के वृद्ध भक्त बोडाणा हर वर्ष पैदल द्वारका जाते थे।",
+      "visual_prompt": "Medium establishing shot, 9:16 vertical, hyper-realistic 3D mythological style. Soft golden sunrise over an ancient rural village courtyard in Dakor with mud-plastered walls and a neem tree. Elderly bodana steps calmly along a sunlit earthen lane holding his wooden staff, hands peaceful, warm expression of lifelong devotion, gentle morning haze and sparrows perched on clay roofs, authentic ancient Bharat setting, no text.",
+      "motion_prompt": "Smooth forward dolly tracking shot following bodana as he walks steadily into the golden morning light, warm rays filtering through neem leaves and dust motes floating in the air while his cream shawl sways gently.",
+      "characters": [
+        "bodana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वे हथेली पर तुलसी का पौधा उगाकर, प्रभु को अर्पित करते थे।",
+      "visual_prompt": "Emotional medium close-up shot, 9:16 vertical, hyper-realistic 3D mythological style. Along a sunlit ancient stone road near the Arabian sea, elderly bodana walks peacefully while tenderly cradling a tiny vibrant green Tulsi plant growing in a small mound of damp soil on his open palm. His eyes shine with tender reverence, warm golden afternoon light highlighting tiny water droplets on the sacred leaves, soft blurred ocean horizon behind, no text.",
+      "motion_prompt": "Gentle intimate push-in toward the green Tulsi sapling cupped in bodana's steady palm, golden sunlight glistening on tiny dew drops as the sea breeze gently rustles the delicate leaves and his white-and-cream shawl.",
+      "characters": [
+        "bodana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उम्र ढलने पर शरीर थक गया, अब पैदल चलना कठिन था।",
+      "visual_prompt": "Medium side shot, 9:16 vertical, hyper-realistic 3D mythological style. During amber dusk on a long winding dusty path framed by gnarled banyan trees, aged bodana pauses slightly bowed, resting both hands on his weathered wooden walking staff. His face carries gentle fatigue mixed with deep yearning, long evening shadows stretching across the ancient earthen trail, poignant emotional atmosphere, no text.",
+      "motion_prompt": "Slow solemn lateral tracking shot drifting past the banyan roots toward bodana as amber sunset light fades behind him, dry leaves blowing gently across the dusty road while his shawl stirs in the evening wind.",
+      "characters": [
+        "bodana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "आँसुओं संग उन्होंने पुकारा, प्रभु अब यहाँ आना संभव नहीं रहा।",
+      "visual_prompt": "Emotional close-up shot, 9:16 vertical, hyper-realistic 3D mythological style. Inside the dim carved sandstone sanctum hall of ancient Dwarka lit warmly by rows of brass oil diyas and curling incense smoke, bare-footed bodana kneels respectfully with folded palms pressed near his heart. Glistening tears catch the warm flicker of lamplight on his weathered face as he gazes upward in pure surrender and devotion, no text.",
+      "motion_prompt": "Slow intimate push-in on bodana's tearful upward gaze while flickering diya flames reflect softly in his eyes and fragrant blue-white incense ribbons drift gracefully upward into the golden sanctum light.",
+      "characters": [
+        "bodana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "मान्यता है, भगवान श्री कृष्ण बोले, बैलगाड़ी लाओ, मैं साथ चलूँगा।",
+      "visual_prompt": "Heroic low-angle medium shot, 9:16 vertical, hyper-realistic 3D mythological style. Inside the ornate ancient sandstone sanctum of Dwarka glowing with brilliant golden divine aura, krishna stands gracefully on a raised carved lotus pedestal well above the floor, smiling compassionately with one hand raised softly in abhaya blessing and the other holding his golden flute. Swirling shafts of heavenly light illuminate swirling incense and falling marigold petals, majestic and serene, no text.",
+      "motion_prompt": "Confident slow upward tilt and push-in on krishna standing radiant in golden halo light, his divine aura pulsing gently as marigold petals float downward and warm rays sweep across the carved temple pillars.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भक्ति के वशीभूत रणछोड़राय, बैलगाड़ी में विराजकर डाकोर पहुँच गए।",
+      "visual_prompt": "Wide sweeping cinematic establishing shot, 9:16 vertical, hyper-realistic 3D mythological style. Just before dawn on a starlit rural road leading toward the quiet earthen houses of Dakor lit by warm oil lamps, a humble wooden bullock cart pulled by two calm white oxen glides peacefully forward, gently guided from the front by devoted elderly bodana. On an elevated silk-draped wooden seat inside the cart rests the revered carved dark-stone four-armed murti of Shri Ranchhodrai dressed in yellow silk pitambar, a tall golden crown and marigold garlands, holding a golden chakra (discus) in his upper right hand, a white shankha (conch) in his upper left hand, a pink padma (lotus) in his lower right hand, and a golden gada (mace) in his lower left hand, surrounded by a subtle radiant golden halo, no text.",
+      "motion_prompt": "Sweeping side parallax tracking shot moving alongside the lantern-lit bullock cart guided by bodana as its wooden wheels roll smoothly toward the glowing lamps of Dakor, a soft golden halo pulsing around the elevated garlanded murti while dawn mist glides across the fields.",
+      "characters": [
+        "bodana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सुबह पीछा करते हुए द्वारका के पुजारी भी डाकोर पहुँच गए।",
+      "visual_prompt": "Dynamic medium wide shot, 9:16 vertical, hyper-realistic 3D mythological style. Crisp early morning sunlight over the dusty approach road to ancient Dakor village. The dignified dwarka_priest strides briskly forward with resolute stern composure, cream angavastra billowing across his shoulder, while a few blurred temple attendants trail far behind in the golden morning dust beneath tall dry-region trees, dramatic cinematic lighting, no text.",
+      "motion_prompt": "Energetic backward dolly tracking ahead of dwarka_priest as he strides steadily down the sunlit village lane, warm morning dust swirling around the road and his cream angavastra whipping briskly in the breeze.",
+      "characters": [
+        "dwarka_priest"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उन्होंने शर्त रखी, मूर्ति के बराबर सोना दो, वरना प्रभु को ले जाएँगे।",
+      "visual_prompt": "Medium wide dramatic shot, 9:16 vertical, hyper-realistic 3D mythological style. Sunlit ancient village courtyard of Dakor beneath a great neem tree. On the right stands dwarka_priest speaking firmly and respectfully toward a grand ornate brass weighing scale suspended high from a carved wooden beam. On the left stands humble bodana with calmly folded hands beside a silk-covered elevated wooden pedestal well above the ground, bearing the revered carved dark-stone four-armed murti of Shri Ranchhodrai dressed in yellow silk pitambar, a tall golden crown and marigold garlands, holding a golden chakra (discus) in his upper right hand, a white shankha (conch) in his upper left hand, a pink padma (lotus) in his lower right hand, and a golden gada (mace) in his lower left hand, no text.",
+      "motion_prompt": "Slow tense orbit camera drifting across the sunlit courtyard between dwarka_priest and humble bodana, golden sunlight streaming through neem branches as dust motes float steadily around the suspended brass weighing scale.",
+      "characters": [
+        "dwarka_priest",
+        "bodana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "निर्धन बोडाणा दुखी हुए, तब पत्नी ने सोने की नथ दे दी।",
+      "visual_prompt": "Emotional two-shot medium close-up, 9:16 vertical, hyper-realistic 3D mythological style. Outside their humble sunlit mud-plastered home courtyard in Dakor, elderly bodana stands bowed with worried, glistening eyes. Beside him stands his devoted bodana_wife, her face radiant with calm steadfast faith and quiet strength, gently resting a small gleaming traditional gold nose ring in his open wrinkled palms. Warm soft afternoon light, deep devotional emotion, no text.",
+      "motion_prompt": "Slow emotional push-in on the two elderly devotees as warm afternoon sunlight catches the delicate gold glint of the small nose ring resting in bodana's palms, soft breezes stirring the edges of her maroon saree.",
+      "characters": [
+        "bodana",
+        "bodana_wife"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पलड़े पर उस एक नथ को रखते ही पूरा तराजू बराबर हो गया।",
+      "visual_prompt": "Dramatic cinematic medium shot, 9:16 vertical, hyper-realistic 3D mythological style. Center frame in the sunlit Dakor courtyard, a massive ornate brass weighing scale hangs perfectly level and balanced from a sturdy carved wooden beam high above the ground. The left elevated brass pan holds the radiant carved dark-stone four-armed murti of Shri Ranchhodrai dressed in yellow silk pitambar, a tall golden crown and marigold garlands, holding a golden chakra (discus) in his upper right hand, a white shankha (conch) in his upper left hand, a pink padma (lotus) in his lower right hand, and a golden gada (mace) in his lower left hand, glowing serenely. The right brass pan gleams brightly with a single tiny gold nose ring radiating a magnificent pure golden shaft of divine light, swirling golden particles, awe-inspiring miracle, no text.",
+      "motion_prompt": "Dramatic slow push-in toward the perfectly level brass balance beam as a brilliant beam of heavenly golden light blooms upward from the tiny glowing nose ring, shimmering golden particles swirling around both balanced pans in the sunlit air.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सच्चा प्रेम हर धन से भारी है। जय श्री कृष्ण। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Radiant devotional finale medium close-up, 9:16 vertical, hyper-realistic 3D mythological style. Glowing within a warm golden aura inside a serene temple sanctum adorned with hanging marigold garlands and flickering brass oil diyas, krishna stands peacefully smiling directly toward the viewer with one hand raised gracefully in abhaya blessing and golden flute cradled at his side. Soft beams of divine golden sunlight and drifting lotus petals fill the sacred frame, uplifting, majestic and comforting, no text.",
+      "motion_prompt": "Slow serene pull-back revealing krishna glowing brightly amidst warm diya light, golden sunbeams sweeping gently behind his jewelled halo while marigold and lotus petals drift peacefully downward through the radiant air.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 9,
+    "language_quality": 9,
+    "summary": "यह ड्राफ्ट गुजरात की भक्ति परंपरा और दिए गए सभी नोट्स के पूर्णतः अनुरूप है। कथा को ईमानदारी से 'मान्यता है' के रूप में प्रस्तुत किया गया है, भाषा और हिंदी व्याकरण शुद्ध व TTS के अनुकूल हैं, सभी शब्द-सीमाएँ सटीक हैं और मोशन प्रॉम्प्ट्स स्वाभाविक व सिनेमैटिक हैं। भगवान श्री कृष्ण, रणछोड़राय जी की चतुर्भुज मूर्ति, वृद्ध भक्त बोडाणा, उनकी पत्नी और द्वारका के पुजारी—सभी का चित्रण अत्यंत शालीन, मर्यादित और पारंपरिक है। कोई गंभीर या प्रमुख त्रुटि नहीं है, अतः स्क्रिप्ट प्रकाशन हेतु स्वीकृत (approved) है।"
+  },
+  "topic_id": "krishna-dakor-bodana",
+  "deity": "krishna"
+}
