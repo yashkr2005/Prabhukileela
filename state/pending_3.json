@@ -26,12 +26,16 @@
   "master": "output/2026-12-26/slot3/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: हनुमान जी का सबसे बड़ा उपकार\n\n── YouTube Shorts ──\nTitle: तुम उपकार सुग्रीवहिं कीन्हा | हनुमान जी और सुग्रीव की कथा #shorts\nDescription:\nश्री हनुमान चालीसा की सोलहवीं चौपाई कहती है कि हनुमान जी ने डरे हुए सुग्रीव को प्रभु श्रीराम से मिलाकर किष्किंधा का राजपद दिलाया। सच्चा मित्र वही जो बिना किसी स्वार्थ के अपनों को ऊपर उठाए। स्रोत: श्री हनुमान चालीसा — चौपाई 16\n\n── Instagram Reels ──\nऋष्यमूक पर्वत पर भयभीत छिपे सुग्रीव की किस्मत एक सच्चे मित्र के कारण बदल गई। सच्चा मित्र स्वयं कुछ नहीं चाहता, वह सही समय पर अपनों को सही साथ दिलाकर ऊपर उठाता है। स्रोत: श्री हनुमान चालीसा — चौपाई 16\n\n#HanumanJi #हनुमान #HanumanChalisa #हनुमानचालीसा #ShriRam #Sugriva #SanatanDharma #Bhakti #HindiKahani #PrabhuLeela #JaiBajrangbali #JaiShriRam #Shorts #Reels\n\nस्रोत: श्री हनुमान चालीसा — चौपाई 16\n",
   "telegram_file": "output/2026-12-26/slot3/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 64.133333
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-26T19:00:06.747102+05:30"
 }
