@@ -1,0 +1,243 @@
+{
+  "title_hi": "हनुमान जी का सबसे बड़ा उपकार",
+  "youtube_title": "तुम उपकार सुग्रीवहिं कीन्हा | हनुमान जी और सुग्रीव की कथा #shorts",
+  "youtube_description": "श्री हनुमान चालीसा की सोलहवीं चौपाई कहती है कि हनुमान जी ने डरे हुए सुग्रीव को प्रभु श्रीराम से मिलाकर किष्किंधा का राजपद दिलाया। सच्चा मित्र वही जो बिना किसी स्वार्थ के अपनों को ऊपर उठाए। स्रोत: श्री हनुमान चालीसा — चौपाई 16",
+  "instagram_caption": "ऋष्यमूक पर्वत पर भयभीत छिपे सुग्रीव की किस्मत एक सच्चे मित्र के कारण बदल गई। सच्चा मित्र स्वयं कुछ नहीं चाहता, वह सही समय पर अपनों को सही साथ दिलाकर ऊपर उठाता है। स्रोत: श्री हनुमान चालीसा — चौपाई 16",
+  "hashtags": [
+    "HanumanJi",
+    "हनुमान",
+    "HanumanChalisa",
+    "हनुमानचालीसा",
+    "ShriRam",
+    "Sugriva",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "PrabhuLeela",
+    "JaiBajrangbali",
+    "JaiShriRam",
+    "Shorts",
+    "Reels"
+  ],
+  "source_citation": "श्री हनुमान चालीसा — चौपाई 16",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "hanuman",
+      "name": "Hanuman ji",
+      "description": "Lord Hanuman, the divine vanara deity: towering, powerfully muscular heroic build with tawny-brown skin and fine short fur, a noble vanara face with a gentle simian muzzle and deep, intense eyes, dark brown beard and long dark hair falling to the shoulders, white-and-red vertical tilak on the forehead, tall ornate golden mukut crown with a turquoise jewel and a golden halo ring behind his head, round golden earrings, a garland of white and red flowers with golden necklaces, golden armlets and wide golden bracelets, a red sash across the shoulder, an ornate golden belt with a round medallion over a teal-blue dhoti with a red waist cloth and red-and-gold borders, long tail, a massive ornate golden gada (mace) resting on his shoulder; radiant divine aura. Majestic and devotional, never comical."
+    },
+    {
+      "id": "rama",
+      "name": "Prabhu Shri Rama",
+      "description": "Lord Shri Rama: serene, resolute young prince with sky-blue (shyam) complexion, lotus-like eyes, calm gentle smile, white-and-red tilak on the forehead, long wavy black hair, tall ornate golden mukut crown with a radiant golden halo-ring behind it, golden earrings, white jasmine and pink-rose garland over layered golden necklaces, golden armlets and bracelets, yellow-gold silk dhoti with a saffron-orange angavastra and sash and an ornate golden waistband, golden greaves and sandals, a quiver of arrows on his back, holding the great bow Kodanda of dark polished wood with golden fittings; calm, divine and majestic."
+    },
+    {
+      "id": "lakshmana",
+      "name": "Lakshmana ji",
+      "description": "Lakshmana: young warrior prince with fair complexion, alert devoted eyes, golden mukut, saffron and gold attire, quiver on back and bow in hand; loyal and vigilant."
+    },
+    {
+      "id": "sugriva",
+      "name": "Sugriva",
+      "description": "Sugriva: noble vanara prince and future king of Kishkindha, muscular athletic build covered in reddish-brown fur on his face and body, a vanara face with a gentle simian muzzle, expressive anxious yet dignified eyes, long visible tail, modest deep orange and gold-bordered dhoti, simple gold armlets and bead necklace, no crown while hiding on the mountain."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "एक डरा हुआ वानर, गुफ़ा में छिपा था। उसकी किस्मत बदलने वाली थी।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Medium close-up inside the dark rugged mouth of a mountain cave on Rishyamukha peak at early dawn. Sugriva crouches cautiously near the jagged stone entrance, peering out anxiously toward misty forests below, dappled cool blue shadows contrasting with soft golden morning light brushing his furred face. Tense, mysterious devotional epic mood.",
+      "motion_prompt": "Slow suspenseful push-in from the shadowed cave interior toward Sugriva's watchful eyes as mist drifts across the forest valley outside and distant shafts of golden dawn light flicker between stone ledges.",
+      "characters": [
+        "sugriva"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "श्री हनुमान चालीसा कहती है, तुम उपकार सुग्रीवहिं कीन्हा, राम मिलाय राज पद दीन्हा।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Heroic low-angle full-body shot of Hanuman ji standing tall atop a dramatic boulder overlooking the ancient forest ranges of Kishkindha at sunrise, a luminous golden divine halo glowing behind him, sky streaked with amber and saffron clouds, wind stirring his sash and hair. Grand, awe-inspiring, majestic devotional mood.",
+      "motion_prompt": "Sweeping crane-up and gentle orbit around Hanuman ji standing resolute on the peak while golden clouds rush behind him, his red sash and garlands whip smoothly in the mountain wind, and radiant sunlight flares across his aura.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": "तुम उपकार सुग्रीवहिं कीन्हा, राम मिलाय राज पद दीन्हा"
+    },
+    {
+      "narration_hi": "अर्थात आपने सुग्रीव पर उपकार किया, प्रभु श्रीराम से मिलाकर राजपद दिलाया।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Emotional close-up of Hanuman ji with folded hands near his chest, serene compassionate smile, warm golden morning sunlight illuminating his noble face and white-and-red tilak against a softly blurred ancient mountain backdrop glowing with amber dust motes.",
+      "motion_prompt": "Gentle intimate push-in toward Hanuman ji's peaceful glowing face as soft golden light particles float upward around his halo and his eyes shimmer with deep devotion and warmth.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "राज्य छिन जाने से भयभीत सुग्रीव, ऋष्यमूक पर्वत की गुफ़ा में छिपे थे।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Wide establishing shot of towering misty green cliffs and ancient stone caves of Rishyamukha mountain above a dense ancient Indian jungle under overcast morning clouds. On a high narrow ledge framed by gnarled trees, Sugriva stands small and vigilant looking cautiously down the winding valley path.",
+      "motion_prompt": "Sweeping aerial parallax dolly revealing the steep misty mountain cliffs as low clouds curl steadily past ancient boulders and tree canopies sway gently in the breeze.",
+      "characters": [
+        "sugriva"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तभी दो तेजस्वी धनुर्धर दिखे। सुग्रीव उन्हें देख भयभीत हो गए।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Dramatic low-angle medium wide shot of Prabhu Shri Rama and Lakshmana ji walking calmly side by side along a sunlit ancient forest trail below Rishyamukha hills, bows resting on their shoulders, tall banyan trees and sunbeams piercing through emerald mist behind them, serene yet commanding regal presence. Barefoot in ascetic forest attire.",
+      "motion_prompt": "Smooth lateral tracking shot moving through foreground forest leaves as Prabhu Shri Rama and Lakshmana ji walk purposefully forward along the sunlit dirt path, dust motes and shafts of daylight shifting around them.",
+      "characters": [
+        "rama",
+        "lakshmana"
+      ],
+      "attire_changes": [
+        {
+          "id": "rama",
+          "attire": "simple saffron-orange bark-cloth (valkal) dhoti and shoulder wrap with no crown, dark wavy hair tied in a neat ascetic top-knot (jata), barefoot, wooden bow Kodanda and quiver of arrows on back"
+        },
+        {
+          "id": "lakshmana",
+          "attire": "simple saffron-brown bark-cloth (valkal) dhoti and shoulder wrap with no crown, dark hair tied in a neat ascetic top-knot, barefoot, wooden bow and quiver of arrows on back"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उन्होंने अपने सबसे विश्वसनीय मंत्री, हनुमान जी को सच जानने भेजा।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Medium shot on a mossy rocky plateau overlooking the forest canopy at Rishyamukha. An anxious Sugriva turns urgently toward Hanuman ji, speaking in concern while gesturing down toward the valley; Hanuman ji stands tall, calm, reassuring and attentive beside him in soft golden side lighting.",
+      "motion_prompt": "Slow dramatic push-in balancing both figures as mountain wind ruffles their garments and distant foliage below shimmers in bright sunlight.",
+      "characters": [
+        "sugriva",
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हनुमान जी ने ब्राह्मण वेश में, विनम्रता से उनका परिचय पूछा।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Medium three-shot in a dappled sunlit forest clearing with ancient ferns and massive tree roots. Hanuman ji in humble Brahmin disguise stands respectfully with folded hands and gentle inquisitive expression before Prabhu Shri Rama and Lakshmana ji, who listen calmly with serene dignified posture. Warm ethereal daylight filtering through tall trees.",
+      "motion_prompt": "Slow cinematic arc around the meeting in the forest glade as golden sunbeams sweep through drifting pollen and gentle breezes stir the hanging vines and saffron cloth.",
+      "characters": [
+        "hanuman",
+        "rama",
+        "lakshmana"
+      ],
+      "attire_changes": [
+        {
+          "id": "hanuman",
+          "attire": "humble Brahmin ascetic disguise: simple white and saffron cotton dhoti and shoulder cloth, white sacred thread across chest, no crown, no gada, no heavy gold ornaments, holding a plain wooden staff, barefoot"
+        },
+        {
+          "id": "rama",
+          "attire": "simple saffron-orange bark-cloth (valkal) dhoti and shoulder wrap with no crown, dark wavy hair tied in a neat ascetic top-knot (jata), barefoot, wooden bow Kodanda and quiver of arrows on back"
+        },
+        {
+          "id": "lakshmana",
+          "attire": "simple saffron-brown bark-cloth (valkal) dhoti and shoulder wrap with no crown, dark hair tied in a neat ascetic top-knot, barefoot, wooden bow and quiver of arrows on back"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "प्रभु श्रीराम को पहचानते ही, हनुमान जी श्रद्धा से नतमस्तक हुए।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Emotional medium shot in the glowing forest clearing. Prabhu Shri Rama stands bathed in soft divine golden light with a gentle compassionate smile, raising one hand gracefully in blessing. Directly before him in respectful reverence, Hanuman ji in his radiant true form kneels respectfully on one knee with folded hands and head bowed in pure bhakti, golden light blooming around them both.",
+      "motion_prompt": "Slow majestic push-in toward the divine bond between Prabhu Shri Rama and Hanuman ji as radiant golden rays expand softly from behind Rama's head and delicate forest petals drift downward through the glowing air.",
+      "characters": [
+        "rama",
+        "hanuman"
+      ],
+      "attire_changes": [
+        {
+          "id": "rama",
+          "attire": "simple saffron-orange bark-cloth (valkal) dhoti and shoulder wrap with no crown, dark wavy hair tied in a neat ascetic top-knot (jata), barefoot, wooden bow Kodanda and quiver of arrows on back"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दोनों भाइयों को कंधे पर बिठाकर, वे ऋष्यमूक पर्वत ले आए।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Epic low-angle heroic shot looking upward against a bright saffron-and-blue mountain sky. Towering majestic Hanuman ji, with no gada on his shoulders and both hands supporting the princes steadily, ascends effortlessly along the steep sun-drenched granite cliffs of Rishyamukha carrying serene Prabhu Shri Rama seated gracefully on his right shoulder and alert Lakshmana ji on his left shoulder, clouds and birds far below. Breathtaking grandeur and devotion.",
+      "motion_prompt": "Dynamic rising crane shot soaring alongside Hanuman ji as he glides swiftly upward past sunlit mountain cliffs, wind sweeping the brothers' saffron garments and clouds streaming dramatically beneath them.",
+      "characters": [
+        "hanuman",
+        "rama",
+        "lakshmana"
+      ],
+      "attire_changes": [
+        {
+          "id": "hanuman",
+          "attire": "tall ornate golden mukut crown, golden earrings, flower garland, golden necklaces, armlets, bracelets, red sash across chest, ornate golden belt over teal-blue dhoti with red waist cloth and red-and-gold borders, with no gada on his shoulders while carrying both brothers"
+        },
+        {
+          "id": "rama",
+          "attire": "simple saffron-orange bark-cloth (valkal) dhoti and shoulder wrap with no crown, dark wavy hair tied in a neat ascetic top-knot (jata), barefoot, wooden bow Kodanda and quiver of arrows on back"
+        },
+        {
+          "id": "lakshmana",
+          "attire": "simple saffron-brown bark-cloth (valkal) dhoti and shoulder wrap with no crown, dark hair tied in a neat ascetic top-knot, barefoot, wooden bow and quiver of arrows on back"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अग्नि साक्षी मानकर, प्रभु श्रीराम और सुग्रीव की अटूट मित्रता हुई।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Warm twilight sacred scene on a stone clearing on Rishyamukha peak. A bright crackling sacred fire (agni) blazes in the lower foreground casting luminous amber glow across Prabhu Shri Rama and Sugriva standing face to face, clasping hands respectfully beside the flames in eternal friendship, while Hanuman ji stands calmly behind them smiling softly with folded hands. Deep golden and twilight blue contrast.",
+      "motion_prompt": "Slow reverent orbit framing the sacred fire in the foreground as bright golden flames dance warmly, sparkling embers spiral gracefully upward into the dusk sky, and soft light shimmers on the faces of Rama, Sugriva, and Hanuman ji.",
+      "characters": [
+        "rama",
+        "sugriva",
+        "hanuman"
+      ],
+      "attire_changes": [
+        {
+          "id": "rama",
+          "attire": "simple saffron-orange bark-cloth (valkal) dhoti and shoulder wrap with no crown, dark wavy hair tied in a neat ascetic top-knot (jata), barefoot, wooden bow Kodanda and quiver of arrows on back"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "इसी मिलन से, सुग्रीव को किष्किंधा का राजपद पुनः प्राप्त हुआ।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Majestic sunlit palace balcony of ancient Kishkindha carved from warm sandstone and inlaid gold, overlooking lush green hills. Sugriva stands tall and humble with folded hands in royal coronation attire wearing an ornate golden crown and rich crimson-and-gold silk garments, warm golden sunbeams and scattered marigold petals celebrating the auspicious restoration of dharma.",
+      "motion_prompt": "Slow regal crane-up framing Sugriva standing dignified on the grand stone balcony as vibrant marigold petals drift gently across the golden sunbeams and silk banners wave softly in the warm breeze.",
+      "characters": [
+        "sugriva"
+      ],
+      "attire_changes": [
+        {
+          "id": "sugriva",
+          "attire": "royal Kishkindha coronation attire: ornate golden royal crown, rich crimson and gold silk dhoti, royal shawl over one shoulder, layered golden necklaces and armlets, barefoot"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सच्चा मित्र स्वयं कुछ नहीं चाहता, सही समय पर अपनों को ऊपर उठाता है।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Timeless symbolic cutaway on a mossy ancient temple stone ledge overlooking endless misty sunlit mountains at dawn. A serene glowing brass diya rests beside fresh marigold flowers and a blooming pink lotus bathed in brilliant golden rays breaking through morning clouds, peaceful sacred atmosphere.",
+      "motion_prompt": "Slow peaceful dolly push-in toward the glowing diya flame as warm light dances softly across the lotus petals, incense wisps curl gracefully upward, and glorious dawn rays sweep across the distant mountain valley.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जय बजरंगबली, जय श्री राम। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D epic shot. Grand radiant low-angle hero portrait of Hanuman ji standing serenely against a glowing golden sunrise sky above mountain clouds, warm compassionate smile, one hand raised calmly in blessing and golden gada resting on his other shoulder, luminous golden halo radiating softly behind his crown, floating rose and marigold petals.",
+      "motion_prompt": "Triumphant slow push-in toward Hanuman ji's radiant blessing pose as swirling golden dust particles and flower petals drift past the glowing sun halo and saffron clouds drift majestically behind him.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 8,
+    "summary": "Approved. This script faithfully presents Chaupai 16 of Shri Hanuman Chalisa, matches the exact verse and topic notes, and strictly respects the instruction not to show the Vali episode. Honorifics, forest-exile attire, sacred framing, and devotional tone are exemplary throughout, with zero critical or major issues. Only minor Hindi polish, TTS rhythm, and visual-stability tweaks are recommended before publication."
+  },
+  "topic_id": "hanuman-chalisa-sugriv-upkar",
+  "deity": "hanuman"
+}
