@@ -1,0 +1,175 @@
+{
+  "title_hi": "अतीत नहीं, सच्ची भक्ति देखो",
+  "youtube_title": "क्या अतीत के बाद भी इंसान साधु बन सकता है? गीता 9.30 #shorts",
+  "youtube_description": "कुरुक्षेत्र में भगवान श्रीकृष्ण ने अर्जुन को समझाया कि यदि अत्यंत दुराचारी व्यक्ति भी अनन्य भाव से ईश्वर की शरण ले, तो उसे साधु ही मानना चाहिए। अजामिल और महर्षि वाल्मीकि के पावन प्रसंगों से सीखें कि प्रभु इंसान का अतीत नहीं, बल्कि उसका सच्चा संकल्प देखते हैं। स्रोत: श्रीमद्भगवद्गीता — अध्याय 9, श्लोक 30।",
+  "instagram_caption": "लोग अक्सर इंसान को उसके अतीत से आँकते हैं, पर भगवान श्रीकृष्ण का नियम अलग है। किसी को उसके बीते हुए कल से मत आँको, क्योंकि सच्चा संकल्प और अनन्य भक्ति हर जीवन को पावन बना सकती है। स्रोत: श्रीमद्भगवद्गीता — अध्याय 9, श्लोक 30",
+  "hashtags": [
+    "BhagavadGita",
+    "ShriKrishna",
+    "श्रीमद्भगवद्गीता",
+    "श्रीकृष्ण",
+    "GitaGyan",
+    "गीताज्ञान",
+    "SanatanDharma",
+    "Bhakti",
+    "MaharshiValmiki",
+    "Ajamil",
+    "HindiKahani",
+    "Shorts",
+    "PrabhuLeela",
+    "Devotional"
+  ],
+  "source_citation": "श्रीमद्भगवद्गीता — अध्याय 9, श्लोक 30",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "भगवान श्रीकृष्ण",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura."
+    },
+    {
+      "id": "arjuna",
+      "name": "अर्जुन",
+      "description": "Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, short dark beard, focused determined eyes, long black hair, golden mukut with a small peacock feather, engraved silver-and-gold armour with shoulder guards, royal-blue and gold dhoti, golden bracers and greaves, sandals, a sword at the waist, holding the mighty bow Gandiva of dark polished wood with golden fittings, quivers of golden-fletched arrows on his back."
+    },
+    {
+      "id": "ajamil",
+      "name": "अजामिल",
+      "description": "Ajamil: humbled older brahmin in his fifties, thin weary build, weathered wheatish complexion, greying hair tied in a small shikha tuft, tearful deeply remorseful and devoted eyes, short greying stubble, simple faded white cotton dhoti and worn off-white shoulder cloth, faded white sandalwood tilak on forehead, holding a simple rudraksha mala; humble and repentant expression."
+    },
+    {
+      "id": "valmiki",
+      "name": "महर्षि वाल्मीकि",
+      "description": "Maharshi Valmiki: serene revered sage in his fifties, calm noble face, weathered warm-brown complexion, long thick salt-and-pepper hair tied in matted jata locks, full salt-and-pepper beard, gentle wise eyes full of compassion, white tripundra tilak on the forehead, wearing simple saffron-orange bark-and-cotton sage dhoti and upper wrap, layered rudraksha malas around neck and wrists; radiant peaceful aura of tapasya."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "लोग अतीत से आँकते हैं, पर भगवान का नियम अलग है।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 establishing shot of an ancient rain-darkened earthen forest path lined with gnarled banyan trees, opening into a breathtaking golden sunrise with radiant volumetric light shafts piercing the mist, dramatic contrast between dark foreground shadows and luminous warm horizon, epic mythological film look, no text.",
+      "motion_prompt": "A confident forward dolly glides down the shadowed earthen path toward the blazing golden sunrise, as morning mist drifts rapidly aside and bright sunbeams sweep across wet leaves and floating dust motes.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कुरुक्षेत्र में भगवान श्रीकृष्ण ने, अर्जुन को यह अद्भुत सत्य सुनाया।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 wide establishing shot of the ancient battlefield of Kurukshetra at golden dawn. Bhagwan Shri Krishna and Arjuna stand barefoot on their grand ornate golden wooden chariot amidst swirling morning mist, distant rows of silent army banners behind them. Shri Krishna holds the golden reins calmly in his left hand and faces Arjuna with a serene teaching gesture; Arjuna listens attentively. Warm dramatic sunrise rim lighting, epic atmosphere, no text.",
+      "motion_prompt": "A smooth slow crane-down and push-in moves toward the golden chariot, while morning mist curls across the plain, royal flags and silk garments ripple steadily in the dawn wind, and warm light rays wash over both figures.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अपि चेत्सुदुराचारो भजते मामनन्यभाक्। साधुरेव स मन्तव्यः सम्यग्व्यवसितो हि सः।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 low-angle heroic medium shot of Bhagwan Shri Krishna on the golden chariot against a glowing dawn sky. With a serene, deeply compassionate expression, Shri Krishna raises his right hand gently in abhaya blessing mudra. A radiant golden divine aura blooms softly around his crown and halo, illuminating floating golden embers in the air, photorealistic epic film lighting, no text.",
+      "motion_prompt": "A majestic slow push-in orbits slightly around Shri Krishna as he gently raises his blessing hand, his golden aura blossoms brightly outward, his silk dupatta and flower garland billow smoothly in the breeze, and luminous particles spiral upward.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": "अपि चेत्सुदुराचारो भजते मामनन्यभाक्। साधुरेव स मन्तव्यः सम्यग्व्यवसितो हि सः॥"
+    },
+    {
+      "narration_hi": "अर्थ है, अत्यंत दुराचारी भी यदि अनन्य भाव से प्रभु को भजे।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 emotional medium close-up of Arjuna on the Kurukshetra chariot, listening with palms folded respectfully before his chest, eyes wide with reverence and quiet relief. Golden morning sunlight highlights the intricate engravings on his armour and ornate jewelled golden mukut, catching drifting battlefield dust in the blurred background, epic cinema depth of field, no text.",
+      "motion_prompt": "A gentle push-in frames Arjuna as he inclines his head slightly in humbled understanding, golden light shifts softly across his face and armour, and his hair and royal scarf flutter in the warm wind.",
+      "characters": [
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तो उसे भी साधु ही मानना चाहिए, ऐसा श्रीकृष्ण बताते हैं।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 macro symbolic shot of a pristine blooming pink lotus rising tall and unblemished above dark still pond water in an ancient forest grove. A single brilliant shaft of warm golden sunlight beams down onto the dewy petals, creating a shimmering reflection on the dark surface, peaceful and sacred mood, no text.",
+      "motion_prompt": "A delicate upward crane tracks gently around the lotus blossom as soft ripples expand across the dark water, tiny sunlit droplets shimmer on the petals, and golden light beams intensify from above.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "क्योंकि अब उसका निश्चय सही है, और वह बदल रहा है।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 atmospheric wide cutaway inside a quiet ancient carved stone temple alcove before dawn. A single brass-rimmed earthen diya burns with a vivid, steady golden flame on a stone pedestal, pushing back deep blue shadows along the ancient pillars. Reverent serene lighting, hyper-detailed textures, no text.",
+      "motion_prompt": "A steady slow push-in glides toward the glowing diya as its golden flame flickers warmly and expands its radiant halo across the carved stone walls, pushing back the drifting shadows with rising wisps of incense smoke.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भागवत में, भटके अजामिल का हृदय भी नारायण नाम से पावन हुआ।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 emotional medium shot of Ajamil seated humbly on weathered stone steps beside a tranquil sacred river at twilight. With tear-filled eyes lifted heavenward and palms pressed together in deep repentance and devotion, soft heavenly golden light breaks through dark indigo storm clouds above him, casting divine warmth over his face and reflecting on the flowing river, no text.",
+      "motion_prompt": "A reverent slow orbit and push-in closes on Ajamil as he tilts his face upward toward the descending beam of golden light, tears glisten on his cheeks, twilight clouds part above him, and the river ripples calmly behind.",
+      "characters": [
+        "ajamil"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "परंपरा के अनुसार, रत्नाकर भी गलत राह छोड़कर भक्ति में लीन हुए।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 moody medium shot inside a dense ancient forest clearing at dusk. Maharshi Valmiki in rough forest attire sits humbly on a mossy boulder, having laid an old wooden bow down on the earth beside him. His head is bowed slightly and his hands are joined in deep remorse and surrender as cool twilight shadows soften into faint warm rays filtering through the canopy, no text.",
+      "motion_prompt": "A slow tracking push-in approaches the seated repentant man as he exhales and lowers his gaze in solemn surrender, fading golden dusk rays filter through swaying tree branches, and autumn leaves drift slowly past the bow on the ground.",
+      "characters": [
+        "valmiki"
+      ],
+      "attire_changes": [
+        {
+          "id": "valmiki",
+          "attire": "wearing coarse dark brown rough-woven forest dhoti and tattered muted brown shoulder cloth, hair loose without jata knot, no rudraksha mala and no tilak on forehead"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "निरंतर तपस्या से, वही रत्नाकर महान महर्षि वाल्मीकि बन गए।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 radiant low-angle wide-medium shot of Maharshi Valmiki seated in deep serene meditation on a woven mat beneath a towering sunlit banyan tree in a peaceful ancient forest ashram. His face glows with wisdom and calm tapasya, framed by soaring beams of golden morning sunlight, lush greenery, and small distant thatched huts. Sacred timeless mood, no text.",
+      "motion_prompt": "A graceful crane-up glides past sunlit banyan vines to reveal Maharshi Valmiki meditating serenely as a soft golden aura radiates around him, flower petals float gently downward, and sunbeams sweep brightly across the forest clearing.",
+      "characters": [
+        "valmiki"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर हम पुरानी भूल देखकर, नया मन नहीं देख पाते।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 timeless medium side shot in a sunlit ancient Indian village courtyard. Seen in calm profile without close focus on fingers, a humble village potter in a simple off-white cotton dhoti sits patiently beside a spinning wooden potter's wheel where a raw lump of dark wet clay rises smoothly into a symmetrical graceful earthen pot under warm morning sunbeams, dusty golden atmosphere, no text.",
+      "motion_prompt": "A gentle lateral parallax slide follows the potter's calm posture as the wooden wheel spins smoothly and steadily, the wet clay vessel glimmers in warm sunbeams, and fine sunlit dust floats lazily across the quiet courtyard.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जबकि श्रीकृष्ण अतीत नहीं, इंसान का सच्चा संकल्प देखते हैं।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 serene emotional close-up of Bhagwan Shri Krishna bathed in warm golden divine light. His lotus eyes radiate infinite compassion and reassurance, a gentle knowing smile gracing his lips as his peacock feather glimmers softly in front of his luminous golden halo. Dreamy warm sunlit sky bokeh behind him, photorealistic epic film quality, no text.",
+      "motion_prompt": "A soft intimate push-in frames Shri Krishna's serene face as warm golden rays shimmer across his crown and peacock feather, silky curls sway gently in the breeze, and luminous sparks drift smoothly across the sky.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "किसी को अतीत से मत आँको। जय श्री कृष्ण। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Hyper-realistic cinematic 3D vertical 9:16 majestic wide establishing shot at luminous golden sunset over Kurukshetra. Bhagwan Shri Krishna and Arjuna stand barefoot and serenely together upon their grand golden chariot, bathed in a magnificent golden glow as a vast amber and saffron sky stretches upward behind them. Birds soar peacefully in the distance across glowing clouds, inspiring devotional finale, no text.",
+      "motion_prompt": "A sweeping slow crane-out ascends smoothly behind the sunlit chariot, unveiling the vast glowing horizon of Kurukshetra as saffron clouds drift majestically, golden sun rays fan upward across the sky, and distant birds glide gracefully.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 9,
+    "summary": "पटकथा श्रीमद्भगवद्गीता (अध्याय 9, श्लोक 30) के मूल भाव और दिए गए नोट्स के प्रति पूरी तरह निष्ठावान है। श्लोक अक्षरशः सटीक है, वक्ता (भगवान श्रीकृष्ण) और अर्थ सही हैं, केवल सनातन परंपरा के उदाहरण (अजामिल और रत्नाकर से वाल्मीकि) रखे गए हैं, तथा लोक/परंपरा से आए रत्नाकर प्रसंग को ईमानदारी से ‘परंपरा के अनुसार’ बताया गया है। भाषा, सम्मानसूचक शब्द, शब्द-सीमा, दृश्य गरिमा, प्रतिमा-विधान और मोशन प्रॉम्प्ट सभी उच्च स्तर के हैं। कोई भी गंभीर (critical) या प्रमुख (major) त्रुटि नहीं है, अतः यह पटकथा प्रकाशन के लिए स्वीकृत है।"
+  },
+  "topic_id": "gita-9-30",
+  "deity": "gita"
+}
