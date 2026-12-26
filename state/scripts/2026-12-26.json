@@ -1,0 +1,164 @@
+{
+  "title_hi": "रावण से ऊँचा पूँछ का आसन",
+  "youtube_title": "जब हनुमान जी ने रावण से ऊँचा पूँछ का आसन बनाया | प्रभुलीला #shorts",
+  "youtube_description": "लोक परंपरा में मान्यता है कि जब लंका की सभा में अहंकारी रावण ने प्रभु श्रीराम के दूत हनुमान जी को बैठने का आसन नहीं दिया, तब हनुमान जी ने अपनी पूँछ की विशाल कुंडली बनाकर रावण के सिंहासन से भी ऊँचा आसन बना लिया। यह पावन कथा सच्चे सेवक के स्वाभिमान और प्रभु के सम्मान की सीख देती है। स्रोत: लोक परंपरा।",
+  "instagram_caption": "जब लंका के दरबार में रावण ने दूत को आसन नहीं दिया, तब हनुमान जी ने अपनी पूँछ से रावण के सिंहासन से भी ऊँचा आसन बना लिया। सच्चे सेवक का स्वाभिमान ही प्रभु का सम्मान होता है। स्रोत: लोक परंपरा",
+  "hashtags": [
+    "HanumanJi",
+    "हनुमान",
+    "Bajrangbali",
+    "JaiShriRam",
+    "LankaDarbar",
+    "Ramayan",
+    "PrabhuLeela",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "Devotional",
+    "Shorts"
+  ],
+  "source_citation": "लोक परंपरा",
+  "music_mood": "epic",
+  "characters": [
+    {
+      "id": "hanuman",
+      "name": "हनुमान जी",
+      "description": "Lord Hanuman, the divine vanara deity: towering, powerfully muscular heroic build with tawny-brown skin and fine short fur, a noble vanara face with a gentle simian muzzle and deep, intense eyes, dark brown beard and long dark hair falling to the shoulders, white-and-red vertical tilak on the forehead, tall ornate golden mukut crown with a turquoise jewel and a golden halo ring behind his head, round golden earrings, a garland of white and red flowers with golden necklaces, golden armlets and wide golden bracelets, a red sash across the shoulder, an ornate golden belt with a round medallion over a teal-blue dhoti with a red waist cloth and red-and-gold borders, long tail, a massive ornate golden gada (mace) resting on his shoulder; radiant divine aura. Majestic and devotional, never comical."
+    },
+    {
+      "id": "ravana",
+      "name": "रावण",
+      "description": "Ravana, king of Lanka: powerful, regal and proud with ten crowned heads in a row (the main head in the centre), jewelled golden crowns with red gems, thick black beards and moustaches, wheatish-brown complexion, muscular chest covered in heavy golden sun-face ornaments and jewellery, rich red and black royal robes with a flowing red cape, a golden sword in hand; imposing but not grotesque."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "लंका की सभा में जब रावण से भी ऊँचा आसन बन गया।",
+      "visual_prompt": "Epic vertical low-angle hero shot inside the colossal golden royal court of Lanka, ancient Bharat mythological style. High in the upper half of the frame, Hanuman ji sits serenely and majestically atop a towering spiral mound made of his own thick tawny-brown coiled tail, illuminated by a radiant divine golden backlight and halo. Far below in the lower frame on his elevated ornate golden throne, Ravana looks sharply upward in stunned disbelief. Massive carved gold pillars, glowing brass oil lamps, drifting incense haze, dramatic shafts of warm amber sunlight.",
+      "motion_prompt": "A dramatic slow crane-up push-in rises from Ravana below toward Hanuman ji seated high above, while golden sunbeams sweep across drifting incense smoke and crimson silk banners gently ripple in the breeze.",
+      "characters": [
+        "hanuman",
+        "ravana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "लोक कथाओं में मान्यता है, दरबार में प्रभु श्रीराम के दूत पहुँचे।",
+      "visual_prompt": "Sweeping vertical establishing shot of the magnificent golden palace fortress of Lanka perched atop rugged rocky cliffs at dramatic sunset. Towering sculpted gold domes, carved archways, massive grand entrance stairs flanked by flickering flaming brass torches, and tall crimson royal banners against glowing amber and deep indigo storm-tinged clouds.",
+      "motion_prompt": "A confident aerial dolly-in glides toward the towering golden palace gateway as dark-gold clouds rush overhead, torches flicker vividly, and crimson banners whip in the evening wind.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सोने की विशाल सभा में सभी दरबारी अपने आसनों पर बैठे थे।",
+      "visual_prompt": "Grand vertical interior establishing shot of Ravana's opulent golden darbar hall. Towering carved gold pillars line a wide gleaming golden-marble aisle leading up to a raised stepped royal dais. Distant indistinct royal courtiers sit quietly along cushioned sides in shadowed warmth, while Ravana presides prominently from his ornate golden throne high beneath a carved canopy. Glowing hanging brass oil chandeliers and drifting incense.",
+      "motion_prompt": "A majestic slow forward tracking shot glides smoothly down the gleaming central aisle toward the raised throne as warm lamp flames flicker and hazy golden incense ribbons drift upward.",
+      "characters": [
+        "ravana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर अहंकारी रावण ने उन्हें कोई आसन नहीं दिया।",
+      "visual_prompt": "Medium-wide vertical shot in the center of the empty polished golden hall floor. Hanuman ji stands tall, upright, and deeply dignified on the bare gleaming floor with no seat offered before him, his golden gada resting steadily on his shoulder and a calm fearless gaze directed ahead. Warm diagonal shaft of sunlight from high arched windows illuminates him against the richly shadowed golden columns.",
+      "motion_prompt": "A subtle slow orbit glides around Hanuman ji standing unshakeable in the golden sunbeam, while his red sash and long dark hair gently sway and sunlit dust motes float steadily around him.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वह ऊँचे स्वर्ण सिंहासन से दूत को नीचा दिखाना चाहता था।",
+      "visual_prompt": "Imposing low-angle medium shot of Ravana seated arrogantly atop his towering gold-and-crimson royal throne adorned with sun-emblem carvings. His ten crowned heads look downward with proud fierce eyes and stern expression, one hand resting firmly on the carved lion armrest and the other gripping the jewelled hilt of his golden sword. Moody amber firelight and deep dramatic shadows.",
+      "motion_prompt": "A tense slow dolly push-in advances toward Ravana as flickering torchlight dances across his ten golden crowns and red cape gently shifts along the ornate throne.",
+      "characters": [
+        "ravana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर हनुमान जी शांत रहे, मुख पर दिव्य तेज चमक रहा था।",
+      "visual_prompt": "Emotional vertical close-up portrait of Hanuman ji looking upward toward the distant throne with supreme serenity, composed strength, and quiet knowing confidence. His noble vanara features, vertical white-and-red tilak, and deep intense eyes glow warmly in golden palace light, framed by his jewelled crown and radiant golden halo ring softly sparkling behind him.",
+      "motion_prompt": "A gentle intimate push-in moves toward Hanuman ji's serene face as his radiant golden halo softly pulses brighter and warm glowing embers drift across the softly blurred background.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "मान्यता है, तभी उन्होंने अपनी पूँछ बढ़ानी शुरू कर दी।",
+      "visual_prompt": "Dynamic medium-low vertical rear-side shot showing Hanuman ji standing resolutely on the gleaming golden marble floor of Lanka's court. Behind him, his long thick tawny-brown furred tail stretches out far across the reflective polished floor, gleaming dust particles stirring gently around the sweeping tail tip under warm palace light.",
+      "motion_prompt": "A low sweeping tracking camera follows alongside the lengthening tawny-brown tail sliding smoothly across the reflective golden floor while soft shimmering dust motes swirl outward.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वह पूँछ घूम घूमकर एक विशाल मजबूत कुंडली बनने लगी।",
+      "visual_prompt": "Cinematic high-angle three-quarter shot inside the grand golden hall looking down toward Hanuman ji standing firmly beside a wide circular stack of smooth thick coils formed by his own long tawny-brown furred tail. Each heavy coil wraps cleanly around the last upon the glowing golden floor like a mighty living pedestal. Dramatic shafts of golden light highlight the texture of the fur and polished gold.",
+      "motion_prompt": "A smooth curving overhead dolly shot arcs gently around the grand circular stack of tail coils rising evenly on the golden floor as glowing golden particles swirl gracefully upward around it.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "परत दर परत उठती वह कुंडली, रावण के सिंहासन से ऊपर निकली।",
+      "visual_prompt": "Dramatic vertical split-depth wide shot showcasing sheer towering height inside the palace hall. On the right stands Ravana upon his high stepped golden throne beneath its royal canopy. Beside him on the left rises the colossal tightly stacked cylindrical spiral seat of Hanuman ji's tawny-brown tail, towering noticeably higher than Ravana's throne and crowns. Warm sunbeams slash through high vaulted arches.",
+      "motion_prompt": "A bold upward crane tilt ascends cleanly from the golden floor past Ravana's throne all the way up to the towering peak of the coiled tail seat as shafts of golden light sweep across the hall.",
+      "characters": [
+        "hanuman",
+        "ravana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "और हनुमान जी पूरे स्वाभिमान से उस ऊँचे आसन पर बैठ गए।",
+      "visual_prompt": "Monumental heroic low-angle vertical shot looking steeply upward at Hanuman ji seated royally and effortlessly atop the towering neatly stacked spiral throne of his tawny-brown tail. His posture is upright, proud, and serene, his golden gada resting firmly on his shoulder, and a magnificent blazing golden divine aura radiates behind his crown and halo against the soaring carved golden ceiling.",
+      "motion_prompt": "A majestic slow low-angle orbit moves gracefully around Hanuman ji atop his towering tail seat while his divine golden aura blooms warmly, flowers and golden dust float gently, and his red sash ripples.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पूरी सभा स्तब्ध रह गई, और रावण क्रोधित होकर ऊपर देखता रहा।",
+      "visual_prompt": "Tense dramatic medium vertical shot of Ravana standing half-risen from his golden throne, leaning slightly back as all ten crowned heads tilt sharply upward with stunned disbelief and simmering royal anger. In the darkened background, distant silhouettes of hall guards and seated ministers gaze upward in hushed shock under flickering warm orange torchlight.",
+      "motion_prompt": "A slow ominous push-in focuses on Ravana tilting his crowned heads upward in shock as his crimson royal cape stirs heavily behind him and warm torchlight flickers dramatically across his golden armour.",
+      "characters": [
+        "ravana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सच्चे सेवक का स्वाभिमान ही प्रभु का सम्मान है। जय बजरंगबली। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Radiant devotional vertical closing shot of Hanuman ji bathed in glorious warm golden sunrise rays beaming through towering arched golden pillars. He looks forward with a serene, deeply compassionate expression and subtle proud smile, his ornate crown, floral garland, and glowing golden halo shining brightly amidst softly drifting marigold petals and shimmering sacred light particles.",
+      "motion_prompt": "A peaceful slow dolly pull-back widens gently around Hanuman ji bathed in glowing divine light rays as fresh marigold petals and luminous golden motes float gracefully across the serene frame.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 8,
+    "summary": "A well-paced, deeply reverent short that faithfully presents the folk tradition ('लोक परंपरा') with proper 'मान्यता है' framing in the narration and description, dignified character portrayals, canonical iconography, no invented verses, and exact word-count discipline (9–12 words per scene, 20 in the closing scene). Approved with minor polish suggestions for Hindi pronoun clarity, punctuation/hyphenation for TTS flow, scene 9 visual continuity, and avoiding tail-growth transformations in motion prompts."
+  },
+  "topic_id": "hanuman-poonch-aasan",
+  "deity": "hanuman"
+}
