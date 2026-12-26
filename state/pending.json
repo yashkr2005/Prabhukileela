@@ -24,12 +24,16 @@
   "master": "output/2026-12-26/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: रावण से ऊँचा पूँछ का आसन\n\n── YouTube Shorts ──\nTitle: जब हनुमान जी ने रावण से ऊँचा पूँछ का आसन बनाया | प्रभुलीला #shorts\nDescription:\nलोक परंपरा में मान्यता है कि जब लंका की सभा में अहंकारी रावण ने प्रभु श्रीराम के दूत हनुमान जी को बैठने का आसन नहीं दिया, तब हनुमान जी ने अपनी पूँछ की विशाल कुंडली बनाकर रावण के सिंहासन से भी ऊँचा आसन बना लिया। यह पावन कथा सच्चे सेवक के स्वाभिमान और प्रभु के सम्मान की सीख देती है। स्रोत: लोक परंपरा।\n\n── Instagram Reels ──\nजब लंका के दरबार में रावण ने दूत को आसन नहीं दिया, तब हनुमान जी ने अपनी पूँछ से रावण के सिंहासन से भी ऊँचा आसन बना लिया। सच्चे सेवक का स्वाभिमान ही प्रभु का सम्मान होता है। स्रोत: लोक परंपरा\n\n#HanumanJi #हनुमान #Bajrangbali #JaiShriRam #LankaDarbar #Ramayan #PrabhuLeela #SanatanDharma #Bhakti #HindiKahani #Devotional #Shorts\n\nस्रोत: लोक परंपरा\n",
   "telegram_file": "output/2026-12-26/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 55.1
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-26T15:00:06.847847+05:30"
 }
