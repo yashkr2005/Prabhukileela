@@ -22,12 +22,16 @@
   "master": "output/2026-12-27/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: गुरु दक्षिणा में मांगा राजा द्रुपद\n\n── YouTube Shorts ──\nTitle: गुरु दक्षिणा में अर्जुन ने द्रुपद को बंदी बनाया | Mahabharat Katha #shorts\nDescription:\nजब गुरु द्रोणाचार्य ने गुरु दक्षिणा में पांचाल नरेश द्रुपद को मांगा, तब अर्जुन ने अपने अतुलनीय पराक्रम से द्रुपद को बंदी बनाकर गुरु चरणों में ला खड़ा किया। महाभारत आदि पर्व की प्रेरक कथा।\n\n── Instagram Reels ──\nमित्रता में अहंकार विनाश का कारण बनता है और गुरुभक्ति से असंभव भी संभव होता है। स्रोत: महाभारत (आदि पर्व)\n\n#Mahabharat #Arjun #Dronacharya #GuruDakshina #SanatanDharma #Bhakti #HindiKahani #ShriKrishna #VedVyas #Shorts\n\nस्रोत: महाभारत — आदि पर्व (संभव पर्व)\n",
   "telegram_file": "output/2026-12-27/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 69.467
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-27T15:24:27.354801+05:30"
 }
