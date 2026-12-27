@@ -1,0 +1,183 @@
+{
+  "title_hi": "गुरु दक्षिणा में मांगा राजा द्रुपद",
+  "youtube_title": "गुरु दक्षिणा में अर्जुन ने द्रुपद को बंदी बनाया | Mahabharat Katha #shorts",
+  "youtube_description": "जब गुरु द्रोणाचार्य ने गुरु दक्षिणा में पांचाल नरेश द्रुपद को मांगा, तब अर्जुन ने अपने अतुलनीय पराक्रम से द्रुपद को बंदी बनाकर गुरु चरणों में ला खड़ा किया। महाभारत आदि पर्व की प्रेरक कथा।",
+  "instagram_caption": "मित्रता में अहंकार विनाश का कारण बनता है और गुरुभक्ति से असंभव भी संभव होता है। स्रोत: महाभारत (आदि पर्व)",
+  "hashtags": [
+    "Mahabharat",
+    "Arjun",
+    "Dronacharya",
+    "GuruDakshina",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "ShriKrishna",
+    "VedVyas",
+    "Shorts"
+  ],
+  "source_citation": "महाभारत — आदि पर्व (संभव पर्व)",
+  "music_mood": "epic",
+  "characters": [
+    {
+      "id": "arjuna",
+      "name": "Arjuna",
+      "description": "Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, short dark beard, focused determined eyes, long black hair, golden mukut with a small peacock feather, engraved silver-and-gold armour with shoulder guards, royal-blue and gold dhoti, golden bracers and greaves, sandals, a sword at the waist, holding the mighty bow Gandiva of dark polished wood with golden fittings, quivers of golden-fletched arrows on his back."
+    },
+    {
+      "id": "dronacharya",
+      "name": "Guru Dronacharya",
+      "description": "Guru Dronacharya: venerable master archer and royal guru, elderly sage-warrior in his late fifties with severe intense eyes, full silver-grey hair and long silver beard, simple yet noble white-and-gold silk robes, leather archer bracers on arms, sacred thread across chest, holding a tall wooden bow; authoritative, serene and dignified presence."
+    },
+    {
+      "id": "drupad",
+      "name": "King Drupad",
+      "description": "King Drupad: proud royal monarch of Panchala, middle-aged warrior king with bronze complexion, sharp dark beard and moustache, tall spiked golden crown with crimson rubies, elaborate gold-and-bronze body armor over deep red silk robes, proud dignified features."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "जब राजा द्रुपद ने अपने ही बाल-सखा द्रोणाचार्य का अहंकार में अपमान कर दिया!",
+      "visual_prompt": "Medium shot inside a lavish ancient palace of Panchala. King Drupad sits arrogantly on his golden throne looking down with disdain. Poor Guru Dronacharya in a plain, worn off-white cotton dhoti and simple uttariya stands composed yet insulted before him, bare-armed and unarmed. Warm torches flicker on ornate stone pillars.",
+      "motion_prompt": "Camera slowly dollies in towards Dronacharya's intense face as Drupad turns his head away with a proud gesture, palace dust particles drifting in atmospheric light.",
+      "characters": [
+        "dronacharya",
+        "drupad"
+      ],
+      "attire_changes": [
+        {
+          "id": "dronacharya",
+          "attire": "plain, worn off-white cotton dhoti and simple cotton uttariya, bare arms without archer bracers, and no bow"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "बचपन में द्रुपद ने द्रोण को वचन दिया था, राजा बनते ही आधा राज्य दूँगा।",
+      "visual_prompt": "Symbolic flashback view of an ancient gurukul ashram under a massive banyan tree at sunset. Two young students, one in simple clothes and one in royal attire, sit near a sacred havan fire with warm golden lighting.",
+      "motion_prompt": "Slow tracking shot moving through the serene gurukul garden as golden sunlight filters through tree leaves and smoke gently rises from the havan fire.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वर्षों बाद निर्धन द्रोण पहुँचे, तो द्रुपद बोला, मित्रता केवल बराबरी वालों में होती है!",
+      "visual_prompt": "Wide establishing shot of the grand Panchala royal court. King Drupad raises his hand dismissively on his high throne, while poor Guru Dronacharya in a plain worn off-white cotton dhoti and simple uttariya turns around with quiet, powerful resolve.",
+      "motion_prompt": "Low angle camera panning smoothly around Dronacharya as he turns his back on the throne, his simple cotton uttariya swaying gently in dramatic lighting.",
+      "characters": [
+        "drupad",
+        "dronacharya"
+      ],
+      "attire_changes": [
+        {
+          "id": "dronacharya",
+          "attire": "plain, worn off-white cotton dhoti and simple cotton uttariya, bare arms without archer bracers, and no bow"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "समय बीता, और कौरव-पांडवों की अस्त्र-शिक्षा पूरी होने पर गुरु द्रोण ने दक्षिणा मांगी।",
+      "visual_prompt": "Medium shot in an open-air royal arena. Guru Dronacharya stands tall, holding a ceremonial wooden bow, looking at his royal disciples including young hero Arjuna who stands respectfully with folded hands.",
+      "motion_prompt": "Push-in shot focusing on Arjuna bowing his head in total reverence while Guru Dronacharya raises his right hand in blessing, banner flags waving in wind.",
+      "characters": [
+        "dronacharya",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "गुरुदेव ने कहा, पांचाल नरेश द्रुपद को बंदी बनाकर मेरे चरणों में लाओ!",
+      "visual_prompt": "Dramatic close-up of Guru Dronacharya's resolute face, sharp eyes filled with determination, holding his bow, majestic background of ancient pine trees and misty mountains.",
+      "motion_prompt": "Dynamic camera push-in towards Dronacharya's eyes as light rays sweep past his silver hair and beard, creating an intense aura.",
+      "characters": [
+        "dronacharya"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पहले दुर्योधन और कौरव सेना लेकर पहुंचे, पर द्रुपद की शक्ति के आगे हार गए।",
+      "visual_prompt": "Wide shot of a dusty battlefield. King Drupad atop a royal war chariot, firing a salvo of golden arrows, as enemy war chariots retreat into rising golden dust clouds.",
+      "motion_prompt": "High-speed tracking shot following King Drupad's chariot rushing forward, golden dust swirling dramatically around the wooden wheels.",
+      "characters": [
+        "drupad"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तब महाबाहु अर्जुन अपने भाइयों के साथ पांचाल की ओर तेजस्वी रथ पर बढ़े।",
+      "visual_prompt": "Low-angle heroic shot of Arjuna standing confident on his magnificent golden chariot, pulling the string of his ornate royal wooden bow with golden fittings, eyes shining with resolve.",
+      "motion_prompt": "Dramatic low-angle camera tilt up along Arjuna's athletic frame as his silk angavastra billows backwards in the rushing wind.",
+      "characters": [
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "धनुषों की भयंकर टंकार और रथों की धूल से पूरा आकाश भर गया।",
+      "visual_prompt": "Wide atmospheric shot of the battle. Thousands of golden arrows crisscross the dramatic sunset sky like shooting stars over charging war chariots and swirling dust.",
+      "motion_prompt": "Crane shot sweeping over the battle scene, arrows flying in golden arcs through volumetric light and swirling battlefield dust.",
+      "characters": [
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अर्जुन के अद्वितीय बाणकौशल ने पांचाल सेना को भेदकर राजा द्रुपद को परास्त किया।",
+      "visual_prompt": "Medium shot after combat. King Drupad's bow lies broken on his chariot. Arjuna stands victorious on his chariot, holding a silk cord, calm and composed in victory.",
+      "motion_prompt": "Slow orbit camera around Arjuna looking down calmly at the vanquished King Drupad, dust and golden embers settling around them.",
+      "characters": [
+        "arjuna",
+        "drupad"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अर्जुन राजा द्रुपद को बंदी बनाकर सम्मान सहित गुरु द्रोणाचार्य के चरणों में ले आए।",
+      "visual_prompt": "Full shot in Dronacharya's ashram. King Drupad kneels respectfully, bowing deeply near Guru Dronacharya's feet in composed, dignified humility. Arjuna stands beside them with hands folded in pranam (anjali mudra) in deep reverence.",
+      "motion_prompt": "Smooth camera tracking left to right, bringing Dronacharya's majestic figure into focus as Drupad bows deeply in humbled realization and Arjuna holds his respectful pranam.",
+      "characters": [
+        "dronacharya",
+        "arjuna",
+        "drupad"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "गुरु द्रोण बोले, अब मैं राजा हूँ, आधा राज्य लौटाता हूँ—अब हम बराबर मित्र!",
+      "visual_prompt": "Close-up of Guru Dronacharya smiling with noble grace, placing a hand gently on Drupad's shoulder to free him, granting half the kingdom back with divine generosity.",
+      "motion_prompt": "Slow dolly in on Dronacharya's warm expression as a subtle golden light blooms behind him, highlighting his magnanimity.",
+      "characters": [
+        "dronacharya",
+        "drupad"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सीख: मित्रता में घमंड पतन लाता है और सच्ची गुरुभक्ति सब संभव करती है। जय श्री कृष्ण! हमसे जुड़े रहें।",
+      "visual_prompt": "Serene concluding shot. Arjuna with folded hands bows reverently towards Guru Dronacharya, divine golden rays illuminating the ancient forest ashram.",
+      "motion_prompt": "Slow camera pedestal up as glowing golden light particles float around Arjuna, ending in a peaceful devotional atmosphere.",
+      "characters": [
+        "arjuna",
+        "dronacharya"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 8,
+    "summary": "Scripturally faithful to the Mahabharata Adi Parva (Sambhava Parva), dignified in both language and visual direction, and careful with historical details such as Dronacharya's attire changes and Arjuna not yet possessing Gandiva. Approved with minor Hindi grammar, spelling, and note-completeness refinements."
+  },
+  "topic_id": "arjuna-drupad-dakshina",
+  "deity": "arjuna"
+}
