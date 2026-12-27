@@ -23,6 +23,10 @@
   "made_by": "free",
   "sha256": "d2ce60cbecc5f4f5"
  },
+ "bhima": {
+  "made_by": "free",
+  "sha256": "6a848d691732aecf"
+ },
  "bhishma": {
   "made_by": "free",
   "sha256": "b0486f260e1d52e5"
@@ -58,6 +62,10 @@
  "deer_stag": {
   "made_by": "free",
   "sha256": "dc1190745ff7df5c"
+ },
+ "draupadi": {
+  "made_by": "free",
+  "sha256": "4fa7d997e2ee9160"
  },
  "dronacharya": {
   "made_by": "free",

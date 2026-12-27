@@ -1,0 +1,216 @@
+{
+  "title_hi": "मत्स्य भेदन: द्रौपदी स्वयंवर में अर्जुन",
+  "youtube_title": "मत्स्य भेदन: द्रौपदी स्वयंवर में अर्जुन की एकाग्रता | Mahabharata #shorts",
+  "youtube_description": "लाक्षागृह के बाद ब्राह्मण वेश में छिपे पांडवों की अद्भुत कथा। देखिए कैसे अर्जुन ने भारी धनुष पर प्रत्यंचा चढ़ाकर जल में परछाईं देखते हुए मत्स्य भेदन किया। स्रोत: महाभारत — आदि पर्व।",
+  "instagram_caption": "जहाँ बड़े-बड़े राजा भारी धनुष उठा न सके, वहाँ एक शांत ब्राह्मण ने जल में परछाईं देखकर लक्ष्य भेद दिया। एकाग्रता, धैर्य और सही समय हो तो छिपी प्रतिभा कभी नहीं छिपती। स्रोत: महाभारत — आदि पर्व",
+  "hashtags": [
+    "Arjuna",
+    "अर्जुन",
+    "Mahabharata",
+    "महाभारत",
+    "MatsyaBhedan",
+    "मत्स्यभेदन",
+    "DraupadiSwayamvar",
+    "ShriKrishna",
+    "श्रीकृष्ण",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "Shorts"
+  ],
+  "source_citation": "महाभारत — आदि पर्व (स्वयंवर पर्व)",
+  "music_mood": "epic",
+  "characters": [
+    {
+      "id": "arjuna",
+      "name": "अर्जुन",
+      "description": "Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, short dark beard, focused determined eyes, long black hair, golden mukut with a small peacock feather, engraved silver-and-gold armour with shoulder guards, royal-blue and gold dhoti, golden bracers and greaves, sandals, a sword at the waist, holding the mighty bow Gandiva of dark polished wood with golden fittings, quivers of golden-fletched arrows on his back."
+    },
+    {
+      "id": "bhima",
+      "name": "भीम",
+      "description": "Bhima: massive, immensely strong warrior with wheatish complexion, broad shoulders, thick moustache, golden armlets and crown band, saffron dhoti, carrying a huge golden gada."
+    },
+    {
+      "id": "draupadi",
+      "name": "राजकुमारी द्रौपदी",
+      "description": "Princess Draupadi of Panchala: graceful young royal woman in her early twenties with luminous dusky/deep-brown radiant complexion (shyama), serene noble lotus eyes, long braided black hair adorned with fresh white jasmine blossoms, modest red and deep gold silk saree draped traditionally over both shoulders and head, subtle red bindi, mangtika, elegant traditional gold necklaces, earrings and bangles; dignified and composed, holding a lush floral varmala of white jasmine and marigold."
+    },
+    {
+      "id": "krishna",
+      "name": "भगवान श्रीकृष्ण",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "क्या एक साधारण ब्राह्मण वह लक्ष्य भेद सकता है, जहाँ राजा हार गए?",
+      "visual_prompt": "Vertical 9:16 dramatic low-angle wide establishing shot inside the grand open-air sandstone pavilion of Panchala swayamvar in ancient Bharat. High overhead hangs a massive ornate bronze-and-gold rotating wheel yantra holding a gleaming golden fish target against shafts of warm golden sunlight. Far below sits a deep circular carved stone basin filled with still glistening water. Silk royal banners and marigold garlands adorn the soaring pillars, dust motes glowing in the air, epic cinematic realism, no text.",
+      "motion_prompt": "Sweeping crane-up camera moves steadily from the shimmering circular water basin up toward the grand rotating golden wheel yantra overhead while shafts of sunlight shift across swirling dust motes and gently fluttering silk banners.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "लाक्षागृह के बाद पांडव ब्राह्मण वेश में पांचाल में छिपे थे।",
+      "visual_prompt": "Vertical 9:16 medium shot inside the sunlit courtyard of the Panchala swayamvar assembly. Seated quietly and humbly among the modest row of Vedic scholars and brahmins, Arjuna and Bhima maintain serene composure, blended peacefully into the gathering with tall carved sandstone arches and distant royal guests softly out of focus behind them. Warm golden afternoon lighting, reverent realistic mythological epic mood, no text.",
+      "motion_prompt": "Slow dolly push-in toward Arjuna and Bhima seated serenely in the brahmin row while soft shadows of fluttering banners drift across the sandstone pillars and gentle breeze stirs their cotton uttariyas.",
+      "characters": [
+        "arjuna",
+        "bhima"
+      ],
+      "attire_changes": [
+        {
+          "id": "arjuna",
+          "attire": "Simple modest unbleached white-and-cream handwoven cotton Brahmin dhoti and upper cloth uttariya draped over one shoulder, sacred white thread janeu across the chest, simple tilak on the forehead, bare feet, long black hair tied simply, no crown, no armour, no royal jewellery, and no Gandiva bow or quiver"
+        },
+        {
+          "id": "bhima",
+          "attire": "Simple modest unbleached white-and-cream handwoven cotton Brahmin dhoti and upper cloth uttariya draped over one shoulder, sacred white thread janeu across the chest, simple tilak on the forehead, bare feet, no crown band, no golden armlets, and no gada"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "राजा द्रुपद की पुत्री राजकुमारी द्रौपदी के स्वयंवर की कठिन शर्त थी।",
+      "visual_prompt": "Vertical 9:16 medium royal shot of Draupadi standing with calm regal grace upon a carved golden-sandstone dais adorned with lotus blossoms and marigold garlands. She holds a lush floral varmala carefully in both hands, her expression dignified and composed. Warm sunlight pours past carved stone colonnades of the ancient palace arena, cinematic rich depth of field, no text.",
+      "motion_prompt": "Smooth slow push-in toward Draupadi on the royal dais as warm golden sunlight glows along the gold border of her saree and flower petals drift slowly in the gentle breeze around the stone pillars.",
+      "characters": [
+        "draupadi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "ऊपर घूमते यंत्र के छेद से, जल में देखकर मछली भेदनी थी।",
+      "visual_prompt": "Vertical 9:16 symbolic high-angle close shot looking down into the wide circular bronze-rimmed stone basin of clear water in the center of the arena. Upon the calm glistening surface appears the crisp golden reflection of the overhead rotating wheel yantra with its central aperture and gleaming fish target. Delicate pink lotus petals float near the rim as bright sunlight glints on subtle concentric ripples, no text.",
+      "motion_prompt": "Subtle downward parallax drift above the circular water basin as the reflected golden wheel yantra rotates slowly across the shimmering water surface and faint ripples expand past floating lotus petals.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भारी धनुष से पाँच बाण चलाने थे। कई राजा धनुष उठा न सके।",
+      "visual_prompt": "Vertical 9:16 dramatic medium close-up hero shot of a colossal ceremonial dark wood and gold-inlaid royal bow resting majestically atop a garlanded stone pedestal, beside a gleaming brass quiver containing exactly five feathered arrows. Distant respectful silhouettes of royal kings in silk robes stand quietly blurred along the sunlit sandstone platform in the background, warm late-afternoon rays highlighting the immense weight of the bow, no text.",
+      "motion_prompt": "Confident slow lateral tracking move around the giant ceremonial wooden bow and five feathered arrows on the pedestal while golden sunlight sweeps across the carved metal fittings and soft dust particles drift upward.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तभी ब्राह्मण वेश में अर्जुन उठे। लोग हँसे, कुछ चिंतित भी हुए।",
+      "visual_prompt": "Vertical 9:16 low-angle medium hero shot of Arjuna rising steadily and calmly from the humble row of brahmins in the grand Panchala arena. His serene eyes shine with quiet resolve and inner strength as soft blurred crowds in the background look toward him with mixed disbelief and quiet concern. Warm rim light illuminates his silhouette against towering sandstone arches, hyper-realistic cinematic epic style, no text.",
+      "motion_prompt": "Heroic low-angle push-in as Arjuna stands up straight with calm poise and turns his focused gaze toward the central platform, while his simple cotton uttariya sways softly in the arena breeze.",
+      "characters": [
+        "arjuna"
+      ],
+      "attire_changes": [
+        {
+          "id": "arjuna",
+          "attire": "Simple modest unbleached white-and-cream handwoven cotton Brahmin dhoti and upper cloth uttariya draped over one shoulder, sacred white thread janeu across the chest, simple tilak on the forehead, bare feet, long black hair tied simply, no crown, no armour, no royal jewellery, and no Gandiva bow or quiver"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अर्जुन ने धनुष को प्रणाम कर, पल भर में प्रत्यंचा चढ़ा दी।",
+      "visual_prompt": "Vertical 9:16 medium side-angle shot at the center of the sunlit swayamvar arena. Arjuna stands tall beside the massive dark wood and gold ceremonial bow, having just bowed to it in humble reverence; he now holds the giant strung bow upright effortlessly with composed mastery, serene radiance across his face, golden dust motes gleaming in warm light streams, carved sandstone pavilion surrounding him, no text.",
+      "motion_prompt": "Smooth slow orbit around Arjuna standing resolute with the towering strung ceremonial bow, his shoulders steady and serene as warm beams of golden sunlight shimmer through rising arena dust.",
+      "characters": [
+        "arjuna"
+      ],
+      "attire_changes": [
+        {
+          "id": "arjuna",
+          "attire": "Simple modest unbleached white-and-cream handwoven cotton Brahmin dhoti and upper cloth uttariya draped over one shoulder, sacred white thread janeu across the chest, simple tilak on the forehead, bare feet, long black hair tied simply, no crown, no armour, no royal jewellery, and no Gandiva bow or quiver"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "नज़र जल की परछाईं पर थी। पूरा दरबार स्तब्ध हो गया।",
+      "visual_prompt": "Vertical 9:16 intense emotional close-up of Arjuna's calm unblinking face tilted slightly downward in absolute stillness as he gazes intently into the water reflection below, the massive curved wooden bow raised steadily beside his shoulder. Dramatic warm golden sunlight sculpts his composed brow and focused eyes, the grand stone pavilion melted into soft bokeh behind him, cinematic awe and silence, no text.",
+      "motion_prompt": "Tight slow push-in toward Arjuna's deeply focused steady eyes while his hair and the edge of his cotton uttariya stir barely in the hushed wind, golden sunlight gleaming along the curve of the great bow.",
+      "characters": [
+        "arjuna"
+      ],
+      "attire_changes": [
+        {
+          "id": "arjuna",
+          "attire": "Simple modest unbleached white-and-cream handwoven cotton Brahmin dhoti and upper cloth uttariya draped over one shoulder, sacred white thread janeu across the chest, simple tilak on the forehead, bare feet, long black hair tied simply, no crown, no armour, no royal jewellery, and no Gandiva bow or quiver"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पाँच बाण छूटे, और घूमती मछली की आँख भेद गए!",
+      "visual_prompt": "Vertical 9:16 dramatic upward low-angle heroic shot looking straight up at the ornate rotating bronze-and-gold wheel yantra silhouetted against a radiant sunlit sky. Five luminous golden light-trails of arrows streak cleanly upward through the central spinning aperture to strike the eye of the golden fish target, bursting with pure brilliant golden light sparks and divine precision glow, no blood, no gore, no text.",
+      "motion_prompt": "Dynamic upward crane tracking as five bright golden arrow streaks flash past the rotating wheel aperture and bloom into a radiant burst of golden sparks around the glittering fish target against drifting sunlit clouds.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "शंखनाद गूँजा, पुष्प वर्षा हुई। राजकुमारी द्रौपदी ने वरमाला पहना दी।",
+      "visual_prompt": "Vertical 9:16 dignified medium shot in the glowing sunlit central pavilion of Panchala. Draupadi stands respectfully beside Arjuna, having gently placed the lush white jasmine and marigold varmala around his neck; both bear serene graceful expressions of reverence and joy. Abundant soft rose, marigold, and jasmine petals shower down through warm golden rays of light across the festive stone courtyard, no text.",
+      "motion_prompt": "Graceful slow push-in and slight circular drift around Draupadi and Arjuna standing peacefully side by side with the fresh floral garland resting over his shoulders as countless bright flower petals cascade gently through sunlit air.",
+      "characters": [
+        "draupadi",
+        "arjuna"
+      ],
+      "attire_changes": [
+        {
+          "id": "arjuna",
+          "attire": "Simple modest unbleached white-and-cream handwoven cotton Brahmin dhoti and upper cloth uttariya draped over one shoulder, sacred white thread janeu across the chest, simple tilak on the forehead, bare feet, long black hair tied simply, no crown, no armour, no royal jewellery, and no Gandiva bow or quiver"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "क्रोधित राजाओं को भीम और अर्जुन ने शांत कर दिया।",
+      "visual_prompt": "Vertical 9:16 heroic low-angle medium wide shot inside the sun-drenched Panchala courtyard at late golden hour. Bhima stands solidly and calmly with towering quiet strength beside Arjuna, who holds the great ceremonial wooden bow firmly grounded with composed dignified calm. Distant blurred silhouettes of agitated kings halt along the carved stone colonnade, glowing dusty rays behind the two brothers, no fighting, no violence, no text.",
+      "motion_prompt": "Slow confident dolly backward revealing Bhima and Arjuna standing firmly side by side in tranquil strength as billowing dust and warm amber light drift softly behind them across the grand sandstone pillars.",
+      "characters": [
+        "arjuna",
+        "bhima"
+      ],
+      "attire_changes": [
+        {
+          "id": "arjuna",
+          "attire": "Simple modest unbleached white-and-cream handwoven cotton Brahmin dhoti and upper cloth uttariya draped over one shoulder, sacred white thread janeu across the chest, simple tilak on the forehead, bare feet, long black hair tied simply, no crown, no armour, no royal jewellery, and no Gandiva bow or quiver"
+        },
+        {
+          "id": "bhima",
+          "attire": "Simple modest unbleached white-and-cream handwoven cotton Brahmin dhoti and upper cloth uttariya draped over one shoulder, sacred white thread janeu across the chest, simple tilak on the forehead, bare feet, no crown band, no golden armlets, and no gada"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भीड़ में खड़े भगवान श्रीकृष्ण उन्हें पहचानकर मुस्कुरा उठे।",
+      "visual_prompt": "Vertical 9:16 emotional medium close-up of Bhagwan Shri Krishna standing serenely beside a richly carved sandstone pillar at the edge of the crowded swayamvar courtyard. Soft golden twilight bathes his deep blue face and gleaming peacock feather crown as he watches from afar with a warm, wise, knowing smile and radiant divine aura. Distant blurred assembly behind him, devotional majestic epic mood, no text.",
+      "motion_prompt": "Gentle reverent push-in toward Shri Krishna as his serene knowing smile glows warmly in the golden twilight, his yellow silk dupatta swaying slightly and tiny golden light motes shimmering within his calm divine aura.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "एकाग्रता और धैर्य हो तो प्रतिभा कभी नहीं छिपती। जय श्रीकृष्ण! ऐसी पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 tranquil wide closing shot of the grand ancient Panchala palace pavilion bathed in luminous golden-amber sunset twilight. Rows of warm flickering brass diyas illuminate the stone courtyard steps, casting shimmering reflections beside scattered marigold and rose petals across the calm circular water basin in the foreground. Peaceful majestic Sanatan heritage atmosphere, epic realistic lighting, no text.",
+      "motion_prompt": "Slow peaceful crane-out rising gently above the glowing stone water basin and flickering brass diyas as rose and marigold petals drift slowly over the water under a radiant fading saffron twilight sky.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 9,
+    "summary": "यह ड्राफ्ट महाभारत (आदि पर्व — स्वयंवर पर्व) और विषय के नोट्स के प्रति अत्यंत प्रामाणिक, मर्यादित और संवेदनशील है। इसमें दोनों विवादित प्रसंग (कर्ण का अपमान और माता कुंती का वचन) नहीं जोड़े गए हैं, किसी राजा का उपहास नहीं है, और सभी दृश्य व गति निर्देश गरिमामय एवं उपयुक्त हैं। हिंदी वर्तनी, व्याकरण, सम्मानसूचक संबोधन और शब्द-सीमा (दृश्य 1–12 में 9–13 शब्द, अंतिम दृश्य में 19 शब्द) पूर्णतः सही हैं। कोई भी गंभीर या बड़ा दोष नहीं है; सुझाए गए मामूली सुधार लागू कर प्रकाशन के लिए स्वीकृत किया जाता है।"
+  },
+  "topic_id": "arjuna-matsya-bhedan",
+  "deity": "arjuna"
+}
