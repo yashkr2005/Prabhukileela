@@ -1,0 +1,167 @@
+{
+  "title_hi": "शोक के योग्य कौन नहीं है?",
+  "youtube_title": "शोक के योग्य कौन नहीं है? | श्रीमद्भगवद्गीता 2.11 का ज्ञान #shorts",
+  "youtube_description": "कुरुक्षेत्र में जब वीर अर्जुन शोक में डूब गए, तब भगवान श्रीकृष्ण ने एक शांत मुस्कान के साथ गीता के ज्ञान का आरंभ किया। अध्याय 2 के श्लोक 11 में श्रीकृष्ण समझाते हैं कि सच्चे ज्ञानी न जीवितों के लिए शोक करते हैं और न दिवंगतों के लिए। स्रोत: श्रीमद्भगवद्गीता, अध्याय 2, श्लोक 11।",
+  "instagram_caption": "जब किसी अपने को खोने का डर मन को रोक दे, तब कुरुक्षेत्र में दिया गया श्रीकृष्ण का पहला उपदेश याद रखें। सच्चे ज्ञानी शोक में नहीं रुकते, बल्कि अमर आत्मा के ज्ञान और धर्म के साथ आगे बढ़ते हैं। स्रोत: श्रीमद्भगवद्गीता — अध्याय 2, श्लोक 11",
+  "hashtags": [
+    "BhagavadGita",
+    "श्रीमद्भगवद्गीता",
+    "ShriKrishna",
+    "श्रीकृष्ण",
+    "GitaGyan",
+    "गीताज्ञान",
+    "Arjuna",
+    "Kurukshetra",
+    "SanatanDharma",
+    "सनातनधर्म",
+    "Bhakti",
+    "HindiKahani",
+    "PrabhuLeela",
+    "Shorts"
+  ],
+  "source_citation": "श्रीमद्भगवद्गीता — अध्याय 2, श्लोक 11",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "भगवान श्रीकृष्ण",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura."
+    },
+    {
+      "id": "arjuna",
+      "name": "अर्जुन",
+      "description": "Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, short dark beard, focused determined eyes, long black hair, golden mukut with a small peacock feather, engraved silver-and-gold armour with shoulder guards, royal-blue and gold dhoti, golden bracers and greaves, sandals, a sword at the waist, holding the mighty bow Gandiva of dark polished wood with golden fittings, quivers of golden-fletched arrows on his back."
+    },
+    {
+      "id": "potter",
+      "name": "कुम्हार",
+      "description": "Humble ancient Indian potter: elderly man in his sixties with warm brown complexion, short grey hair and neatly trimmed grey beard, calm gentle weathered face, wearing a simple unadorned cream cotton dhoti and a folded light earthen-brown shoulder cloth, barefoot, sitting peacefully while shaping wet river clay on a traditional wooden potter's wheel."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "क्या किसी अपने को खोने का डर, आपका मन भारी कर रहा है?",
+      "visual_prompt": "Close-up symbolic vertical shot of a single glowing earthen diya resting on a weathered dark stone ledge inside an ancient Indian pavilion at dusk, its warm amber flame flickering gently against deep indigo evening shadows, soft blurred carved pillars behind, contemplative emotional mood.",
+      "motion_prompt": "A slow cinematic push-in draws closer to the glowing diya as its amber flame sways in the evening breeze and tiny warm embers drift softly across the dark frame.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "यही शोक, महाभारत युद्ध से पहले वीर अर्जुन को भी हुआ था।",
+      "visual_prompt": "Wide establishing low-angle vertical shot of the vast Kurukshetra battlefield at golden dawn, lines of distant ancient chariots and fluttering royal banners under misty amber clouds, the great sun rising behind far hills, an ornate wooden and gold war chariot with white horses standing prominently in the foreground, epic solemn atmosphere.",
+      "motion_prompt": "The camera sweeps slowly upward from the dusty plain toward the towering chariot as distant banners billow in the dawn wind and golden dust drifts through low rays of sunlight.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सामने अपने गुरु और परिजन देख, अर्जुन का धनुष हाथ से छूट गया।",
+      "visual_prompt": "Emotional medium shot on the golden war chariot at Kurukshetra, Arjuna seated heavily on the chariot floor with bowed shoulders and lowered head, deep sorrow across his noble face, his mighty dark wooden bow Gandiva resting weakly beside his knees, hazy warm morning light and drifting battlefield dust behind him.",
+      "motion_prompt": "A gentle dolly-in glides toward Arjuna as he lowers his gaze in quiet despair, dust motes and windblown strands of his dark hair drifting past in the soft morning light.",
+      "characters": [
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वे शोक में डूब गए और युद्ध न करने के तर्क देने लगे।",
+      "visual_prompt": "Intimate close-up vertical portrait of Arjuna on the chariot at dawn, brow furrowed with heavy grief, eyes glistening with quiet sorrow as he looks downward in inner conflict, warm amber sunlight catching one edge of his face and golden mukut, blurred crimson-and-gold banners in the background.",
+      "motion_prompt": "The camera pushes in subtly with shallow parallax as Arjuna exhales slowly and turns his troubled face slightly aside while banners ripple behind him in the breeze.",
+      "characters": [
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तब भगवान श्रीकृष्ण ने, एक हल्की सी शांत मुस्कान के साथ बोलना शुरू किया।",
+      "visual_prompt": "Heroic medium low-angle vertical shot of Bhagwan Shri Krishna standing gracefully at the front of the ornate chariot, looking back calmly with a gentle knowing smile of compassion, soft radiant golden light blooming behind his halo and peacock-feathered mukut, golden morning sunbeams illuminating the mist across Kurukshetra.",
+      "motion_prompt": "The camera arcs gently upward around Shri Krishna as he turns his serene face slightly forward with a calm smile, his yellow silk pitambar, royal-blue dupatta, and jasmine garland rippling smoothly in the dawn wind.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "यहीं से, श्रीमद्भगवद्गीता के अमर ज्ञान का पावन आरंभ हुआ।",
+      "visual_prompt": "Two-shot medium wide vertical composition on the sunlit chariot, Bhagwan Shri Krishna standing tall in warm radiant light gently raising one open palm in calm reassurance while seated Arjuna looks up slightly from his bowed posture, dramatic beams of golden dawn light piercing dramatic clouds above the plain.",
+      "motion_prompt": "A steady crane rise moves up beside the chariot as shafts of golden sunlight sweep across Shri Krishna and Arjuna while soft glowing particles drift upward through the breeze.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "श्रीकृष्ण बोले, अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे। गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः।",
+      "visual_prompt": "Radiant close-up vertical portrait of Bhagwan Shri Krishna bathed in sacred golden morning light on the chariot, deep serene eyes brimming with timeless wisdom, gentle compassionate smile on his lips, soft glowing halo and delicate golden light motes radiating gently behind his peacock-feathered mukut against a deep amber-blue dawn sky.",
+      "motion_prompt": "A slow hypnotic push-in centers on Shri Krishna's radiant face as warm golden light rays blossom outward from his halo and luminous golden particles swirl gracefully around him.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": "अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे। गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः॥"
+    },
+    {
+      "narration_hi": "अर्थात् तुम विद्वानों जैसी बातें करते हो, पर शोक उनका, जो शोक के योग्य नहीं।",
+      "visual_prompt": "Over-the-shoulder medium vertical shot looking past Arjuna's armoured shoulder toward Bhagwan Shri Krishna standing gracefully on the sunlit chariot, Shri Krishna looking warmly at Arjuna with a calm knowing expression and gently gesturing with an open palm as he explains timeless truth, wind-swept banners blurred across the golden horizon.",
+      "motion_prompt": "A gentle parallax dolly shifts slightly right past Arjuna's shoulder toward Shri Krishna while his silk dupatta flutters in the wind and golden dust drifts brightly through the morning rays.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सच्चे ज्ञानी, न जीवितों के लिए शोक करते हैं, न दिवंगतों के लिए।",
+      "visual_prompt": "Ethereal symbolic wide vertical landscape of a vast tranquil river at sunrise, glassy amber water reflecting a glowing sky, fresh white lotus blossoms resting peacefully on the surface, distant misty snow-capped Himalayan peaks bathed in pure golden light, timeless serene mood.",
+      "motion_prompt": "The camera glides softly forward low across the calm river as gentle ripples shimmer around the white lotuses and golden mist drifts past the distant glowing peaks.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जैसे कोई घड़ा टूट भी जाए, पर मिट्टी का अस्तित्व कभी नहीं मिटता।",
+      "visual_prompt": "Warm medium vertical shot inside an ancient open mud-and-stone village courtyard at golden hour, an elderly humble potter seated peacefully beside a spinning wooden potter's wheel shaping wet glistening river clay with calm steady hands, intact earthen pots resting cleanly nearby alongside a few harmless broken dry clay shards on the earthen ground, golden sunbeams pouring diagonally through drifting dust.",
+      "motion_prompt": "A smooth dolly-in approaches the potter as the wooden wheel turns steadily and soft golden light beams illuminate fine swirling dust motes across the peaceful ancient courtyard.",
+      "characters": [
+        "potter"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "इसी पहले उपदेश से श्रीकृष्ण ने, अमर आत्मा के परम ज्ञान की नींव रखी।",
+      "visual_prompt": "Dramatic low-angle medium vertical shot of Arjuna on the golden chariot slowly lifting his head upward, grief softening into calm wonder and quiet reverence as warm golden sunlight pours across his face and engraved armour from just off-camera ahead, clear radiant dawn sky above him.",
+      "motion_prompt": "The camera pushes slowly upward and in toward Arjuna as he raises his gaze steadily into the golden light, strands of dark hair stirring gently in the rising morning breeze.",
+      "characters": [
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "शोक छोड़कर ज्ञान से आगे बढ़ें। जय श्री कृष्ण। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Majestic wide low-angle hero shot of Bhagwan Shri Krishna standing serene and radiant beside the ornate golden chariot on the sunlit Kurukshetra plain, one hand softly raised in blessing, his golden halo merging gloriously with the rising sun behind him as radiant golden beams fan upward across a clear amber-blue sky.",
+      "motion_prompt": "A triumphant slow crane-up retreats slightly to frame Shri Krishna in radiant splendor as his yellow pitambar and garlands sway in the breeze and golden sunbeams glow brilliantly across the sky.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 10,
+    "dignity": 10,
+    "language_quality": 9,
+    "summary": "ड्राफ्ट श्रीमद्भगवद्गीता अध्याय 2, श्लोक 11 और दिए गए नोट्स के पूर्णतः अनुरूप है। श्लोक अक्षरशः सही है, श्रीकृष्ण की हल्की मुस्कान (2.10), अर्जुन का विषाद, गरिमामय भाषा, शास्त्रीय आइकनोग्राफी और शॉर्ट्स का प्रारूप सभी मानकों पर खरे उतरते हैं। प्रकाशन के लिए स्वीकृत।"
+  },
+  "topic_id": "gita-2-11",
+  "deity": "gita"
+}
