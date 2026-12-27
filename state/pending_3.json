@@ -25,12 +25,16 @@
   "master": "output/2026-12-27/slot3/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: मत्स्य भेदन: द्रौपदी स्वयंवर में अर्जुन\n\n── YouTube Shorts ──\nTitle: मत्स्य भेदन: द्रौपदी स्वयंवर में अर्जुन की एकाग्रता | Mahabharata #shorts\nDescription:\nलाक्षागृह के बाद ब्राह्मण वेश में छिपे पांडवों की अद्भुत कथा। देखिए कैसे अर्जुन ने भारी धनुष पर प्रत्यंचा चढ़ाकर जल में परछाईं देखते हुए मत्स्य भेदन किया। स्रोत: महाभारत — आदि पर्व।\n\n── Instagram Reels ──\nजहाँ बड़े-बड़े राजा भारी धनुष उठा न सके, वहाँ एक शांत ब्राह्मण ने जल में परछाईं देखकर लक्ष्य भेद दिया। एकाग्रता, धैर्य और सही समय हो तो छिपी प्रतिभा कभी नहीं छिपती। स्रोत: महाभारत — आदि पर्व\n\n#Arjuna #अर्जुन #Mahabharata #महाभारत #MatsyaBhedan #मत्स्यभेदन #DraupadiSwayamvar #ShriKrishna #श्रीकृष्ण #SanatanDharma #Bhakti #HindiKahani #Shorts\n\nस्रोत: महाभारत — आदि पर्व (स्वयंवर पर्व)\n",
   "telegram_file": "output/2026-12-27/slot3/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 59.2
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-27T19:00:07.140968+05:30"
 }
