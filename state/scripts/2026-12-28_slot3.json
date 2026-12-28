@@ -1,0 +1,213 @@
+{
+  "title_hi": "नट बने महादेव, माँगी पार्वती",
+  "youtube_title": "नट बनकर हिमवान के दरबार में नाचे महादेव | शिव पुराण कथा #shorts",
+  "youtube_description": "शिव पुराण की इस रहस्यमय कथा में भगवान शिव एक नट का रूप धरकर राजा हिमवान के दरबार में पहुँचे और भिक्षा में माता पार्वती को माँग लिया। यह पावन प्रसंग शिव पुराण की रुद्र संहिता (पार्वती खंड) से लिया गया है।",
+  "instagram_caption": "जब स्वयं महादेव नट बनकर आए, तो उन्होंने धन-रत्न छोड़कर भिक्षा में क्या माँगा? यह कथा सिखाती है कि सच्चा प्रेम और समर्पण संसार के हर धन से ऊपर है। स्रोत: शिव पुराण — रुद्र संहिता (पार्वती खंड)",
+  "hashtags": [
+    "Mahadev",
+    "HarHarMahadev",
+    "MataParvati",
+    "ShivPurana",
+    "महादेव",
+    "पार्वती",
+    "शिवपुराण",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "PrabhuLeela",
+    "Shorts",
+    "Reels"
+  ],
+  "source_citation": "शिव पुराण — रुद्र संहिता (पार्वती खंड)",
+  "music_mood": "mystical",
+  "characters": [
+    {
+      "id": "shiva",
+      "name": "Mahadev (Bhagwan Shiva)",
+      "description": "Lord Shiva (Mahadev): serene meditative deity with ash-smeared pale blue-grey skin, matted jata locks tied in a top-knot adorned with a crescent moon and a small stream of the river Ganga flowing from it, a third eye on the forehead above three horizontal lines of vibhuti (tripundra), blue throat (Neelkanth), a cobra (Vasuki) coiled around his neck, rudraksha garlands and armlets, spotted tiger-skin garment with a red cloth sash at the waist, holding a tall trishul with a small damaru and a red cloth tied to it; calm, compassionate and immensely powerful; snowy Mount Kailash behind."
+    },
+    {
+      "id": "parvati",
+      "name": "Mata Parvati",
+      "description": "Mata Parvati: graceful, serene divine mother goddess with warm fair complexion, kind eyes, red bindi and sindoor, long black hair, elegant red silk saree with gold border modestly draped over the shoulders, golden mukut and traditional jewellery, a lotus in hand; gentle compassionate smile."
+    },
+    {
+      "id": "himavan",
+      "name": "Raja Himavan",
+      "description": "King Himavan: majestic, noble mountain king in his late forties, fair complexion, strong regal build, thick dark beard streaked with silver, calm yet commanding eyes, tall ornate golden crown, rich ivory-and-gold royal silk dhoti and draped angavastra shawl, layered golden necklaces and armlets; dignified and loving father."
+    },
+    {
+      "id": "menaka",
+      "name": "Rani Menaka",
+      "description": "Queen Menaka: dignified royal mother and queen of Himavan in her forties, fair complexion, warm expressive eyes, red bindi and sindoor, dark hair in an elegant bun, modest royal maroon-and-gold silk saree draped traditionally over both shoulders and head, refined gold jewellery; graceful and maternal."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "जब स्वयं महादेव नट बनकर आए, तो भिक्षा में क्या माँगा?",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic low-angle hero shot inside the towering golden stone archway of an ancient Himalayan palace court at twilight. Shiva, in his mysterious wandering dancer disguise, stands poised holding a small wooden damaru, softly backlit by warm oil lamp glow and drifting snowy mountain mist. His serene face bears an enigmatic, gentle smile. Carved marble pillars lined with glowing brass diyas frame the majestic hall, mysterious and devotional mood, rich deep shadows and golden highlights, no text.",
+      "motion_prompt": "Slow confident low-angle push-in toward Shiva standing in the archway as golden mist swirls around his silhouette and his saffron shawl ripples gently in the cool mountain breeze. Warm lamplight flickers subtly across the stone carvings.",
+      "characters": [
+        "shiva"
+      ],
+      "attire_changes": [
+        {
+          "id": "shiva",
+          "attire": "disguised as a graceful wandering celestial dancer (nata) wearing a vibrant crimson-red silk dhoti with gold borders and a flowing saffron-orange shoulder shawl draped loosely around the neck concealing the blue throat, hair tied modestly with a saffron cloth band hiding the crescent moon and Ganga, simple sandalwood tilak covering the third eye, no cobra Vasuki, no tiger skin, and no trishul, rudraksha bead necklaces, golden ankle bells (ghungroo), a small brass horn (shringa) tucked at the waist sash, holding a small wooden damaru; serene wandering dancer appearance"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "राजा हिमवान के भव्य दरबार में एक रहस्यमय नट आए।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic wide establishing shot of the magnificent ancient stone-and-gold palace courtyard of King Himavan perched amidst towering snow-covered Himalayan peaks at golden dusk. Hundreds of brass oil lamps illuminate the carved marble floor and lofty pillared balconies draped with marigold garlands. Shiva, disguised as a wandering dancer, enters calmly across the open floor while Himavan sits on his high royal throne in the warm distance, epic cinematic scale and serene wonder, no text.",
+      "motion_prompt": "Sweeping crane-down camera move descending into the vast Himalayan courtyard, tracking gently forward toward Shiva as soft evening mist and golden petals drift across the glowing marble floor.",
+      "characters": [
+        "shiva",
+        "himavan"
+      ],
+      "attire_changes": [
+        {
+          "id": "shiva",
+          "attire": "disguised as a graceful wandering celestial dancer (nata) wearing a vibrant crimson-red silk dhoti with gold borders and a flowing saffron-orange shoulder shawl draped loosely around the neck concealing the blue throat, hair tied modestly with a saffron cloth band hiding the crescent moon and Ganga, simple sandalwood tilak covering the third eye, no cobra Vasuki, no tiger skin, and no trishul, rudraksha bead necklaces, golden ankle bells (ghungroo), a small brass horn (shringa) tucked at the waist sash, holding a small wooden damaru; serene wandering dancer appearance"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "लाल वस्त्र, पैरों में घुँघरू और हाथ में डमरू लिए।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic poetic detail cutaway shot of ornate golden ankle bells (ghungroo) resting softly on polished ancient marble scattered with marigold and pink rose petals, alongside the graceful fluttering hem of a crimson-and-gold silk dhoti. Soft shallow-depth bokeh reveals flickering brass oil lamps and warm golden dust motes floating inside the grand Himalayan court. Warm mystical evening lighting, rich cinematic textures, no text.",
+      "motion_prompt": "Smooth vertical tilt-up camera motion rising from the gleaming golden ankle bells and rose petals on the marble floor while warm lamp glow shimmers and tiny dust particles float lazily through the air.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "डमरू की थाप गूँजते ही उन्होंने अद्भुत नृत्य शुरू किया।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic medium-wide shot from a slightly low angle. Shiva, disguised as a graceful wandering dancer, holds an elegant classical dance stance at the center of the glowing palace courtyard, holding his wooden damaru aloft. His crimson silk dhoti and saffron shawl billow outward in majestic grace as warm shafts of golden lamp light pierce the cool twilight air, illuminating floating petals and mystical golden dust motes, no text.",
+      "motion_prompt": "Dynamic slow orbiting dolly shot circling gracefully around Shiva in his poised dance stance while his flowing crimson and saffron garments billow softly and shimmering golden light motes swirl majestically around him.",
+      "characters": [
+        "shiva"
+      ],
+      "attire_changes": [
+        {
+          "id": "shiva",
+          "attire": "disguised as a graceful wandering celestial dancer (nata) wearing a vibrant crimson-red silk dhoti with gold borders and a flowing saffron-orange shoulder shawl draped loosely around the neck concealing the blue throat, hair tied modestly with a saffron cloth band hiding the crescent moon and Ganga, simple sandalwood tilak covering the third eye, no cobra Vasuki, no tiger skin, and no trishul, rudraksha bead necklaces, golden ankle bells (ghungroo), a small brass horn (shringa) tucked at the waist sash, holding a small wooden damaru; serene wandering dancer appearance"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उनका दिव्य संगीत सुनकर पूरी सभा मंत्रमुग्ध हो गई।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic atmospheric medium shot looking past ornate glowing brass lamp stands toward an ancient Himalayan palace gallery filled with seated ancient courtiers and sages in traditional cream and saffron garments, seen softly in profile with serene awestruck expressions and folded hands. Subtle streams of warm golden light particles drift through the vaulted stone arches under a deep indigo twilight sky, peaceful musical enchantment, no text.",
+      "motion_prompt": "Gentle parallax tracking shot gliding past the glowing foreground brass lamps across the enchanted palace gallery as faint shimmering particles of golden light float gracefully through the air.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "माता पार्वती भी शांत भाव से उनका नृत्य निहारती रहीं।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic emotional medium close-up of Parvati standing gracefully beside a carved marble pillar on a draped Himalayan palace balcony decorated with marigold garlands. Her kind serene eyes gaze thoughtfully down toward the warmly lit courtyard below, with a calm gentle expression of quiet wonder. Soft golden lamplight illuminates her face against distant snowy mountain peaks glowing faintly in twilight blue, dignified and devotional, no text.",
+      "motion_prompt": "Slow intimate push-in toward Parvati as she gazes calmly downward into the courtyard, a soft evening breeze lifting loose strands of her dark hair and swaying the marigold garlands behind her.",
+      "characters": [
+        "parvati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "प्रसन्न राजा हिमवान और रानी मैना उन्हें रत्न देने लगे।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic regal medium two-shot of Himavan and Menaka seated together on a richly cushioned ivory-and-gold royal dais inside the ancient Himalayan court. Both smile warmly with generous delight, gesturing gracefully toward an ornate golden platter brimming with glowing jewels, pearls, and gold ornaments placed before them. Warm lamp light glints richly off their silk garments and carved golden throne, dignified noble atmosphere, no text.",
+      "motion_prompt": "Gentle dolly push-in toward Himavan and Menaka as they smile warmly and gesture graciously toward the gleaming platter of jewels, warm lamplight reflecting off the gold ornaments and silk fabrics.",
+      "characters": [
+        "himavan",
+        "menaka"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर नट ने शांत भाव से सारा धन लौटा दिया।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic medium shot inside the pillared marble court. Shiva, disguised as the wandering dancer, stands composedly before the royal dais where Himavan watches with curious surprise. The gleaming brass platter of gold and jewels rests untouched on the marble step between them as Shiva folds his hands calmly in peaceful refusal with a serene enigmatic expression. Warm amber torchlight and cool Himalayan twilight blend softly, no text.",
+      "motion_prompt": "Slow steady sideways tracking move framing Shiva and Himavan across the gleaming platter of jewels as Shiva remains serenely poised with folded hands and subtle golden dust motes drift slowly across the frame.",
+      "characters": [
+        "shiva",
+        "himavan"
+      ],
+      "attire_changes": [
+        {
+          "id": "shiva",
+          "attire": "disguised as a graceful wandering celestial dancer (nata) wearing a vibrant crimson-red silk dhoti with gold borders and a flowing saffron-orange shoulder shawl draped loosely around the neck concealing the blue throat, hair tied modestly with a saffron cloth band hiding the crescent moon and Ganga, simple sandalwood tilak covering the third eye, no cobra Vasuki, no tiger skin, and no trishul, rudraksha bead necklaces, golden ankle bells (ghungroo), a small brass horn (shringa) tucked at the waist sash, holding a small wooden damaru; serene wandering dancer appearance"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उन्होंने कहा, मुझे केवल आपकी पुत्री पार्वती भिक्षा में चाहिए।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic dramatic close-up of Shiva in his wandering dancer disguise looking steadily forward with calm, luminous, knowing eyes and a faint serene smile. Soft golden lamp glow catches the pale blue-grey tone of his skin and the rudraksha beads at his neck. The grand carved stone pillars of the palace court fade into moody mystical twilight bokeh speckled with tiny drifting golden sparkles, intensely captivating mood, no text.",
+      "motion_prompt": "Confident slow push-in toward Shiva's calm radiant eyes as a soft subtle silver-blue aura blooms gently behind his shoulders and warm lamplight shimmers across his serene smiling face.",
+      "characters": [
+        "shiva"
+      ],
+      "attire_changes": [
+        {
+          "id": "shiva",
+          "attire": "disguised as a graceful wandering celestial dancer (nata) wearing a vibrant crimson-red silk dhoti with gold borders and a flowing saffron-orange shoulder shawl draped loosely around the neck concealing the blue throat, hair tied modestly with a saffron cloth band hiding the crescent moon and Ganga, simple sandalwood tilak covering the third eye, no cobra Vasuki, no tiger skin, and no trishul, rudraksha bead necklaces, golden ankle bells (ghungroo), a small brass horn (shringa) tucked at the waist sash, holding a small wooden damaru; serene wandering dancer appearance"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "क्रोधित राजा हिमवान ने उन्हें तुरंत बाहर जाने को कहा।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic dramatic low-angle medium shot of Himavan rising sternly from his carved golden throne with furrowed brows and commanding royal displeasure, raising one arm firmly to point toward the grand arched palace doorway. Seated beside him, Menaka looks startled and worried, resting a hand gently over her heart. Long dramatic shadows stretch across the marble floor under flickering oil lamps, dignified epic tension, no text.",
+      "motion_prompt": "Slightly brisk low-angle push-in toward Himavan standing sternly and pointing toward the archway as his royal shawl sweeps back and Menaka shifts anxiously beside him in the flickering lamp light.",
+      "characters": [
+        "himavan",
+        "menaka"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तभी वे मुस्कुराकर दिव्य प्रकाश में वहीं अंतर्धान हो गए।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic awe-inspiring mystical vertical wide shot at the center of the grand Himalayan palace court. Shiva, in his wandering dancer disguise, stands peacefully with a serene gentle smile engulfed inside a towering radiant pillar of soft golden-white divine light and swirling celestial sparkles. High above within the luminous mist shimmers the subtle ethereal outline of a glowing silver crescent moon, wondrous and majestic, no text.",
+      "motion_prompt": "Majestic crane-up camera move rising through the luminous pillar of golden-white divine light as Shiva smiles peacefully and radiant sparkles swirl upward, his silhouette softly dissolving into glowing light particles.",
+      "characters": [
+        "shiva"
+      ],
+      "attire_changes": [
+        {
+          "id": "shiva",
+          "attire": "disguised as a graceful wandering celestial dancer (nata) wearing a vibrant crimson-red silk dhoti with gold borders and a flowing saffron-orange shoulder shawl draped loosely around the neck concealing the blue throat, hair tied modestly with a saffron cloth band hiding the crescent moon and Ganga, simple sandalwood tilak covering the third eye, no cobra Vasuki, no tiger skin, and no trishul, rudraksha bead necklaces, golden ankle bells (ghungroo), a small brass horn (shringa) tucked at the waist sash, holding a small wooden damaru; serene wandering dancer appearance"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पूरी सभा हैरान थी, पर माता पार्वती समझ गईं, वे महादेव थे।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic luminous emotional close-up of Parvati standing by the marble palace balcony bathed in soft fading golden-white light. A radiant, serene smile of profound devotion and recognition lights up her face as she gently folds her hands together in quiet reverence toward the starry Himalayan night sky. Distant snow-covered mountain peaks gleam softly under silver moonlight behind her, deeply devotional and peaceful, no text.",
+      "motion_prompt": "Gentle serene push-in toward Parvati as she raises her folded hands slightly in calm reverence with a glowing smile, while fading golden particles drift softly past her against the moonlit snowy peaks.",
+      "characters": [
+        "parvati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सच्ची भक्ति सदा पूर्ण होती है। जय माँ पार्वती, हर हर महादेव। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic serene epic closing landscape shot of majestic snow-capped Mount Kailash rising peacefully into a deep indigo sky streaked with soft golden dawn light and faint twinkling stars. In the crisp foreground on a carved ancient stone parapet rests a single glowing brass oil diya beside a fresh blooming pink lotus flower. Timeless, calm, reverent devotional mood, radiant natural beauty, no text.",
+      "motion_prompt": "Slow contemplative pull-back and slight upward crane move revealing the full grandeur of moonlit Mount Kailash above the glowing foreground brass diya and pink lotus as soft clouds drift silently around the sacred peak.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 10,
+    "dignity": 10,
+    "language_quality": 10,
+    "summary": "The script strictly adheres to the Shiva Purana (Rudra Samhita, Parvati Khand) narrative of Bhagwan Shiva appearing as a Nata (celestial dancer) at King Himavan's court. The language is respectful, using proper honorifics throughout. Word counts per scene are optimal for a short video, visual prompts are iconographically precise, and motion prompts are smooth and cinematic without policy violations."
+  },
+  "topic_id": "parvati-nat-roop",
+  "deity": "parvati"
+}
