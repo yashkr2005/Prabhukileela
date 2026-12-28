@@ -1,37 +1,35 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slot": 1,
-  "topic_id": "arjuna-drupad-dakshina",
-  "title": "गुरु दक्षिणा में मांगा राजा द्रुपद",
-  "youtube_title": "गुरु दक्षिणा में अर्जुन ने द्रुपद को बंदी बनाया | Mahabharat Katha #shorts",
-  "caption": "मित्रता में अहंकार विनाश का कारण बनता है और गुरुभक्ति से असंभव भी संभव होता है। स्रोत: महाभारत (आदि पर्व)",
+  "topic_id": "parvati-chandraghanta",
+  "title": "मस्तक पर घंटे जैसा अर्धचंद्र",
+  "youtube_title": "माँ चंद्रघंटा: मस्तक पर घंटे जैसा अर्धचंद्र क्यों? | नवरात्रि #shorts",
+  "caption": "माँ चंद्रघंटा के मस्तक पर घंटे जैसा अर्धचंद्र क्यों चमकता है? यह पावन रूप हमें सिखाता है कि सच्चा साहस हमेशा गहरी शांति के साथ चलता है। स्रोत: देवी कवच (मार्कंडेय पुराण परंपरा); पुराण परंपरा",
   "hashtags": [
-    "Mahabharat",
-    "Arjun",
-    "Dronacharya",
-    "GuruDakshina",
+    "MaaChandraghanta",
+    "माँचंद्रघंटा",
+    "Navratri",
+    "नवरात्रि",
+    "MataParvati",
+    "मातापार्वती",
+    "HarHarMahadev",
     "SanatanDharma",
     "Bhakti",
+    "DevotionalShorts",
     "HindiKahani",
-    "ShriKrishna",
-    "VedVyas",
-    "Shorts"
+    "Prabhulila"
   ],
-  "source": "महाभारत — आदि पर्व (संभव पर्व)",
-  "local_file": "output/2026-12-27/slot1/final_whatsapp.mp4",
-  "master": "output/2026-12-27/slot1/final_master.mp4",
+  "source": "देवी कवच (मार्कंडेय पुराण परंपरा); पुराण परंपरा",
+  "local_file": "output/2026-12-28/slot1/final_whatsapp.mp4",
+  "master": "output/2026-12-28/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": true,
-  "post_text": "शीर्षक: गुरु दक्षिणा में मांगा राजा द्रुपद\n\n── YouTube Shorts ──\nTitle: गुरु दक्षिणा में अर्जुन ने द्रुपद को बंदी बनाया | Mahabharat Katha #shorts\nDescription:\nजब गुरु द्रोणाचार्य ने गुरु दक्षिणा में पांचाल नरेश द्रुपद को मांगा, तब अर्जुन ने अपने अतुलनीय पराक्रम से द्रुपद को बंदी बनाकर गुरु चरणों में ला खड़ा किया। महाभारत आदि पर्व की प्रेरक कथा।\n\n── Instagram Reels ──\nमित्रता में अहंकार विनाश का कारण बनता है और गुरुभक्ति से असंभव भी संभव होता है। स्रोत: महाभारत (आदि पर्व)\n\n#Mahabharat #Arjun #Dronacharya #GuruDakshina #SanatanDharma #Bhakti #HindiKahani #ShriKrishna #VedVyas #Shorts\n\nस्रोत: महाभारत — आदि पर्व (संभव पर्व)\n",
-  "telegram_file": "output/2026-12-27/slot1/final_telegram.mp4",
+  "sent": false,
+  "post_text": "शीर्षक: मस्तक पर घंटे जैसा अर्धचंद्र\n\n── YouTube Shorts ──\nTitle: माँ चंद्रघंटा: मस्तक पर घंटे जैसा अर्धचंद्र क्यों? | नवरात्रि #shorts\nDescription:\nनवरात्रि के तीसरे दिन माँ चंद्रघंटा की आराधना होती है। पुराण परंपरा और मान्यता के अनुसार जानिए माता पार्वती ने यह स्वर्णिम, शांत और साहसी रूप क्यों धारण किया। स्रोत: देवी कवच (मार्कंडेय पुराण परंपरा); पुराण परंपरा।\n\n── Instagram Reels ──\nमाँ चंद्रघंटा के मस्तक पर घंटे जैसा अर्धचंद्र क्यों चमकता है? यह पावन रूप हमें सिखाता है कि सच्चा साहस हमेशा गहरी शांति के साथ चलता है। स्रोत: देवी कवच (मार्कंडेय पुराण परंपरा); पुराण परंपरा\n\n#MaaChandraghanta #माँचंद्रघंटा #Navratri #नवरात्रि #MataParvati #मातापार्वती #HarHarMahadev #SanatanDharma #Bhakti #DevotionalShorts #HindiKahani #Prabhulila\n\nस्रोत: देवी कवच (मार्कंडेय पुराण परंपरा); पुराण परंपरा\n",
+  "telegram_file": "output/2026-12-28/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
-    "duration": 69.467
-  },
-  "sent_to": [
-    "telegram"
-  ],
-  "sent_at": "2026-12-27T15:24:27.354801+05:30"
+    "duration": 59.233333
+  }
 }
