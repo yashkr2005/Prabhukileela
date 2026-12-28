@@ -25,12 +25,16 @@
   "master": "output/2026-12-28/slot3/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: नट बने महादेव, माँगी पार्वती\n\n── YouTube Shorts ──\nTitle: नट बनकर हिमवान के दरबार में नाचे महादेव | शिव पुराण कथा #shorts\nDescription:\nशिव पुराण की इस रहस्यमय कथा में भगवान शिव एक नट का रूप धरकर राजा हिमवान के दरबार में पहुँचे और भिक्षा में माता पार्वती को माँग लिया। यह पावन प्रसंग शिव पुराण की रुद्र संहिता (पार्वती खंड) से लिया गया है।\n\n── Instagram Reels ──\nजब स्वयं महादेव नट बनकर आए, तो उन्होंने धन-रत्न छोड़कर भिक्षा में क्या माँगा? यह कथा सिखाती है कि सच्चा प्रेम और समर्पण संसार के हर धन से ऊपर है। स्रोत: शिव पुराण — रुद्र संहिता (पार्वती खंड)\n\n#Mahadev #HarHarMahadev #MataParvati #ShivPurana #महादेव #पार्वती #शिवपुराण #SanatanDharma #Bhakti #HindiKahani #PrabhuLeela #Shorts #Reels\n\nस्रोत: शिव पुराण — रुद्र संहिता (पार्वती खंड)\n",
   "telegram_file": "output/2026-12-28/slot3/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 58.066667
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-28T19:27:28.685902+05:30"
 }
