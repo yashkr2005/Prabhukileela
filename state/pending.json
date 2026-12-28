@@ -24,12 +24,16 @@
   "master": "output/2026-12-28/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: मस्तक पर घंटे जैसा अर्धचंद्र\n\n── YouTube Shorts ──\nTitle: माँ चंद्रघंटा: मस्तक पर घंटे जैसा अर्धचंद्र क्यों? | नवरात्रि #shorts\nDescription:\nनवरात्रि के तीसरे दिन माँ चंद्रघंटा की आराधना होती है। पुराण परंपरा और मान्यता के अनुसार जानिए माता पार्वती ने यह स्वर्णिम, शांत और साहसी रूप क्यों धारण किया। स्रोत: देवी कवच (मार्कंडेय पुराण परंपरा); पुराण परंपरा।\n\n── Instagram Reels ──\nमाँ चंद्रघंटा के मस्तक पर घंटे जैसा अर्धचंद्र क्यों चमकता है? यह पावन रूप हमें सिखाता है कि सच्चा साहस हमेशा गहरी शांति के साथ चलता है। स्रोत: देवी कवच (मार्कंडेय पुराण परंपरा); पुराण परंपरा\n\n#MaaChandraghanta #माँचंद्रघंटा #Navratri #नवरात्रि #MataParvati #मातापार्वती #HarHarMahadev #SanatanDharma #Bhakti #DevotionalShorts #HindiKahani #Prabhulila\n\nस्रोत: देवी कवच (मार्कंडेय पुराण परंपरा); पुराण परंपरा\n",
   "telegram_file": "output/2026-12-28/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 59.233333
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-28T15:00:07.829384+05:30"
 }
