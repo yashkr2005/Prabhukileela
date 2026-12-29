@@ -115,6 +115,10 @@
   "made_by": "free",
   "sha256": "808d0eada2fc6a95"
  },
+ "honest_villager": {
+  "made_by": "free",
+  "sha256": "217530f9564c413c"
+ },
  "indra": {
   "made_by": "free",
   "sha256": "fb41de784d0dacc0"
@@ -194,6 +198,10 @@
  "rishi": {
   "made_by": "free",
   "sha256": "9deb960b5383229a"
+ },
+ "sadhu": {
+  "made_by": "free",
+  "sha256": "e5c9eba985fef2d3"
  },
  "sadhu_vaniya": {
   "made_by": "free",
