@@ -23,6 +23,10 @@
   "made_by": "free",
   "sha256": "d2ce60cbecc5f4f5"
  },
+ "bharata": {
+  "made_by": "free",
+  "sha256": "c05ad3be0602c978"
+ },
  "bhima": {
   "made_by": "free",
   "sha256": "6a848d691732aecf"
@@ -87,6 +91,10 @@
   "made_by": "free",
   "sha256": "18b4b914b3c1017d"
  },
+ "farmer_devotee": {
+  "made_by": "free",
+  "sha256": "b3d5d2876994aadd"
+ },
  "garuda": {
   "made_by": "free",
   "sha256": "7156cc7ee3a181a6"
@@ -146,6 +154,10 @@
  "menaka": {
   "made_by": "free",
   "sha256": "bbbe8e8b7f889608"
+ },
+ "mother_devotee": {
+  "made_by": "free",
+  "sha256": "b71f762634dee53e"
  },
  "nandi": {
   "made_by": "free",
@@ -214,6 +226,10 @@
  "sita": {
   "made_by": "free",
   "sha256": "efd2642cd9cf2bda"
+ },
+ "student_devotee": {
+  "made_by": "free",
+  "sha256": "fd69537553c6426d"
  },
  "sugriva": {
   "made_by": "free",
