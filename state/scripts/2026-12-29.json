@@ -1,0 +1,179 @@
+{
+  "title_hi": "सब पर राम तपस्वी राजा",
+  "youtube_title": "सब पर राम तपस्वी राजा — हनुमान चालीसा की पावन चौपाई का अर्थ #shorts",
+  "youtube_description": "श्री हनुमान चालीसा की सत्ताईसवीं चौपाई बताती है कि प्रभु श्रीराम सबके सम्राट होकर भी एक तपस्वी जैसा संयमित जीवन जीते हैं, और उनके हर कठिन कार्य को हनुमान जी ने अपनी निःस्वार्थ सेवा से सँवारा। स्रोत: श्री हनुमान चालीसा — चौपाई 27।",
+  "instagram_caption": "जो सम्राट होकर भी तपस्वी रहे, उनके हर काम हनुमान जी ने सँवारे। राम राज्य की असली नींव सेवा और संयम ही है। स्रोत: श्री हनुमान चालीसा — चौपाई 27",
+  "hashtags": [
+    "HanumanJi",
+    "हनुमानचालीसा",
+    "ShriRam",
+    "प्रभुश्रीराम",
+    "HanumanChalisa",
+    "SanatanDharma",
+    "Bhakti",
+    "RamRajya",
+    "Bajrangbali",
+    "HindiKahani",
+    "Devotional",
+    "Shorts"
+  ],
+  "source_citation": "श्री हनुमान चालीसा — चौपाई 27",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "hanuman",
+      "name": "हनुमान जी",
+      "description": "Lord Hanuman, the divine vanara deity: towering, powerfully muscular heroic build with tawny-brown skin and fine short fur, a noble vanara face with a gentle simian muzzle and deep, intense eyes, dark brown beard and long dark hair falling to the shoulders, white-and-red vertical tilak on the forehead, tall ornate golden mukut crown with a turquoise jewel and a golden halo ring behind his head, round golden earrings, a garland of white and red flowers with golden necklaces, golden armlets and wide golden bracelets, a red sash across the shoulder, an ornate golden belt with a round medallion over a teal-blue dhoti with a red waist cloth and red-and-gold borders, long tail, a massive ornate golden gada (mace) resting on his shoulder; radiant divine aura. Majestic and devotional, never comical."
+    },
+    {
+      "id": "rama",
+      "name": "प्रभु श्रीराम",
+      "description": "Lord Shri Rama: serene, resolute young prince with sky-blue (shyam) complexion, lotus-like eyes, calm gentle smile, white-and-red tilak on the forehead, long wavy black hair, tall ornate golden mukut crown with a radiant golden halo-ring behind it, golden earrings, white jasmine and pink-rose garland over layered golden necklaces, golden armlets and bracelets, yellow-gold silk dhoti with a saffron-orange angavastra and sash and an ornate golden waistband, golden greaves and sandals, a quiver of arrows on his back, holding the great bow Kodanda of dark polished wood with golden fittings; calm, divine and majestic."
+    },
+    {
+      "id": "sita",
+      "name": "माता सीता",
+      "description": "Mata Sita: graceful, serene young queen with fair complexion, kind gentle eyes, red bindi and sindoor, long braided black hair, modest red silk saree with gold border draped traditionally over both shoulders and head, elegant gold jewellery; an aura of purity and devotion."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "ऐसे सम्राट, जो राजसिंहासन पर भी किसी तपस्वी जैसे शांत थे।",
+      "visual_prompt": "Low-angle vertical shot inside the grand stone-and-gold royal court of Ayodhya at dawn, Prabhu Shri Rama seated serenely on an ornate golden throne, calm detached expression and gentle smile, golden sunlight streaming through tall carved pillars onto marble floors, warm devotional mood.",
+      "motion_prompt": "Slow majestic camera push-in toward Prabhu Shri Rama on the throne as warm sunbeams sweep across the royal hall and rose petals drift gently through the air.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "गोस्वामी तुलसीदास लिखते हैं, सब पर राम तपस्वी राजा, तिन के काज सकल तुम साजा।",
+      "visual_prompt": "Medium shot in an ancient stone temple courtyard bathed in golden morning light, Hanuman ji kneeling respectfully on one knee with palms joined in deep devotion, gazing upward with calm intense faith, glowing brass oil lamps and drifting incense smoke behind him.",
+      "motion_prompt": "Gentle circular orbit around Hanuman ji as his eyes remain fixed in devotion, incense smoke curls upward, and his flower garlands sway lightly in the morning breeze.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": "सब पर राम तपस्वी राजा, तिन के काज सकल तुम साजा"
+    },
+    {
+      "narration_hi": "अर्थात, तपस्वी राजा श्रीराम के सारे काम, हनुमान जी ने ही पूरे किए।",
+      "visual_prompt": "Medium-wide vertical shot of Prabhu Shri Rama standing serenely near a carved stone archway of the Ayodhya palace overlooking the Sarayu river at sunrise, calm meditative gaze, radiant divine aura around his crown, peaceful royal grandeur.",
+      "motion_prompt": "Smooth slow dolly-in toward Prabhu Shri Rama as his saffron angavastra flutters gently in the river breeze and golden morning light shimmers across the water behind him.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वनवास में प्रभु ने वल्कल पहनकर, कठिन तप जैसा जीवन जिया।",
+      "visual_prompt": "Wide establishing shot along a peaceful sunlit path in the ancient Dandakaranya forest, Prabhu Shri Rama walking calmly beneath towering banyan trees and dappled golden light, wearing simple saffron bark-cloth garments with no crown, calm resolute posture.",
+      "motion_prompt": "Steady tracking shot moving alongside Prabhu Shri Rama as he walks gracefully down the forest path, leaves rustling overhead and golden light rays shifting through the canopy.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [
+        {
+          "id": "rama",
+          "attire": "simple saffron-orange bark-cloth (valkal) dhoti and upper wrap, no crown, long wavy hair tied in a simple ascetic top-knot (jata), rudraksha beads, barefoot, holding the bow Kodanda and quiver of arrows"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "राजसिंहासन मिलने पर भी, उनके मन में वही त्याग और संयम रहा।",
+      "visual_prompt": "Emotional close-up of Prabhu Shri Rama seated in the royal palace of Ayodhya, wearing his golden crown and royal yellow-gold silk attire, serene compassionate eyes reflecting inner detachment and stillness, warm glowing diyas softly blurred in the background.",
+      "motion_prompt": "Slow intimate push-in on Prabhu Shri Rama as he blinks gently with a peaceful smile and warm diya flames flicker softly behind him.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "ऐसे तपस्वी प्रभु के हर काम का बीड़ा, हनुमान जी ने उठाया।",
+      "visual_prompt": "Dramatic low-angle hero shot of Hanuman ji soaring swiftly high above the deep turquoise ocean toward the distant golden coastline of Lanka, body streamlined in flight, fierce determined expression, golden gada on his shoulder, radiant aura trailing behind him.",
+      "motion_prompt": "Fast dynamic tracking camera flying alongside Hanuman ji as clouds rush past, sea spray shimmers far below, and his red sash and hair whip backward in the wind.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "विशाल समुद्र लाँघकर, उन्होंने माता सीता को खोजा और संदेश दिया।",
+      "visual_prompt": "Medium shot in the serene Ashoka Vatika garden at twilight beneath flowering ashoka trees, Mata Sita seated gracefully with a look of quiet hope and relief, while Hanuman ji bows humbly before her with folded hands, soft silvery moonlight and gentle twilight glow illuminating the grove.",
+      "motion_prompt": "Slow gentle dolly-in toward Mata Sita and Hanuman ji as Hanuman ji bows his head in reverence and pink ashoka blossoms drift slowly downward in the twilight breeze.",
+      "characters": [
+        "sita",
+        "hanuman"
+      ],
+      "attire_changes": [
+        {
+          "id": "sita",
+          "attire": "simple, unadorned pale yellow-ochre modest saree draped over both shoulders and head, hair tied in a simple single ascetic braid (ekaveni), bare of heavy royal jewellery, serene austere dignity, aura of purity and devotion."
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "फिर वानर सेना संग, समुद्र पर पावन राम सेतु बनाया।",
+      "visual_prompt": "Wide low-angle shot on a rocky ancient seashore at golden hour, Hanuman ji effortlessly lifting a massive carved boulder above his shoulder with focused devotion, a long stone bridge stretching across the foaming ocean waves into the horizon.",
+      "motion_prompt": "Sweeping crane-up camera rising past Hanuman ji as ocean waves crash against the rocks and golden sunlight sparkles across the growing stone bridge.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "संकट में, वे लक्ष्मण जी के लिए संजीवनी पर्वत उठा लाए।",
+      "visual_prompt": "Epic low-angle shot of Hanuman ji flying swiftly through a deep indigo starlit night sky, balancing the massive glowing Dronagiri mountain covered in luminous golden herbs on one raised palm, serene and unstoppable expression, golden aura blazing around him.",
+      "motion_prompt": "Rapid upward parallax camera tracking Hanuman ji as he streaks across the starry sky, glowing golden particles swirling off the mountain herbs and his sash billowing swiftly.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "विजय के बाद, अयोध्या में शुभ समाचार भी सबसे पहले पहुँचाया।",
+      "visual_prompt": "Wide joyful shot at golden sunrise above the grand stone-and-gold spires and banners of Ayodhya, Hanuman ji flying gracefully downward toward the sunlit city gates with a radiant joyful expression, clouds glowing orange and gold.",
+      "motion_prompt": "Smooth soaring camera gliding behind Hanuman ji toward the sunlit towers of Ayodhya as temple flags ripple in the morning wind and golden rays fan across the sky.",
+      "characters": [
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जैसे राजा श्रीराम तपस्वी हैं, वैसे ही उनके सेवक हनुमान जी निःस्वार्थ हैं।",
+      "visual_prompt": "Serene medium-wide shot inside the sunlit Ayodhya court, Prabhu Shri Rama seated calmly on the golden throne raising his right hand in blessing, while Hanuman ji sits humbly near the steps with folded hands and a blissful devoted smile.",
+      "motion_prompt": "Gentle slow push-in on Prabhu Shri Rama and Hanuman ji as golden light blooms softly behind the throne and flower petals float down around them.",
+      "characters": [
+        "rama",
+        "hanuman"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सेवा और संयम ही धर्म हैं। जय बजरंगबली, जय श्री राम। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Symbolic close-up on an ornate stone courtyard pedestal at dusk showing a brightly burning brass diya, a sacred tulsi plant, and fresh marigold garlands bathed in warm golden divine light, ancient temple pillars softly blurred behind.",
+      "motion_prompt": "Peaceful slow push-in toward the glowing brass diya as the flame dances gently, warm golden embers rise slowly, and soft light radiates outward.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 9,
+    "language_quality": 9,
+    "summary": "Approved. The script faithfully cites and reproduces Chaupai 27 of Shri Hanuman Chalisa verbatim, covers every thematic point and episode mentioned in the topic notes in accurate chronological order (including Hanuman ji delivering the victory news to Ayodhya), and maintains strong visual dignity and canonical iconography—including Mata Sita's modest Ashoka Vatika attire (ekaveni) and the traditional Rama Darbar composition. All word counts, honorifics, and motion prompts comply with channel standards. Only minor stylistic, spelling, and visual-precision refinements are suggested."
+  },
+  "topic_id": "hanuman-chalisa-tapasvi-raja",
+  "deity": "hanuman"
+}
