@@ -19,6 +19,10 @@
   "made_by": "free",
   "sha256": "a49bcd6e577c2b47"
  },
+ "bal_krishna": {
+  "made_by": "free",
+  "sha256": "82664851b2d3b3a3"
+ },
  "bal_sati": {
   "made_by": "free",
   "sha256": "d2ce60cbecc5f4f5"
@@ -270,5 +274,9 @@
  "vrikasur": {
   "made_by": "free",
   "sha256": "6e73e9fa7ed8ccee"
+ },
+ "yagya_brahmin": {
+  "made_by": "free",
+  "sha256": "431fd52345eca1d4"
  }
 }
