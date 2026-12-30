@@ -24,12 +24,16 @@
   "master": "output/2026-12-30/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: समुद्र में रातोरात बसी सोने की द्वारका\n\n── YouTube Shorts ──\nTitle: समुद्र के बीच रातों-रात कैसे बसी सोने की द्वारका? | Shri Krishna #shorts\nDescription:\nजरासंध के निरंतर आक्रमणों से प्रजा की रक्षा के लिए भगवान श्रीकृष्ण ने विश्वकर्मा द्वारा समुद्र में स्वर्णनगरी द्वारका का निर्माण कराया। योगबल से उन्होंने एक ही रात में मथुरा की सोती हुई प्रजा को द्वारका पहुँचाया। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 50)।\n\n── Instagram Reels ──\nएक ही रात में समुद्र के बीच कैसे बस गई सोने की द्वारका? भगवान श्रीकृष्ण हर संकट में अपने भक्तों की रक्षा स्वयं करते हैं। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 50)\n\n#ShriKrishna #श्रीकृष्ण #Dwarka #द्वारका #BhagavataPurana #SanatanDharma #Bhakti #HindiKahani #KrishnaLeela #PauranikKatha #Devotional #Shorts\n\nस्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 50)\n",
   "telegram_file": "output/2026-12-30/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 56.172
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-30T15:00:07.573293+05:30"
 }
