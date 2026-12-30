@@ -1,0 +1,172 @@
+{
+  "title_hi": "श्रीकृष्ण का सबसे प्रिय भक्त कौन?",
+  "youtube_title": "श्रीकृष्ण का सबसे प्रिय भक्त कौन? गीता 7.17 | Bhagavad Gita #shorts",
+  "youtube_description": "कुरुक्षेत्र में भगवान श्री कृष्ण ने अर्जुन को बताया कि चारों प्रकार के पुण्यात्मा भक्तों में निस्वार्थ और अनन्य ज्ञानी भक्त उन्हें सबसे प्रिय है। विदुर जी और उद्धव जी जैसे भक्तों की तरह जब प्रेम बिना किसी इच्छा के होता है, तो भगवान भी उतने ही प्रेम से भक्त को अपना लेते हैं। स्रोत: श्रीमद्भगवद्गीता — अध्याय 7, श्लोक 17।",
+  "instagram_caption": "क्या हम भगवान को केवल कुछ माँगने पर याद करते हैं? गीता सिखाती है कि निस्वार्थ प्रेम दोनों ओर से होता है, भगवान भी अपने ज्ञानी भक्त को अत्यंत प्रिय मानते हैं। स्रोत: श्रीमद्भगवद्गीता — अध्याय 7, श्लोक 17",
+  "hashtags": [
+    "BhagavadGita",
+    "ShriKrishna",
+    "भगवद्गीता",
+    "श्रीकृष्ण",
+    "GitaUpdesh",
+    "Bhakti",
+    "SanatanDharma",
+    "Vidura",
+    "Uddhava",
+    "HindiKahani",
+    "PrabhuLeela",
+    "Devotional",
+    "Shorts"
+  ],
+  "source_citation": "श्रीमद्भगवद्गीता — अध्याय 7, श्लोक 17",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "भगवान श्री कृष्ण",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura."
+    },
+    {
+      "id": "arjuna",
+      "name": "अर्जुन",
+      "description": "Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, short dark beard, focused determined eyes, long black hair, golden mukut with a small peacock feather, engraved silver-and-gold armour with shoulder guards, royal-blue and gold dhoti, golden bracers and greaves, sandals, a sword at the waist, holding the mighty bow Gandiva of dark polished wood with golden fittings, quivers of golden-fletched arrows on his back."
+    },
+    {
+      "id": "vidura",
+      "name": "महात्मा विदुर",
+      "description": "Mahatma Vidura: wise, humble elder statesman of Hastinapur in his late fifties, warm wheatish complexion, calm compassionate eyes, neatly trimmed grey beard and hair tied back with a modest tilak on his forehead, simple cream-white silk dhoti and a muted saffron-gold shawl draped modestly over his shoulders, rudraksha mala around his neck; serene, dignified, deeply devoted expression."
+    },
+    {
+      "id": "uddhava",
+      "name": "भक्त उद्धव",
+      "description": "Bhakt Uddhava: noble, learned Yadava minister and devoted disciple of Shri Krishna, in his late thirties, fair-wheatish complexion, gentle intelligent eyes, short dark beard, curly black hair beneath a modest golden-bordered silk headband, wearing a refined ivory-and-gold dhoti with a soft sky-blue silk angavastra draped over his shoulders, white-and-red vertical tilak, subtle gold armlets and tulsi garland; composed, deeply loving expression."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "क्या हम भगवान को केवल कुछ माँगने पर याद करते हैं?",
+      "visual_prompt": "Cinematic 9:16 vertical close-up shot inside an ancient carved stone temple at dawn. A warm brass clay diya flickers gently on a stone ledge beside a fresh pink lotus and marigold petals, with soft golden sunbeams slanting across textured sandstone pillars and drifting incense haze. Peaceful, contemplative devotional mood, hyper-realistic epic 3D film lighting, no text or logos.",
+      "motion_prompt": "Slow confident push-in toward the glowing lotus beside the diya flame as warm morning light beams sweep gently across swirling incense wisps and floating golden dust motes.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जानिए, श्रीकृष्ण को अपने सभी भक्तों में सबसे प्रिय कौन है?",
+      "visual_prompt": "Low-angle heroic 9:16 vertical medium close-up of Bhagwan Shri Krishna standing serenely under a luminous golden sunrise sky over the plains of Kurukshetra. He looks forward with compassionate lotus eyes and a gentle knowing smile, radiant golden aura softly illuminating his face and peacock feather crown. Epic mythological film look, crisp depth of field, no text.",
+      "motion_prompt": "Smooth slow crane up and subtle push-in toward Bhagwan Shri Krishna as his garments and peacock feather sway lightly in the breeze and golden halo rays bloom softly behind him.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कुरुक्षेत्र में श्रीकृष्ण ने अर्जुन को अपनी भक्ति का गहरा रहस्य सुनाया।",
+      "visual_prompt": "Wide establishing 9:16 vertical shot of the vast ancient battlefield of Kurukshetra in golden morning haze, distant army silhouettes and fluttering banners softened by atmosphere. In the foreground on a grand carved wooden chariot, Bhagwan Shri Krishna turns calmly toward Arjuna with his right hand raised in a gentle teaching gesture, while Arjuna stands attentively with his bow lowered and a thoughtful expression. Warm amber sunrise lighting, cinematic epic realism, no text.",
+      "motion_prompt": "Slow parallax dolly past the ornate chariot edge revealing Bhagwan Shri Krishna and Arjuna in conversation while distant flags ripple briskly in the wind and dust drifts across the glowing horizon.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तब श्रीकृष्ण ने बताया, चार प्रकार के पुण्यात्मा मुझे भजते हैं।",
+      "visual_prompt": "Medium 9:16 vertical two-shot aboard the golden chariot at Kurukshetra. Bhagwan Shri Krishna faces Arjuna calmly with his right hand gently lifted in a reassuring teaching mudra, serene smile on his face, while Arjuna leans slightly forward listening with deep reverence and focused eyes. Dramatic golden morning clouds sweep across the sky behind them, rich 3D cinematic shading, no text.",
+      "motion_prompt": "Gentle orbital camera drift from Arjuna's shoulder toward Bhagwan Shri Krishna as silk sashes flutter smoothly in the warm wind and sunlight shifts across the sky.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दुखी, जिज्ञासु, धन चाहने वाले, और चौथे, सच्चे ज्ञानी भक्त।",
+      "visual_prompt": "Poetic 9:16 vertical overhead-angled shot along broad ancient stone temple steps in warm twilight, displaying four lit brass oil diyas arranged in an ascending diagonal curve surrounded by jasmine and marigold blossoms. The highest fourth diya glows noticeably brighter with pure golden radiance, casting serene warm reflections across the ancient stone. Reverent symbolic atmosphere, hyper-realistic film render, no text.",
+      "motion_prompt": "Graceful tracking glide moving upward past the first three flickering diyas to linger on the brightest fourth lamp as soft flower petals and golden light embers drift upward.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "फिर श्रीकृष्ण ने अपने सबसे प्रिय भक्त का रहस्य बताया।",
+      "visual_prompt": "Emotional 9:16 vertical close-up of Bhagwan Shri Krishna framed against parting golden clouds and rays of heavenly light. His face radiates warmth, quiet wisdom, and boundless affection, with a serene subtle smile and shimmering golden bokeh around his jewelled crown. Big-budget epic mythological cinematography, no text.",
+      "motion_prompt": "Confident slow push-in toward Bhagwan Shri Krishna's serene eyes while luminous golden light particles swirl gently and bright cloud rays slowly sweep overhead.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते। प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः।",
+      "visual_prompt": "Majestic low-angle 9:16 vertical hero shot of Bhagwan Shri Krishna standing tall on the chariot with his right hand lifted in a calm teaching mudra as radiant beams of golden sunlight pour straight down from parting skies onto him, illuminating Arjuna standing beside him looking up in reverent awe. Sweeping epic atmosphere over ancient Kurukshetra, rich volumetric light rays, hyper-realistic 3D film quality, no text.",
+      "motion_prompt": "Slow majestic crane up and subtle push-in as dazzling heavenly sunbeams bloom behind Bhagwan Shri Krishna, silk cloth billows gracefully, and glowing golden particles rise skyward.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [],
+      "shloka": "तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते। प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः॥"
+    },
+    {
+      "narration_hi": "अर्थात् अनन्य भक्ति वाला ज्ञानी श्रेष्ठ है; प्रभु और वह एक-दूसरे को अत्यंत प्रिय हैं।",
+      "visual_prompt": "Symbolic 9:16 vertical close-up of two radiant blooming pink lotuses floating side by side on mirror-still sacred water at golden sunrise. Warm liquid gold light shimmers across both petals and their twin reflections blend harmoniously beneath the surface, surrounded by faint glowing mist. Peaceful divine mood, hyper-realistic cinematic render, no text.",
+      "motion_prompt": "Gentle low dolly glide over the tranquil water surface toward the two lotuses as soft concentric ripples radiate outward and golden morning mist drifts past.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "ऐसा भक्त बिना माँगे, सच्ची समझ और प्रेम से भगवान को भजता है।",
+      "visual_prompt": "Timeless 9:16 vertical wide-medium shot of a humble elderly Indian farmer in a simple traditional cream dhoti and cotton shoulder cloth standing peacefully beneath an ancient banyan tree beside a small stone village shrine surrounded by golden swaying wheat fields at sunrise. His eyes are softly closed and hands are folded in calm gratitude, asking for nothing. Golden sunbeams filter through dense banyan leaves, warm devotional realism, no text.",
+      "motion_prompt": "Slow sweeping pan past sunlit banyan leaves toward the peaceful folded-hands silhouette as wheat stalks sway gently in the morning breeze and soft sun rays filter through the canopy.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जैसे विदुर जी ने बिना स्वार्थ के, केवल प्रेम से श्रीकृष्ण को भजा।",
+      "visual_prompt": "Warm intimate 9:16 vertical medium two-shot inside the sunlit courtyard of Mahatma Vidura's humble ancient wooden cottage with earthen pots, hanging marigold garlands, and soft morning sunbeams. Mahatma Vidura stands with folded hands smiling warmly with tender joyful eyes, and Bhagwan Shri Krishna stands opposite looking back at him with a radiant affectionate smile. Deep mutual love, hyper-realistic epic film look, no text.",
+      "motion_prompt": "Gentle lateral dolly framing both Bhagwan Shri Krishna and Mahatma Vidura smiling lovingly at one another as golden courtyard sunlight and marigold garlands sway softly in the breeze.",
+      "characters": [
+        "krishna",
+        "vidura"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उद्धव जी जैसे ज्ञानी भक्तों को श्रीकृष्ण भी उतना ही प्रेम करते हैं।",
+      "visual_prompt": "Serene 9:16 vertical medium two-shot on an ancient sandstone riverside ghat overlooking the calm Yamuna river at golden dusk, glowing oil lamps reflecting in the water behind them. Bhakt Uddhava stands reverently with folded hands gazing warmly at Bhagwan Shri Krishna, who smiles back gently with deep loving grace and calm radiance. Warm orange-and-gold sunset glow, cinematic realism, no text.",
+      "motion_prompt": "Slow smooth arc around Bhakt Uddhava and Bhagwan Shri Krishna as they exchange quiet affectionate smiles, river reflections shimmer below, and dusk petals float gracefully through the air.",
+      "characters": [
+        "krishna",
+        "uddhava"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "निस्वार्थ प्रेम करें, भगवान भी आपको प्रेम करेंगे। जय श्री कृष्ण। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Inspiring 9:16 vertical medium close-up of Bhagwan Shri Krishna bathed in warm heavenly golden light against softly glowing dusk clouds and floating marigold petals. His lotus eyes shine directly forward with boundless kindness, a serene affectionate smile, and his right hand gently raised in abhaya blessing mudra. Radiant halo behind his peacock feather crown, majestic devotional film finale, no text.",
+      "motion_prompt": "Slow reverent push-in toward Bhagwan Shri Krishna's smiling radiant face as his golden halo expands luminously, silk garments ripple gently, and drifting golden petals swirl past the frame.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 8,
+    "summary": "यह स्क्रिप्ट श्रीमद्भगवद्गीता 7.17 के प्रति पूर्णतः प्रामाणिक, मर्यादित और संवेदनशील है। श्लोक अक्षरशः सही है, सभी नोट्स (वक्ता, निस्वार्थ प्रेम, उद्धव-विदुर के उदाहरण और परस्पर मुस्कुराने के दृश्य) का सटीक पालन हुआ है, तथा दृश्यों की आइकनोग्राफी और गति-निर्देश गरिमामय व व्यावहारिक हैं। केवल भाषा-प्रवाह, ‘नित्ययुक्त’ के भावार्थ और एक दृश्य-विवरण की मामूली कमियों को सुधारने के सुझाव दिए गए हैं; कोई भी गंभीर या बड़ी त्रुटि नहीं है, अतः स्क्रिप्ट स्वीकृत की जाती है।"
+  },
+  "topic_id": "gita-7-17",
+  "deity": "gita"
+}
