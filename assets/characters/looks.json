@@ -59,6 +59,10 @@
   "made_by": "free",
   "sha256": "bf3b42b844c5e242"
  },
+ "buddha": {
+  "made_by": "free",
+  "sha256": "fe1d4b22c80ab180"
+ },
  "daksha": {
   "made_by": "free",
   "sha256": "0de07163ad6ecca6"
@@ -139,6 +143,10 @@
   "made_by": "free",
   "sha256": "f6078f2b5c8ee47b"
  },
+ "kalki": {
+  "made_by": "free",
+  "sha256": "1910ad515d5105f0"
+ },
  "karna": {
   "made_by": "user",
   "sha256": "6cfd5e17dfd33d66"
@@ -182,6 +190,14 @@
  "narakasura": {
   "made_by": "free",
   "sha256": "187017b008d042c2"
+ },
+ "narasimha": {
+  "made_by": "free",
+  "sha256": "d33df786296f6914"
+ },
+ "parashurama": {
+  "made_by": "free",
+  "sha256": "c3fbbea61018cba3"
  },
  "parvati": {
   "made_by": "free",
@@ -266,6 +282,10 @@
  "valmiki": {
   "made_by": "free",
   "sha256": "d64f9f1b63209ce4"
+ },
+ "vamana": {
+  "made_by": "free",
+  "sha256": "bca2bd16c2db6308"
  },
  "vasishtha": {
   "made_by": "free",

@@ -1,0 +1,231 @@
+{
+  "title_hi": "मत्स्य से कल्कि तक दस अवतार",
+  "youtube_title": "दस अवतार और दस अमर संदेश | Shri Hari Vishnu Dashavatara #shorts",
+  "youtube_description": "मत्स्य से लेकर कल्कि तक, पुराण और भक्ति परंपरा के दस अवतार हमें हर युग के लिए धर्म, धैर्य, करुणा और आशा का अमर संदेश देते हैं। जयदेव कृत गीत गोविंद के दशावतार स्तोत्र की पावन परंपरा पर आधारित श्री हरि की यह भव्य झलक अवश्य देखें। जय श्री हरि।",
+  "instagram_caption": "पुराणों और भक्ति परंपरा के दस अवतार केवल कथाएँ नहीं, हर युग में जीने का अमर संदेश हैं। जब-जब धर्म घटता है, श्री हरि किसी न किसी रूप में स्वयं आते हैं। स्रोत: पुराण परंपरा; जयदेव कृत गीत गोविंद का दशावतार स्तोत्र ('प्रलयपयोधिजले')",
+  "hashtags": [
+    "Dashavatara",
+    "दशावतार",
+    "ShriHariVishnu",
+    "विष्णु",
+    "SanatanDharma",
+    "Bhakti",
+    "प्रभुलीला",
+    "Gita",
+    "HindiKahani",
+    "Mythology",
+    "JaiShriHari",
+    "Shorts"
+  ],
+  "source_citation": "पुराण परंपरा; जयदेव कृत गीत गोविंद का दशावतार स्तोत्र ('प्रलयपयोधिजले')",
+  "music_mood": "epic",
+  "characters": [
+    {
+      "id": "vishnu",
+      "name": "श्री हरि विष्णु",
+      "description": "Lord Vishnu: serene supreme deity with blue complexion and exactly four arms. Upper right hand holds the spinning golden Sudarshan Chakra, upper left the white Panchajanya conch, lower right a pink lotus, lower left the Kaumodaki gada. Tall golden kirit-mukut, yellow silk pitambar, Kaustubha gem and vanamala garland, Shrivatsa mark on the chest; calm benevolent smile; divine light."
+    },
+    {
+      "id": "matsya",
+      "name": "मत्स्य अवतार",
+      "description": "Matsya Avatar: majestic divine incarnation combining the gleaming golden-blue body of a giant fish below the waist with the regal sky-blue upper torso of Lord Vishnu having four arms holding a chakra, conch, lotus and gada, tall golden kirit-mukut, ornate golden jewellery, calm noble eyes and serene smile, radiant divine aura."
+    },
+    {
+      "id": "kurma",
+      "name": "कूर्म अवतार",
+      "description": "Kurma Avatar: colossal serene divine incarnation featuring an ornate golden-brown cosmic tortoise shell below and the sky-blue upper torso of Lord Vishnu having four arms holding a chakra, conch, lotus and gada, tall golden crown, tranquil resolute expression and golden glowing aura."
+    },
+    {
+      "id": "varaha",
+      "name": "वराह अवतार",
+      "description": "Varaha Avatar: towering majestic incarnation with a noble divine boar head having strong curved ivory tusks, radiant dark blue-grey skin, powerful heroic torso wearing a tall golden mukut, yellow silk pitambar dhoti, vanamala garland, four arms holding the Sudarshan Chakra, Panchajanya conch, lotus and gada, serene protective eyes and golden divine aura."
+    },
+    {
+      "id": "narasimha",
+      "name": "नरसिंह अवतार",
+      "description": "Narasimha Avatar: awesome majestic divine protector with a regal golden-maned lion head and noble intense eyes, powerful muscular golden-skinned torso with four arms, tall golden kirit-mukut, ornate golden jewellery, yellow silk pitambar and red waist sash, radiating blazing golden light; fierce yet deeply compassionate toward devotees, dignified and never grotesque."
+    },
+    {
+      "id": "vamana",
+      "name": "वामन अवतार",
+      "description": "Vamana Avatar: serene radiant young brahmachari sage boy of short stature with glowing fair-golden complexion, shaven head with a traditional shikha, gentle knowing smile, white-and-red tilak, simple saffron-yellow dhoti and sacred thread, carrying a traditional wooden kamandalu water pot and a palm-leaf umbrella; humble, pure and divinely luminous."
+    },
+    {
+      "id": "parashurama",
+      "name": "परशुराम अवतार",
+      "description": "Parashurama: dignified fiercely resolute sage-warrior with radiant golden-wheatish complexion, long matted dark hair tied in a top-knot, thick dark beard, forehead tilak, muscular ascetic build, saffron-orange robes with a deerskin sash, rudraksha garland, holding a gleaming divine parashu battle axe in his right hand and a bow slung over his shoulder; aura of fearless righteous strength."
+    },
+    {
+      "id": "rama",
+      "name": "प्रभु श्रीराम",
+      "description": "Lord Shri Rama: serene, resolute young prince with sky-blue (shyam) complexion, lotus-like eyes, calm gentle smile, white-and-red tilak on the forehead, long wavy black hair, tall ornate golden mukut crown with a radiant golden halo-ring behind it, golden earrings, white jasmine and pink-rose garland over layered golden necklaces, golden armlets and bracelets, yellow-gold silk dhoti with a saffron-orange angavastra and sash and an ornate golden waistband, golden greaves and sandals, a quiver of arrows on his back, holding the great bow Kodanda of dark polished wood with golden fittings; calm, divine and majestic."
+    },
+    {
+      "id": "krishna",
+      "name": "भगवान श्रीकृष्ण",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura."
+    },
+    {
+      "id": "balarama",
+      "name": "बलराम जी",
+      "description": "Balarama ji: tall noble powerfully built divine brother with radiant fair complexion, serene compassionate eyes, long curly dark hair, white-and-red tilak, tall golden mukut crown, royal-blue silk dhoti with a golden angavastra, ornate golden jewellery and floral garland, carrying a sturdy ornate golden hala (plough) resting on his shoulder; symbol of calm strength and selfless service."
+    },
+    {
+      "id": "buddha",
+      "name": "गौतम बुद्ध जी",
+      "description": "Gautam Buddha: serene luminous enlightened sage with radiant warm golden complexion, elongated earlobes, gentle downcast compassionate eyes, peaceful half-smile, tightly curled dark hair with ushnisha crown, modest saffron-orange monastic robe draped gracefully over the body, soft golden halo behind the head; calm, dignified and radiating boundless compassion."
+    },
+    {
+      "id": "kalki",
+      "name": "कल्कि अवतार",
+      "description": "Kalki Avatar: radiant majestic future warrior avatar with luminous sky-blue and golden complexion, resolute noble face, tall ornate golden mukut crown, shining golden-and-white royal armour with a flowing saffron-red cape, riding a magnificent pure white celestial horse adorned with golden ornaments, holding a glowing sword of pure divine light; heroic symbol of hope."
+    },
+    {
+      "id": "prahlad",
+      "name": "भक्त प्रह्लाद",
+      "description": "Bhakt Prahlad: serene boy of about 8, fair complexion, peaceful devoted face with folded hands, tilak on forehead, simple yellow dhoti and tulsi mala."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "पुराणों और भक्ति परंपरा में, श्री हरि के दस अवतार क्या सिखाते हैं?",
+      "visual_prompt": "Wide cosmic establishing vertical 9:16 shot of Shri Hari Vishnu floating serenely in luminous celestial space above a glowing tranquil Ocean of Milk under swirling nebula stars, golden concentric rays radiating behind him like a grand cosmic mandala, ultra-realistic epic mythological cinematography, rich indigo and radiant gold lighting, no text.",
+      "motion_prompt": "A confident camera push-in glides toward Vishnu as golden light rays expand behind him and cosmic stardust drifts steadily across the shimmering ocean waves below.",
+      "characters": [
+        "vishnu"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पहला, मत्स्य अवतार। प्रलय में ज्ञान और वेदों की रक्षा करो।",
+      "visual_prompt": "Dramatic ocean-level low-angle vertical 9:16 shot of Matsya Avatar rising powerfully through towering storm-lit waves of the great cosmic flood, golden rays piercing dark thunderclouds to illuminate ancient glowing palm-leaf scriptures hovering safely inside a bubble of golden light before him, heroic serene expression, hyper-realistic epic lighting, no text.",
+      "motion_prompt": "The camera sweeps upward from the churning dark sea toward Matsya as sea spray flies in slow motion, golden lightning glows behind the clouds, and the haloed aura radiates around him.",
+      "characters": [
+        "matsya"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दूसरा, कूर्म अवतार। कठिन समय में धैर्य से भार उठाओ।",
+      "visual_prompt": "Majestic split-horizon vertical 9:16 shot of Kurma Avatar steady and unshakable in churning turquoise-blue ocean waters, effortlessly balancing the towering ancient stone Mountain Mandara upon his glowing golden tortoise shell, golden foam and misty sunlight streaming through epic storm clouds above, serene steadfast mood, ultra-realistic 3D cinema, no text.",
+      "motion_prompt": "A slow orbital camera move pans around the vast steadiness of Kurma while turbulent waves surge past his shell and golden sunbeams cut down through swirling mist.",
+      "characters": [
+        "kurma"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तीसरा, वराह अवतार। धरती और धर्म की सदैव रक्षा करो।",
+      "visual_prompt": "Heroic low-angle vertical 9:16 shot of Varaha Avatar emerging triumphantly from deep shimmering cosmic ocean waters, gently cradling the luminous blue-green sphere of Earth safely upon his curved ivory tusks, radiant golden sunrise breaking through billowing clouds behind him, deeply dignified protective expression, epic mythological realism, no text.",
+      "motion_prompt": "The camera cranes smoothly upward following Varaha rising from the ocean as cascading streams of sunlit water pour down around him and a warm golden glow illuminates the floating Earth.",
+      "characters": [
+        "varaha"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "चौथा, भगवान नरसिंह। भक्त की पुकार पर प्रभु स्वयं आते हैं।",
+      "visual_prompt": "Grand medium-wide vertical 9:16 shot inside a sunlit ancient stone palace courtyard at dramatic golden twilight, Narasimha Avatar standing protectively in blazing golden light emerging from a grand split stone pillar behind him while young Bhakt Prahlad stands calmly in the foreground with folded hands and peaceful devotion, glowing ember particles drifting in the air, powerful yet completely serene and non-violent, no text.",
+      "motion_prompt": "The camera pushes dynamically forward past Bhakt Prahlad toward Narasimha as brilliant amber sunbeams burst from the glowing pillar and golden dust motes swirl across the ancient courtyard.",
+      "characters": [
+        "narasimha",
+        "prahlad"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पाँचवाँ, वामन अवतार। अहंकार का समर्पण ही सच्ची मुक्ति है।",
+      "visual_prompt": "Dramatic low-angle upward vertical 9:16 shot inside a grand ancient Vedic palace hall lit by glowing yajna fire altars, Vamana Avatar smiling with serene cosmic majesty as brilliant starlight ripples upward from beneath him toward a glowing golden sky portal above the marble pillars, timeless epic mythological look, no text.",
+      "motion_prompt": "The camera tilts majestically upward from the glowing yajna flames past Vamana's serene figure as golden celestial rings and shimmering stardust ascend swiftly toward the open sky.",
+      "characters": [
+        "vamana"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "छठा, भगवान परशुराम। अन्याय के विरुद्ध निर्भय होकर खड़े हो।",
+      "visual_prompt": "Heroic low-angle vertical 9:16 shot of Parashurama standing firm atop a rugged ancient mountain cliff at blazing saffron dawn, gripping his gleaming golden-edged parashu axe aloft against swirling mountain mist and piercing shafts of warm sunlight, resolute noble face filled with righteous courage, ultra-realistic 3D film look, no text.",
+      "motion_prompt": "A steady tracking dolly sweeps past rocky cliffside mist toward Parashurama as winds whip his saffron robes and dark hair across glowing beams of morning light.",
+      "characters": [
+        "parashurama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सातवाँ, प्रभु श्रीराम। हर कठिन स्थिति में मर्यादा निभाओ।",
+      "visual_prompt": "Majestic medium hero vertical 9:16 shot of Prabhu Shri Rama standing serenely on a carved ancient stone terrace overlooking distant glowing spires of Ayodhya at sunrise, holding the great bow Kodanda gracefully at his side, warm golden light outlining his radiant halo and calm righteous smile, drifting marigold petals in the gentle breeze, hyper-realistic epic aesthetic, no text.",
+      "motion_prompt": "A slow dignified push-in glides toward Shri Rama as sunrise rays sweep across the palace horizon, golden garlands sway softly, and marigold petals drift across the sunlit frame.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "आठवाँ, भगवान श्रीकृष्ण। प्रेम और निष्काम कर्मयोग का मार्ग चुनो।",
+      "visual_prompt": "Emotional luminous medium close-up vertical 9:16 shot of Bhagwan Shri Krishna standing peacefully amidst soft golden twilight rays with ancient lotus ponds glowing softly behind him, holding his golden flute with a gentle knowing smile and warm serene eyes, delicate golden particles floating around his peacock feather mukut, ultra-realistic mythological cinema, no text.",
+      "motion_prompt": "The camera arcs gracefully closer to Shri Krishna as golden aura particles float gently through the evening haze and his silk dupatta ripples in a warm soft breeze.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "नौवाँ, बलराम जी का बल और सेवा। जयदेव परंपरा में बुद्ध जी की करुणा।",
+      "visual_prompt": "Balanced symmetrical medium-wide vertical 9:16 tableau beneath a serene golden-blue twilight sky: on the left stands Balarama ji in calm nobility resting his golden plough upon his shoulder, and on the right sits Gautam Buddha ji gracefully upon a blooming pink lotus radiating peaceful golden compassion, soft glowing clouds uniting both sides in equal dignity and harmony, ultra-realistic epic art, no text.",
+      "motion_prompt": "A gentle sweeping dolly glides subtly across the serene sky as soft golden lotus petals drift across both figures and luminous halos pulse calmly behind them.",
+      "characters": [
+        "balarama",
+        "buddha"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दसवाँ, कल्कि अवतार। गहरे अंधेरे में भी भविष्य की आशा रखो।",
+      "visual_prompt": "Epic wide low-angle vertical 9:16 shot across a vast misty ancient plain as dark storm clouds dramatically part into brilliant golden dawn rays, Kalki Avatar riding a majestic pure white celestial horse surging forward and raising a glowing sword of pure golden light toward the bright horizon, awe-inspiring hopeful atmosphere, hyper-realistic cinematic 3D, no text.",
+      "motion_prompt": "A thrilling fast tracking shot glides beside Kalki on his white horse galloping gracefully forward as his saffron cape whips back and dawn light bursts cleanly through parting dark clouds.",
+      "characters": [
+        "kalki"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "गीता का भाव है, जब जब धर्म घटता है, श्री हरि आते हैं।",
+      "visual_prompt": "Breathtaking celestial wide vertical 9:16 shot of Sheshashayi Vishnu reclining peacefully upon the massive golden coils of the serene multi-hooded cosmic serpent Ananta Shesha floating on the calm luminous Ocean of Milk, glowing white and pink lotuses drifting across mirror-like golden waters under a starry indigo heavens, profound timeless majesty, no text.",
+      "motion_prompt": "A slow majestic crane-up glides smoothly above Sheshashayi Vishnu as gentle concentric ripples spread across the glowing milky ocean and celestial golden motes rise toward the starry cosmos.",
+      "characters": [
+        "vishnu"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हर युग में भगवान आते हैं। जय श्री हरि। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Majestic pullback wide vertical 9:16 concluding shot of Sheshashayi Vishnu resting peacefully on the Ocean of Milk as an immense blazing golden sunrise blooms across the endless celestial horizon, illuminating swirling cosmic clouds in saffron, gold, and serene deep blue, transcendent devotional atmosphere, ultra-realistic epic look, no text.",
+      "motion_prompt": "The camera pulls smoothly backward and upward into the glowing sky while golden light floods steadily across the peaceful ocean waters and delicate radiant sparks fade upwards.",
+      "characters": [
+        "vishnu"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 8,
+    "summary": "यह स्क्रिप्ट शास्त्रीय मर्यादा, परंपरा के सम्मान और दृश्य गरिमा की दृष्टि से अत्यंत संतुलित और उच्च गुणवत्ता की है। दसों अवतारों का क्रम, प्रत्येक का एक पंक्ति का संदेश, जयदेव परंपरा में बुद्ध जी का सम्मानपूर्ण उल्लेख और अंत में गीता 4.7 का भाव तथा शेषशायी विष्णु का दृश्य विषय के सभी निर्देशों का ईमानदारी से पालन करते हैं। कोई भी गंभीर (critical) या प्रमुख (major) त्रुटि नहीं है—केवल भाषा, योजक चिह्न, स्रोत विवरण की सूक्ष्म स्पष्टता और दो दृश्यों की AI-विजुअल स्पष्टता के लिए छोटे सुझाव दिए गए हैं। प्रकाशन के लिए स्वीकृत (approved: true)।"
+  },
+  "topic_id": "vishnu-dashavatar",
+  "deity": "vishnu"
+}
