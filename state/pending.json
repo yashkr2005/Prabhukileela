@@ -22,12 +22,16 @@
   "master": "output/2026-12-31/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: दर्पण में सफ़ेद बाल, राजतिलक की घोषणा\n\n── YouTube Shorts ──\nTitle: दर्पण में सफ़ेद बाल देख राजा दशरथ ने क्या किया? #shorts\nDescription:\nजब राजा दशरथ ने दर्पण में अपना सफ़ेद बाल देखा, तो उन्होंने प्रभु श्रीराम को युवराज बनाने और राजतिलक की घोषणा का निर्णय लिया। जानिए श्रीरामचरितमानस के अयोध्याकांड का यह पावन प्रसंग।\n\n── Instagram Reels ──\nसफ़ेद बाल देखकर राजा दशरथ ने श्रीराम को युवराज बनाने का निर्णय लिया। सच्चा नायक पद नहीं, उत्तरदायित्व देखता है। स्रोत: श्रीरामचरितमानस — अयोध्याकांड\n\n#ShriRam #Ramcharitmanas #Ayodhya #RajaDasharath #SanatanDharma #Ramayan #Bhakti #HindiKahani #PrabhuLeela #Shorts\n\nस्रोत: श्रीरामचरितमानस — अयोध्याकांड\n",
   "telegram_file": "output/2026-12-31/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 56.133333
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2026-12-31T15:00:07.339783+05:30"
 }
