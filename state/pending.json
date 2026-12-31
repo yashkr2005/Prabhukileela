@@ -1,39 +1,33 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slot": 1,
-  "topic_id": "krishna-dwarka-nirman",
-  "title": "समुद्र में रातोरात बसी सोने की द्वारका",
-  "youtube_title": "समुद्र के बीच रातों-रात कैसे बसी सोने की द्वारका? | Shri Krishna #shorts",
-  "caption": "एक ही रात में समुद्र के बीच कैसे बस गई सोने की द्वारका? भगवान श्रीकृष्ण हर संकट में अपने भक्तों की रक्षा स्वयं करते हैं। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 50)",
+  "topic_id": "rama-rajyabhishek-ghoshna",
+  "title": "दर्पण में सफ़ेद बाल, राजतिलक की घोषणा",
+  "youtube_title": "दर्पण में सफ़ेद बाल देख राजा दशरथ ने क्या किया? #shorts",
+  "caption": "सफ़ेद बाल देखकर राजा दशरथ ने श्रीराम को युवराज बनाने का निर्णय लिया। सच्चा नायक पद नहीं, उत्तरदायित्व देखता है। स्रोत: श्रीरामचरितमानस — अयोध्याकांड",
   "hashtags": [
-    "ShriKrishna",
-    "श्रीकृष्ण",
-    "Dwarka",
-    "द्वारका",
-    "BhagavataPurana",
+    "ShriRam",
+    "Ramcharitmanas",
+    "Ayodhya",
+    "RajaDasharath",
     "SanatanDharma",
+    "Ramayan",
     "Bhakti",
     "HindiKahani",
-    "KrishnaLeela",
-    "PauranikKatha",
-    "Devotional",
+    "PrabhuLeela",
     "Shorts"
   ],
-  "source": "श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 50)",
-  "local_file": "output/2026-12-30/slot1/final_whatsapp.mp4",
-  "master": "output/2026-12-30/slot1/final_master.mp4",
+  "source": "श्रीरामचरितमानस — अयोध्याकांड",
+  "local_file": "output/2026-12-31/slot1/final_whatsapp.mp4",
+  "master": "output/2026-12-31/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": true,
-  "post_text": "शीर्षक: समुद्र में रातोरात बसी सोने की द्वारका\n\n── YouTube Shorts ──\nTitle: समुद्र के बीच रातों-रात कैसे बसी सोने की द्वारका? | Shri Krishna #shorts\nDescription:\nजरासंध के निरंतर आक्रमणों से प्रजा की रक्षा के लिए भगवान श्रीकृष्ण ने विश्वकर्मा द्वारा समुद्र में स्वर्णनगरी द्वारका का निर्माण कराया। योगबल से उन्होंने एक ही रात में मथुरा की सोती हुई प्रजा को द्वारका पहुँचाया। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 50)।\n\n── Instagram Reels ──\nएक ही रात में समुद्र के बीच कैसे बस गई सोने की द्वारका? भगवान श्रीकृष्ण हर संकट में अपने भक्तों की रक्षा स्वयं करते हैं। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 50)\n\n#ShriKrishna #श्रीकृष्ण #Dwarka #द्वारका #BhagavataPurana #SanatanDharma #Bhakti #HindiKahani #KrishnaLeela #PauranikKatha #Devotional #Shorts\n\nस्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 50)\n",
-  "telegram_file": "output/2026-12-30/slot1/final_telegram.mp4",
+  "sent": false,
+  "post_text": "शीर्षक: दर्पण में सफ़ेद बाल, राजतिलक की घोषणा\n\n── YouTube Shorts ──\nTitle: दर्पण में सफ़ेद बाल देख राजा दशरथ ने क्या किया? #shorts\nDescription:\nजब राजा दशरथ ने दर्पण में अपना सफ़ेद बाल देखा, तो उन्होंने प्रभु श्रीराम को युवराज बनाने और राजतिलक की घोषणा का निर्णय लिया। जानिए श्रीरामचरितमानस के अयोध्याकांड का यह पावन प्रसंग।\n\n── Instagram Reels ──\nसफ़ेद बाल देखकर राजा दशरथ ने श्रीराम को युवराज बनाने का निर्णय लिया। सच्चा नायक पद नहीं, उत्तरदायित्व देखता है। स्रोत: श्रीरामचरितमानस — अयोध्याकांड\n\n#ShriRam #Ramcharitmanas #Ayodhya #RajaDasharath #SanatanDharma #Ramayan #Bhakti #HindiKahani #PrabhuLeela #Shorts\n\nस्रोत: श्रीरामचरितमानस — अयोध्याकांड\n",
+  "telegram_file": "output/2026-12-31/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
-    "duration": 56.172
-  },
-  "sent_to": [
-    "telegram"
-  ],
-  "sent_at": "2026-12-30T15:00:07.573293+05:30"
+    "duration": 56.133333
+  }
 }

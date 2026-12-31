@@ -1,0 +1,152 @@
+{
+  "title_hi": "दर्पण में सफ़ेद बाल, राजतिलक की घोषणा",
+  "youtube_title": "दर्पण में सफ़ेद बाल देख राजा दशरथ ने क्या किया? #shorts",
+  "youtube_description": "जब राजा दशरथ ने दर्पण में अपना सफ़ेद बाल देखा, तो उन्होंने प्रभु श्रीराम को युवराज बनाने और राजतिलक की घोषणा का निर्णय लिया। जानिए श्रीरामचरितमानस के अयोध्याकांड का यह पावन प्रसंग।",
+  "instagram_caption": "सफ़ेद बाल देखकर राजा दशरथ ने श्रीराम को युवराज बनाने का निर्णय लिया। सच्चा नायक पद नहीं, उत्तरदायित्व देखता है। स्रोत: श्रीरामचरितमानस — अयोध्याकांड",
+  "hashtags": [
+    "ShriRam",
+    "Ramcharitmanas",
+    "Ayodhya",
+    "RajaDasharath",
+    "SanatanDharma",
+    "Ramayan",
+    "Bhakti",
+    "HindiKahani",
+    "PrabhuLeela",
+    "Shorts"
+  ],
+  "source_citation": "श्रीरामचरितमानस — अयोध्याकांड",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "rama",
+      "name": "प्रभु श्रीराम",
+      "description": "Lord Shri Rama: serene, resolute young prince with sky-blue (shyam) complexion, lotus-like eyes, calm gentle smile, white-and-red tilak on the forehead, long wavy black hair, tall ornate golden mukut crown with a radiant golden halo-ring behind it, golden earrings, white jasmine and pink-rose garland over layered golden necklaces, golden armlets and bracelets, yellow-gold silk dhoti with a saffron-orange angavastra and sash and an ornate golden waistband, golden greaves and sandals, a quiver of arrows on his back, holding the great bow Kodanda of dark polished wood with golden fittings; calm, divine and majestic."
+    },
+    {
+      "id": "dasharatha",
+      "name": "राजा दशरथ",
+      "description": "King Dasharatha: venerable, majestic elder emperor of Ayodhya, wheatish complexion, noble weathered face with grey hair and grey beard, silver-grey streaks near ears, tall jewelled golden crown, rich crimson and gold royal robes with embroidered sash, pearls and emerald necklaces, dignified and fatherly grace."
+    },
+    {
+      "id": "vasishtha",
+      "name": "महर्षि वसिष्ठ",
+      "description": "Maharishi Vashistha: venerable royal sage, serene glowing fair complexion, long flowing white beard and matted hair in a neat top-knot, sacred tripundra and chandan tilak on forehead, draped in auspicious white and saffron bark-silk angavastra, holding a wooden danda and rudraksha mala, radiating supreme spiritual wisdom."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "दर्पण में अपना ही रूप देख, राजा दशरथ अचानक क्यों चौंक उठे?",
+      "visual_prompt": "Vertical 9:16 shot. Close-up inside the grand marble dressing chambers of Ayodhya. King Dasharatha looks into a tall, ornate polished bronze-and-gold mirror, resting his hand against his golden crown in sudden surprise. Soft morning light beams stream through carved stone jharokhas.",
+      "motion_prompt": "Slow cinematic push-in toward the ornate mirror reflection as King Dasharatha's eyes widen slightly in surprise, incense smoke drifting softly across the light beams.",
+      "characters": [
+        "dasharatha"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कान के पास एक सफ़ेद बाल दिखा, मानो वृद्धावस्था ने दस्तक दी हो।",
+      "visual_prompt": "Macro close-up shot focused on King Dasharatha's temple and ear. A prominent silver-white hair strand shines distinctly against his dark grey hair beside his golden crown edge. His dignified face shows deep reflection.",
+      "motion_prompt": "Gentle parallax pan moving slowly across Dasharatha's temple as he slowly raises his fingers toward the silver strand with golden dust motes floating in the air.",
+      "characters": [
+        "dasharatha"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "राजा ने तुरंत निर्णय लिया, अब श्रीराम को अयोध्या का युवराज बनाना है।",
+      "visual_prompt": "Medium shot of King Dasharatha turning away from the mirror, standing tall beside an arched palace balcony overlooking lush royal gardens. Regal crimson and gold silks drape around him, his expression resolute with fatherly devotion.",
+      "motion_prompt": "Camera pulls back smoothly as King Dasharatha steps toward the balcony, his royal cape swaying gently in the breeze as he clasps his hands in firm determination.",
+      "characters": [
+        "dasharatha"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "दशरथ जी ने कुलगुरु वसिष्ठ से पूछा, तो मुनिवर भी हर्षित हो उठे।",
+      "visual_prompt": "Medium shot inside the sacred court chamber. King Dasharatha stands reverently with folded palms before Maharishi Vashistha, who sits serenely on a carved wooden seat draped in silk, smiling with immense spiritual warmth.",
+      "motion_prompt": "Slow dolly inward toward both figures as Maharishi Vashistha nods with gentle grace and raises his right hand in an approving blessing.",
+      "characters": [
+        "dasharatha",
+        "vasishtha"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "गुरुदेव ने कहा, राजन, इस पावन कार्य में अब तनिक भी विलंब न करें।",
+      "visual_prompt": "Close-up shot of Maharishi Vashistha bathed in warm morning light, his white beard and jata locks luminous, radiating wisdom and joy as he delivers his encouraging counsel to the king.",
+      "motion_prompt": "Pedestal up shot with a warm divine glow blooming softly behind Maharishi Vashistha's head as his serene smile deepens with affectionate approval.",
+      "characters": [
+        "vasishtha"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "राजतिलक की घोषणा सुनते ही, पूरी अयोध्या नगरी आनंद के सागर में डूब गई।",
+      "visual_prompt": "Wide dynamic establishing shot of an ancient Ayodhya street. Happy citizens in vibrant traditional attire celebrate, yellow and saffron flags fluttering, flower petals showering from grand white-and-gold carved stone balconies.",
+      "motion_prompt": "High-angle forward crane shot swooping over the joyous crowds as bright yellow flags wave and colorful flower petals flutter down across the entire frame.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "द्वारों पर मंगल तोरण सजाए गए, और हर आँगन में दीप जल उठे।",
+      "visual_prompt": "Medium shot during dusk in an Ayodhya courtyard. Two women in modest festive sarees light rows of golden clay diyas along carved stone balustrades, with fragrant marigold garlands hanging overhead.",
+      "motion_prompt": "Smooth tracking shot gliding past the glowing rows of oil lamps, bright warm flames dancing in the evening breeze and casting golden light on the carved stonework.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उधर समाचार सुनकर, प्रभु श्रीराम के मन में तनिक भी अभिमान नहीं आया।",
+      "visual_prompt": "Medium close-up of Prabhu Shri Rama standing in his serene, palace chamber. Shyama-varna complexion, glowing golden crown, hands gently folded over his chest, his lotus eyes filled with humility rather than pride.",
+      "motion_prompt": "Slow orbit around Prabhu Shri Rama as his yellow pitambar and jasmine garland sway softly, his expression composed and filled with calm humility.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वे सोचने लगे, हम चारों भाई साथ पढ़े-खेले, फिर यह राजतिलक केवल मेरा क्यों?",
+      "visual_prompt": "Emotional close-up of Prabhu Shri Rama gazing thoughtfully toward the moonlit palace courtyard, reflecting pure brotherly love and selfless devotion for Bharata, Lakshmana, and Shatrughna.",
+      "motion_prompt": "Gentle push-in toward Shri Rama's divine face as a radiant halo glows softly around his crown, his eyes glistening with deep affection for his brothers.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अयोध्या हर्ष से झूम रही थी, पर विधाता की लीला कोई नहीं समझ सका।",
+      "visual_prompt": "Atmospheric wide shot of the Ayodhya skyline at twilight. Golden palace spires shimmer with illuminated lamps, while deep mystical clouds drift quietly across the starry night sky near the crescent moon.",
+      "motion_prompt": "Slow crane up toward the starlit sky as the palace lights twinkle below and mystical clouds glide gently across the luminous crescent moon.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सीख, पद से बड़ा कर्तव्य और भ्रातृ-प्रेम है। सियावर रामचंद्र की जय। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Heroic low-angle shot of Prabhu Shri Rama in all his divine majesty. Sky-blue complexion, glowing golden mukut, Kodanda bow gracefully placed on his shoulder, his right hand raised in divine blessing amid radiant golden aura.",
+      "motion_prompt": "Heroic slow push-in as Prabhu Shri Rama raises his hand in blessing, divine light rays sweeping across the frame with shimmering golden particles swirling around him.",
+      "characters": [
+        "rama"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 8,
+    "dignity": 10,
+    "language_quality": 9,
+    "summary": "A reverent, well-paced and faithful retelling of the Ayodhyakanda rajyabhishek announcement with exemplary honorifics, modest and dignified visual direction, clean Hindi suitable for TTS, and no unverified shloka quotes. No critical or major issues were found; approved for publication with minor polish suggestions to align Scene 1's tone and court setting, singular/plural hair wording, visual continuity, 'मंगल गीत', and the final scene's word count."
+  },
+  "topic_id": "rama-rajyabhishek-ghoshna",
+  "deity": "rama"
+}
