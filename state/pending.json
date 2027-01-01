@@ -1,37 +1,36 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slot": 1,
-  "topic_id": "rama-rajyabhishek-ghoshna",
-  "title": "दर्पण में सफ़ेद बाल, राजतिलक की घोषणा",
-  "youtube_title": "दर्पण में सफ़ेद बाल देख राजा दशरथ ने क्या किया? #shorts",
-  "caption": "सफ़ेद बाल देखकर राजा दशरथ ने श्रीराम को युवराज बनाने का निर्णय लिया। सच्चा नायक पद नहीं, उत्तरदायित्व देखता है। स्रोत: श्रीरामचरितमानस — अयोध्याकांड",
+  "topic_id": "parvati-mangla-gauri",
+  "title": "मंगला गौरी व्रत से बदला भाग्य",
+  "youtube_title": "मंगला गौरी व्रत की पावन कथा | सावन मंगलवार का महत्व | Mangla Gauri #shorts",
+  "caption": "क्या एक माँ के व्रत से सुहाग अखंड रह सकता है? लोक कथाओं के अनुसार, सच्ची श्रद्धा और मंगला गौरी व्रत के पुण्य से हर संकट टलता है और जीवन में मंगल आता है। स्रोत: लोक परंपरा (व्रत कथा)",
   "hashtags": [
-    "ShriRam",
-    "Ramcharitmanas",
-    "Ayodhya",
-    "RajaDasharath",
+    "ManglaGauri",
+    "मंगलागौरीव्रत",
+    "MataParvati",
+    "माँपार्वती",
+    "SawanMangalwar",
+    "सावन",
+    "VratKatha",
+    "व्रतकथा",
     "SanatanDharma",
-    "Ramayan",
     "Bhakti",
     "HindiKahani",
     "PrabhuLeela",
     "Shorts"
   ],
-  "source": "श्रीरामचरितमानस — अयोध्याकांड",
-  "local_file": "output/2026-12-31/slot1/final_whatsapp.mp4",
-  "master": "output/2026-12-31/slot1/final_master.mp4",
+  "source": "लोक परंपरा (व्रत कथा)",
+  "local_file": "output/2027-01-01/slot1/final_whatsapp.mp4",
+  "master": "output/2027-01-01/slot1/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": true,
-  "post_text": "शीर्षक: दर्पण में सफ़ेद बाल, राजतिलक की घोषणा\n\n── YouTube Shorts ──\nTitle: दर्पण में सफ़ेद बाल देख राजा दशरथ ने क्या किया? #shorts\nDescription:\nजब राजा दशरथ ने दर्पण में अपना सफ़ेद बाल देखा, तो उन्होंने प्रभु श्रीराम को युवराज बनाने और राजतिलक की घोषणा का निर्णय लिया। जानिए श्रीरामचरितमानस के अयोध्याकांड का यह पावन प्रसंग।\n\n── Instagram Reels ──\nसफ़ेद बाल देखकर राजा दशरथ ने श्रीराम को युवराज बनाने का निर्णय लिया। सच्चा नायक पद नहीं, उत्तरदायित्व देखता है। स्रोत: श्रीरामचरितमानस — अयोध्याकांड\n\n#ShriRam #Ramcharitmanas #Ayodhya #RajaDasharath #SanatanDharma #Ramayan #Bhakti #HindiKahani #PrabhuLeela #Shorts\n\nस्रोत: श्रीरामचरितमानस — अयोध्याकांड\n",
-  "telegram_file": "output/2026-12-31/slot1/final_telegram.mp4",
+  "sent": false,
+  "post_text": "शीर्षक: मंगला गौरी व्रत से बदला भाग्य\n\n── YouTube Shorts ──\nTitle: मंगला गौरी व्रत की पावन कथा | सावन मंगलवार का महत्व | Mangla Gauri #shorts\nDescription:\nलोक परंपरा के अनुसार सावन के मंगलवार को किया जाने वाला मंगला गौरी व्रत अखंड सुहाग और परिवार की मंगल कामना से जुड़ा है। इस पावन व्रत कथा में जानिए कैसे एक माँ की सच्ची श्रद्धा से माता पार्वती की कृपा हुई और एक अल्पायु पुत्र को दीर्घायु का वरदान मिला। स्रोत: लोक परंपरा (व्रत कथा)।\n\n── Instagram Reels ──\nक्या एक माँ के व्रत से सुहाग अखंड रह सकता है? लोक कथाओं के अनुसार, सच्ची श्रद्धा और मंगला गौरी व्रत के पुण्य से हर संकट टलता है और जीवन में मंगल आता है। स्रोत: लोक परंपरा (व्रत कथा)\n\n#ManglaGauri #मंगलागौरीव्रत #MataParvati #माँपार्वती #SawanMangalwar #सावन #VratKatha #व्रतकथा #SanatanDharma #Bhakti #HindiKahani #PrabhuLeela #Shorts\n\nस्रोत: लोक परंपरा (व्रत कथा)\n",
+  "telegram_file": "output/2027-01-01/slot1/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
-    "duration": 56.133333
-  },
-  "sent_to": [
-    "telegram"
-  ],
-  "sent_at": "2026-12-31T15:00:07.339783+05:30"
+    "duration": 59.5
+  }
 }

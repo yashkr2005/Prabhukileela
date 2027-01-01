@@ -55,6 +55,14 @@
   "made_by": "free",
   "sha256": "ae5ebf34b735a150"
  },
+ "bride": {
+  "made_by": "free",
+  "sha256": "5fd802d80c8fad31"
+ },
+ "bride_mother": {
+  "made_by": "free",
+  "sha256": "2f0a548fb06b9173"
+ },
  "brihaspati": {
   "made_by": "free",
   "sha256": "bf3b42b844c5e242"
@@ -175,6 +183,10 @@
   "made_by": "free",
   "sha256": "bbbe8e8b7f889608"
  },
+ "merchant": {
+  "made_by": "free",
+  "sha256": "492b09b01293ad63"
+ },
  "mother_devotee": {
   "made_by": "free",
   "sha256": "b71f762634dee53e"
@@ -258,6 +270,10 @@
  "sita": {
   "made_by": "free",
   "sha256": "efd2642cd9cf2bda"
+ },
+ "son": {
+  "made_by": "free",
+  "sha256": "86e23cbe95c57663"
  },
  "student_devotee": {
   "made_by": "free",

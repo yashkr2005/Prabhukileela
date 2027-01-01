@@ -1,0 +1,197 @@
+{
+  "title_hi": "मंगला गौरी व्रत से बदला भाग्य",
+  "youtube_title": "मंगला गौरी व्रत की पावन कथा | सावन मंगलवार का महत्व | Mangla Gauri #shorts",
+  "youtube_description": "लोक परंपरा के अनुसार सावन के मंगलवार को किया जाने वाला मंगला गौरी व्रत अखंड सुहाग और परिवार की मंगल कामना से जुड़ा है। इस पावन व्रत कथा में जानिए कैसे एक माँ की सच्ची श्रद्धा से माता पार्वती की कृपा हुई और एक अल्पायु पुत्र को दीर्घायु का वरदान मिला। स्रोत: लोक परंपरा (व्रत कथा)।",
+  "instagram_caption": "क्या एक माँ के व्रत से सुहाग अखंड रह सकता है? लोक कथाओं के अनुसार, सच्ची श्रद्धा और मंगला गौरी व्रत के पुण्य से हर संकट टलता है और जीवन में मंगल आता है। स्रोत: लोक परंपरा (व्रत कथा)",
+  "hashtags": [
+    "ManglaGauri",
+    "मंगलागौरीव्रत",
+    "MataParvati",
+    "माँपार्वती",
+    "SawanMangalwar",
+    "सावन",
+    "VratKatha",
+    "व्रतकथा",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "PrabhuLeela",
+    "Shorts"
+  ],
+  "source_citation": "लोक परंपरा (व्रत कथा)",
+  "music_mood": "devotional",
+  "characters": [
+    {
+      "id": "parvati",
+      "name": "Mata Parvati",
+      "description": "Mata Parvati: graceful, serene divine mother goddess with warm fair complexion, kind eyes, red bindi and sindoor, long black hair, elegant red silk saree with gold border modestly draped over the shoulders, golden mukut and traditional jewellery, a lotus in hand; gentle compassionate smile."
+    },
+    {
+      "id": "merchant",
+      "name": "Vyapari",
+      "description": "A dignified ancient Indian merchant in his late forties, warm wheatish complexion, composed gentle face with a neat dark moustache, hair slightly greying beneath a modest cream-and-gold turban, wearing a cream silk dhoti, a maroon-and-gold angavastra draped over the shoulders, and a simple gold necklace; serene and devout bearing."
+    },
+    {
+      "id": "merchant_wife",
+      "name": "Vyapari ki Patni",
+      "description": "A warm, graceful ancient Indian woman in her mid-forties, wheatish complexion, kind expressive eyes, red bindi and sindoor, dark hair in a low bun, wearing a modest saffron-red silk saree with a traditional gold border draped fully over both shoulders and head, subtle traditional gold necklaces and bangles; dignified and maternal."
+    },
+    {
+      "id": "son",
+      "name": "Putr",
+      "description": "A noble young ancient Indian man in his early twenties, wheatish complexion, calm gentle eyes, neat wavy black hair, wearing a traditional ivory-and-gold silk dhoti with a saffron silk angavastra draped across the shoulders, a light gold necklace and armlets; respectful and serene."
+    },
+    {
+      "id": "bride",
+      "name": "Vadhu",
+      "description": "A graceful young ancient Indian bride, fair-wheatish complexion, serene gentle devoted eyes, red bindi and sindoor, long braided black hair, wearing a modest crimson-red silk saree with rich gold border draped fully over both shoulders and head, traditional gold necklaces, earrings, maang tikka, and red glass bangles; pure, festive and dignified."
+    },
+    {
+      "id": "bride_mother",
+      "name": "Kanya ki Maa",
+      "description": "A devout, warm-hearted ancient Indian woman in her forties, wheatish complexion, gentle radiant smile, red bindi and sindoor, dark hair tied back neatly, wearing a modest magenta-red and gold silk saree draped fully over both shoulders and head, traditional gold jewellery and red bangles; calm and deeply faithful."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "क्या एक माँ के व्रत से सुहाग अखंड रह सकता है?",
+      "visual_prompt": "Vertical 9:16 low-angle cinematic hero shot of parvati seated gracefully inside a grand ancient carved-stone temple sanctum during the sacred monsoon month of Sawan, framed by lush marigold and red hibiscus garlands, glowing brass oil lamps, and gentle rain mist glistening beyond the open arches. Soft golden sunlight breaks through monsoon clouds to create a radiant halo behind parvati, whose expression is serene, loving, and protective. Rich hyper-realistic epic mythological film look, warm gold and crimson palette, no text or modern objects.",
+      "motion_prompt": "Smooth confident crane up and slow push-in toward parvati as warm golden light rays sweep through the temple sanctum, marigold petals drift gently downward, and brass oil lamps flicker softly.",
+      "characters": [
+        "parvati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "लोक कथाओं के अनुसार, एक धनी व्यापारी निःसंतान होने से दुखी था।",
+      "visual_prompt": "Vertical 9:16 medium-wide establishing shot inside the grand open courtyard of an ancient Indian stone-and-teakwood mansion on an overcast Sawan afternoon. merchant and merchant_wife sit quietly side by side on a carved wooden bench near ornate sandstone pillars, barefoot on a woven mat, their faces showing dignified sorrow and longing as they look out toward the empty sunlit courtyard. Soft cool monsoon light contrasts with warm interior brass lanterns, hyper-realistic cinematic atmosphere, no text.",
+      "motion_prompt": "Slow lateral dolly with gentle parallax past carved wooden pillars as soft monsoon drizzle drips from the eaves, silk garments sway slightly in the breeze, and merchant and merchant_wife turn their eyes thoughtfully toward the courtyard.",
+      "characters": [
+        "merchant",
+        "merchant_wife"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उसने पत्नी संग सच्चे मन से माता गौरी की आराधना की।",
+      "visual_prompt": "Vertical 9:16 medium shot from a respectful side angle inside an ancient lamp-lit stone temple alcove at dusk. Barefoot merchant and merchant_wife kneel together on woven mats with folded hands and eyes closed in deep heartfelt devotion before a garland-draped shrine glowing with earthen ghee diyas and fragrant incense smoke. Warm amber candlelight illuminates their hopeful, sincere expressions, photorealistic sacred epic style, no text or footwear.",
+      "motion_prompt": "Gentle steady push-in toward merchant and merchant_wife as incense smoke curls gracefully upward, warm diya flames dance softly, and golden embers shimmer in the dim sanctum air.",
+      "characters": [
+        "merchant",
+        "merchant_wife"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "मान्यता है, माँ की कृपा से पुत्र मिला, पर वह अल्पायु था।",
+      "visual_prompt": "Vertical 9:16 serene medium close-up of parvati seated upon an ornate carved stone lotus pedestal bathed in warm divine light, one hand raised gently in a graceful blessing gesture while holding a pink lotus in the other. Her expression holds deep maternal compassion touched with calm foresight. Soft monsoon clouds and golden rays glow behind the temple archways, hyper-realistic mythological cinema quality, no text.",
+      "motion_prompt": "Subtle cinematic orbit and slow push-in as parvati gently raises her hand in blessing, radiant golden particles swirl softly in the air, and beams of warm light bloom around her halo.",
+      "characters": [
+        "parvati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पुत्र बड़ा हुआ, पर माता-पिता को उसकी आयु की चिंता थी।",
+      "visual_prompt": "Vertical 9:16 emotional medium shot on an ancient carved stone palace terrace at blue-hour twilight overlooking misty green monsoon hills. merchant stands beside son near a sandstone balustrade, placing a tender protective hand upon son's shoulder with quiet paternal worry, while son stands calm and respectful looking toward the twilight lamps. Warm glowing oil lamps illuminate their faces against cool blue misty skies, epic cinematic realism, no text.",
+      "motion_prompt": "Slow tracking parallax shot along the terrace balustrade as cool twilight mist drifts over distant green hills, warm lantern flames flicker softly, and merchant gently turns his gaze toward son.",
+      "characters": [
+        "merchant",
+        "son"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उसका विवाह ऐसी कन्या से हुआ, जिसकी माँ मंगला गौरी व्रत करती थी।",
+      "visual_prompt": "Vertical 9:16 warm medium shot inside a serene, modest ancient Indian home shrine decorated with mango leaves and marigold strings during Sawan. bride_mother sits gracefully barefoot on a woven mat before a red-draped altar adorned with glowing brass lamps and red flowers, praying peacefully with folded hands and a gentle smiling face. Soft rain falls outside the arched stone window in the background, lush green foliage visible, hyper-realistic warm festive aesthetic, no text.",
+      "motion_prompt": "Smooth gentle dolly-in toward bride_mother as sparkling Sawan rain streaks down outside the arched window, soft candlelight shimmers across her silk saree, and fragrant incense spirals upward.",
+      "characters": [
+        "bride_mother"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सावन के मंगलवार को वह सोलह शृंगार और सोलह वस्तुओं से पूजा करती थी।",
+      "visual_prompt": "Vertical 9:16 ceremonial high-angle close-up shot of a gleaming antique brass puja thali resting on a clean auspicious red silk cloth inside a sunlit Sawan shrine. The thali holds sixteen traditional festive bridal offerings neatly arranged: red glass bangles, sindoor box, kumkum, folded red chunari, whole coconut, betel leaves, sweet laddoos, marigold garlands, red hibiscus blossoms, sandalwood paste, and glowing brass ghee diyas. Warm golden candlelight highlights every sacred texture, photorealistic devotional beauty, no text or modern items.",
+      "motion_prompt": "Slow graceful overhead push-in with a subtle circular drift as warm flickering lamp light glints across the gleaming brass thali and delicate flower petals shimmer softly in the gentle breeze.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "मंगल गीतों के बीच दोनों का पावन विवाह संपन्न हुआ।",
+      "visual_prompt": "Vertical 9:16 wide celebratory shot inside a grand ancient sandstone courtyard decorated as a lush traditional wedding mandap with marigold pillars, mango leaf torans, and glowing brass lamps during golden hour. son and bride sit side by side with modest, dignified posture and folded hands before the sacred glowing havan fire, soft rose and marigold petals gently showering over them in warm festive sunlight. Grand hyper-realistic mythological epic feel, no text.",
+      "motion_prompt": "Confident slow crane up and gentle pull-back as glowing sacred havan sparks rise softly, crimson rose and marigold petals float downward through golden sunbeams, and festive silk drapery sways gently.",
+      "characters": [
+        "son",
+        "bride"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर विवाह के बाद, अचानक पुत्र के जीवन पर संकट आया।",
+      "visual_prompt": "Vertical 9:16 atmospheric wide symbolic shot of an ancient carved stone temple courtyard under suddenly gathering dark dramatic Sawan monsoon clouds at dusk. Gusting winds ripple hanging marigold garlands and rain begins streaking down, yet in the crisp foreground a solitary gleaming brass diya stays miraculously lit with a bright steady golden flame beside a neatly folded red silk chunari on a clean stone step. Deep moody teal-blue storm tones contrasting against warm sacred gold, hyper-realistic cinema look, no text.",
+      "motion_prompt": "Steady suspenseful push-in toward the solitary glowing brass diya as dark monsoon clouds rush rapidly across the dusk sky, rain streaks fall diagonally, and wind ripples the red silk cloth while the flame holds steadfast.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कन्या की माँ के व्रत से, माता पार्वती की कृपा बरसी।",
+      "visual_prompt": "Vertical 9:16 majestic low-angle divine shot of parvati appearing radiant amidst parting Sawan storm clouds above a glistening ancient sandstone temple spire. Brilliantly warm golden sunlight bursts outward around her divine form as she looks down with serene protective compassion, one hand gently raised in blessing, surrounded by a blooming golden aura and swirling luminous flower petals. Epic hyper-realistic mythological film quality, no text.",
+      "motion_prompt": "Sweeping dramatic crane up and slow push-in as dark monsoon clouds part swiftly, radiant sunbeams burst outward behind parvati, and golden aura light and glowing petals swirl peacefully.",
+      "characters": [
+        "parvati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "संकट टल गया, और माँ गौरी ने पुत्र को दीर्घायु का वरदान दिया।",
+      "visual_prompt": "Vertical 9:16 uplifting golden-morning medium shot on the sunlit marble courtyard terrace of an ancient home just after the monsoon rain. son and bride stand happily and modestly side by side barefoot with folded hands and serene grateful smiles, golden sunrise streaming through glistening rain-washed green vines and carved sandstone arches behind them. Fresh joyful warm palette, photorealistic epic cinematography, no text.",
+      "motion_prompt": "Gentle joyful dolly-in toward son and bride as shimmering morning sunbeams filter through rain-kissed green leaves, warm wind moves their silk garments softly, and delicate flower petals drift through the sunlit air.",
+      "characters": [
+        "son",
+        "bride"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "आज भी सावन के मंगलवार, सुहागिनें यही पावन व्रत करती हैं।",
+      "visual_prompt": "Vertical 9:16 vibrant festive wide shot inside a sunlit ancient Indian temple courtyard adorned with dense marigold garlands, banana leaves, and hanging brass bells during a bright Sawan Tuesday morning. bride and bride_mother stand barefoot together near a red-draped sanctuary doorway holding gleaming brass puja thalis with flowers and glowing diyas, radiant serene smiles of faith and celebration on their faces. Rich warm gold, crimson, and lush monsoon green tones, hyper-realistic cinema style, no text.",
+      "motion_prompt": "Graceful lateral tracking shot gliding past swaying marigold garlands and brass temple bells as morning light dances across glowing puja thalis, incense smoke rises softly, and festive petals float gently across the sunlit courtyard.",
+      "characters": [
+        "bride",
+        "bride_mother"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "सच्ची श्रद्धा से हर संकट टलता है। जय माँ पार्वती। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 majestic closing hero shot of parvati bathed in luminous celestial golden halo light inside an ornate garland-draped ancient temple sanctum, holding a pink lotus gracefully in one hand and raising the other gently in compassionate blessing. Rows of warm flickering earthen diyas frame the clean stone foreground as soft golden petals drift across the warm amber air. Timeless hyper-realistic devotional epic aesthetic, no text or logos.",
+      "motion_prompt": "Serene slow cinematic pull-back revealing the radiant garland-draped sanctum as golden halo rays expand warmly around parvati, glowing flower petals drift past the camera, and countless earthen lamps shimmer softly.",
+      "characters": [
+        "parvati"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 9,
+    "summary": "Approved. This is a dignified, gentle, and festive presentation of the Mangla Gauri folk vrat katha. It clearly frames the narrative as tradition ('लोक कथाओं के अनुसार', 'मान्यता है'), cites the source consistently, follows canonical iconography for Mata Parvati, handles the crisis symbolically without any frightening or graphic imagery, uses respectful honorifics and clean Hindi (including the correct spelling 'शृंगार'), and strictly meets all word-count and closing format rules. Only minor phrasing and motion-prompt refinements are suggested."
+  },
+  "topic_id": "parvati-mangla-gauri",
+  "deity": "parvati"
+}
