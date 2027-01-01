@@ -1,0 +1,180 @@
+{
+  "title_hi": "अखाड़े के द्वार पर मतवाला हाथी",
+  "youtube_title": "अखाड़े के द्वार पर मतवाला हाथी कुवलयापीड | Shri Krishna Leela #shorts",
+  "youtube_description": "दुष्ट कंस ने मथुरा के अखाड़े के द्वार पर दस हजार हाथियों के बल वाला मतवाला हाथी कुवलयापीड खड़ा किया था। देखिए कैसे भगवान श्रीकृष्ण ने अपनी दिव्य लीला से उसका अहंकार शांत किया और हर दर्शक को अपने भाव के अनुसार दर्शन दिए। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 43)।",
+  "instagram_caption": "दस हजार हाथियों का बल, और सामने मुस्कुराते हुए भगवान श्रीकृष्ण। हर व्यक्ति प्रभु को अपने ही भाव के अनुसार देखता है, इसलिए हृदय को सदा शुद्ध और धर्ममय रखें। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 43)",
+  "hashtags": [
+    "ShriKrishna",
+    "श्रीकृष्ण",
+    "KrishnaLeela",
+    "कुवलयापीड",
+    "BhagavataPurana",
+    "श्रीमद्भागवत",
+    "SanatanDharma",
+    "Bhakti",
+    "RadheRadhe",
+    "HindiKahani",
+    "PrabhuLeela",
+    "Shorts",
+    "Reels"
+  ],
+  "source_citation": "श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 43)",
+  "music_mood": "epic",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "भगवान श्री कृष्ण",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura."
+    },
+    {
+      "id": "kansa",
+      "name": "राजा कंस",
+      "description": "Kansa, tyrant king of Mathura: imposing, powerful middle-aged royal warrior with wheatish-brown complexion, heavy muscular build, stern arrogant eyes, thick black curved moustache and short beard, long dark hair beneath a tall ornate golden crown set with dark rubies, deep crimson and black silk royal robes with heavy golden armour shoulder plates, golden waist belt and necklaces, dark cape draped over his shoulders; regal and menacing, never grotesque."
+    },
+    {
+      "id": "kuvalayapida",
+      "name": "कुवलयापीड हाथी",
+      "description": "Kuvalayapida, colossal wild royal war elephant of Mathura: towering, massive dark slate-grey elephant of mythic proportions, broad wrinkled forehead painted with bold traditional ochre and vermilion ceremonial markings, fierce gleaming eyes, long thick curved ivory tusks capped with ornate golden bands, heavy bronze and gold chain bells around the neck, deep maroon embroidered caparison cloth across its back with golden fringe; majestic and awe-inspiring, never bloody or monstrous."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "दस हजार हाथियों का बल, और सामने मुस्कुराते श्रीकृष्ण।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, dramatic low-angle wide establishing shot at the colossal carved red-sandstone archway of ancient Mathura's grand wrestling arena in bright morning sunlight. In the dark arched gateway towers the gigantic elephant kuvalayapida, looking monumental against golden dust rays, while in the foreground stands krishna bathed in warm divine glow with his back half-turned toward the giant and a calm serene profile facing forward. Ancient Indian epic architecture with ornate banners and marigold garlands fluttering, deep awe-inspiring contrast in scale, no text.",
+      "motion_prompt": "A bold low-angle camera pushes steadily forward through sunlit golden dust motes toward krishna while kuvalayapida subtly sways its massive head inside the towering archway. Warm wind whips krishna's yellow dupatta and the arena's crimson banners across the bright sky.",
+      "characters": [
+        "krishna",
+        "kuvalayapida"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "श्रीमद्भागवत महापुराण के अनुसार, कंस ने मथुरा में घातक जाल बिछाया।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, high-angle majestic shot from the royal pavilion overlooking ancient Mathura's grand circular sandstone amphitheater. kansa stands leaning near a gilded carved marble railing with a stern calculating expression, gazing down toward the sunlit stone arena below where royal banners flutter. Ornate silk canopies, brass incense burners with thin wisps of smoke, warm dramatic side-lighting casting long regal shadows, ancient epic royal atmosphere, no text.",
+      "motion_prompt": "The camera orbits slowly past incense smoke toward kansa's brooding face as he narrows his eyes downward toward the arena. His dark royal cape and the hanging saffron curtains ripple briskly in the morning breeze.",
+      "characters": [
+        "kansa"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "अखाड़े के द्वार पर मदमस्त विशाल हाथी कुवलयापीड खड़ा था।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, intimidating ground-level low-angle hero shot framing the colossal elephant kuvalayapida blocking the towering arched entrance of the stone wrestling arena. Bright backlighting streams past its immense shoulders and curved golden-banded tusks as thick dust clouds swirl around its massive legs. Brass bells glisten on its neck, painted forehead glowing fiercely in amber morning sun, no text.",
+      "motion_prompt": "The camera cranes upward from the trembling dusty ground while kuvalayapida tosses its giant trunk and raises its ears defiantly. Thick clouds of golden dust and sunlit haze billow forcefully outward from beneath its feet.",
+      "characters": [
+        "kuvalayapida"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पहुँचते ही श्रीकृष्ण ने महावत से शांत स्वर में रास्ता माँगा।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, serene medium shot of krishna standing gracefully in the sunlit stone courtyard before the arena gate, looking upward calmly with a gentle fearless smile and one open hand raised politely in a peaceful gesture of request. Soft morning sunlight forms a luminous golden rim around his peacock-feather crown and dark curls, blurred sandstone arches behind him, devotional heroic calm, no text.",
+      "motion_prompt": "A smooth dolly push-in glides toward krishna as he gently turns his head upward with serene composure and lifts his glowing aura. Golden petals and sunlit dust drift slowly past his billowing silk sash.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "महावत ने क्रोध में उस मतवाले हाथी को प्रभु पर दौड़ाया।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, dramatic three-quarter front action shot of the massive elephant kuvalayapida storming straight forward through the sunlit courtyard archway, ears spread wide and trunk curling high. A distant blurred royal mahout leans urgently atop its neck. Heavy clouds of ochre dust erupt around the carved stone pillars, crisp bright sunlight slicing diagonally across the scene, intense epic tension, no text.",
+      "motion_prompt": "A dynamic backward tracking camera retreats fast ahead of kuvalayapida as the colossal elephant charges forward with thundering momentum. Golden dust plumes explode across the courtyard and crimson banners whip violently overhead.",
+      "characters": [
+        "kuvalayapida"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पर्वत सा विशाल गज गरजते हुए झपटा और सूँड़ आगे बढ़ाई।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, dramatic wide side-angle confrontation frame in the sunlit sandstone courtyard. The towering kuvalayapida lunges forward on the upper right, sweeping its massive curved trunk directly toward krishna standing serene and radiant in the lower left, backlit by golden rays pouring through the grand stone pillars. Epic scale contrast, calm divine poise against overwhelming force, no blood, no text.",
+      "motion_prompt": "The camera sweeps briskly sideways with dramatic parallax as golden dust rushes across the courtyard and kuvalayapida leans heavily forward. Krishna stands unfazed, his glowing yellow pitambar and dark curls rippling dramatically in the wind.",
+      "characters": [
+        "krishna",
+        "kuvalayapida"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कान्हा के लिए यह लीला थी, वे नीचे से निकल गए।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, clever low-angle perspective from close to the sunlit sandy courtyard floor looking straight between the towering column-like legs of kuvalayapida. In the warm glowing gap, krishna glides forward effortlessly with a playful knowing smile, his bright yellow pitambar and radiant blue aura standing out vibrantly against the deep shadows under the massive elephant, ancient stone arches visible beyond, no injury, no text.",
+      "motion_prompt": "A sleek low tracking shot glides smoothly through the shadowy space beneath kuvalayapida's massive pillars toward krishna. Sparkling golden dust motes swirl quickly past as krishna's garments billow gracefully behind him.",
+      "characters": [
+        "krishna",
+        "kuvalayapida"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "वे उसकी पूँछ पकड़कर घुमाते, और मुस्कुराते हुए सामने आ जाते।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, lively wide side-view cinematic shot in the bright open courtyard of ancient Mathura's arena gate. krishna stands firmly grounded with radiant divine strength and a joyful calm smile, playfully holding the end of kuvalayapida's tail as the immense bewildered elephant turns around in swirling golden dust. Bright late-morning sunbeams pierce through floating dust and marigold garlands, triumphant playful devotional mood, no harm, no text.",
+      "motion_prompt": "An energetic sweeping orbit camera circles slowly around krishna and kuvalayapida as shimmering dust spirals upward around them. Krishna's radiant golden aura glows brighter while his hair, garland, and yellow silk dupatta dance vigorously in the rushing air.",
+      "characters": [
+        "krishna",
+        "kuvalayapida"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तभी दिव्य प्रकाश फैला, और कंस की यह चाल वहीं विफल हो गई।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, breathtaking symbolic wide shot of the grand carved sandstone archway of Mathura's wrestling arena completely bathed in a blinding radiant pillar of golden-white divine light erupting upward into the sky. Countless luminous sparks, golden dust motes, and drifting marigold petals ascend softly through the glowing rays. No elephant body, no wounds, no violence, pure awe-inspiring symbolic triumph of dharma, no text.",
+      "motion_prompt": "The camera cranes upward majestically as the radiant golden pillar of light expands and pulses gently across the stone courtyard. Thousands of luminous golden particles and glowing petals swirl rapidly heavenward through the sun-drenched arch.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हाथी का श्वेत दाँत कंधे पर रख, श्रीकृष्ण अखाड़े में पधारे।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, majestic heroic low-angle medium shot of krishna striding calmly forward out of the radiant sunlit stone archway into the vast ancient Mathura amphitheater. Resting effortlessly across his shoulder is a large gleaming spotless pure-white curved ivory tusk with golden ornamental band and zero blood or marks. His lotus eyes shine with tranquil serenity, bright golden halo blooming behind his peacock-feather crown, petals showering through warm golden air, no text.",
+      "motion_prompt": "A triumphant low-angle dolly pulls steadily back ahead of krishna as he walks majestically forward out of glowing mist into bright arena sunlight. Pink and marigold petals rain down across his radiant golden halo and billowing pitambar.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "उस क्षण हर दर्शक को अपने भाव के अनुसार श्रीकृष्ण दिखे।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, sweeping majestic high-angle wide shot inside the vast sunlit ancient sandstone amphitheater of Mathura packed with blurred distant spectators standing on tiered stone galleries with folded hands in reverent awe. At the golden sunlit center of the marigold-strewn sandy arena stands krishna radiant and serene, emitting soft golden divine light rays radiating outward in every direction toward the crowd, grand epic mood, no text.",
+      "motion_prompt": "A majestic slow crane shot pulls upward and arcs gracefully over the glowing arena while luminous rays of golden light expand outward from krishna toward the tiered sandstone galleries. Thousands of marigold petals drift gently across the bright air.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "पहलवानों को वे वज्र, भक्तों को परमात्मा, और कंस को मृत्यु लगे।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, dramatic emotional medium shot of kansa inside the ornate golden royal box high above the arena, gripping the carved marble balustrade and stepping back in startled pale fear as intense blazing golden-amber light shines sharply upward across his tense face from the arena below. Dark gathering storm-like shadows loom behind the crimson curtains of his pavilion, tense cinematic epic drama, no text.",
+      "motion_prompt": "A sharp tense push-in glides toward kansa's stunned expression as bright flickering amber light sweeps upward from the arena below across his crown and dark armour. Heavy crimson pavilion curtains billow fiercely in a sudden gust of wind.",
+      "characters": [
+        "kansa"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "हर व्यक्ति प्रभु को अपने भाव से देखता है। राधे राधे। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 hyper-realistic cinematic 3D film still, serene devotional close-up of a glowing lit brass diya beside a blooming pink lotus, a radiant peacock feather, and a gleaming golden bansuri flute resting together on a carved ancient sandstone ledge overlooking Mathura at sunset. Warm rose-gold sky fills the distant horizon with soft falling marigold petals and shimmering golden bokeh lights floating peacefully upward, calm spiritual closure, no text.",
+      "motion_prompt": "A gentle slow push-in glides softly toward the glowing diya flame as warm golden rays shimmer across the peacock feather and golden flute. Soft marigold petals and glowing embers float slowly upward against the peaceful dusk sky.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 9,
+    "summary": "ड्राफ्ट स्क्रिप्ट श्रीमद्भागवत महापुराण (दशम स्कंध, अध्याय 43) और विषय के सभी निर्देशों के अत्यंत अनुरूप है। इसमें कहीं भी हिंसा, रक्तपात, अनादर, अंग्रेजी शब्द या गढ़ा हुआ श्लोक नहीं है। दृश्य 9 का सांकेतिक अंत, दृश्य 10 का रक्तरहित श्वेत दाँत, और दृश्य 11–12 में भाव के अनुसार दर्शन का वर्णन अत्यंत सटीक और मर्यादित है। शब्द-सीमा, हुक और अंतिम सीख व अभिवादन भी सही हैं। कोई गंभीर या बड़ी त्रुटि नहीं होने के कारण यह स्वीकृत है; कुछ सूक्ष्म भाषाई और दृश्य-निरंतरता (बाँसुरी प्रॉप्स व स्वर-वर्णन) सुधारों से वीडियो और भी निखर जाएगा।"
+  },
+  "topic_id": "krishna-kuvalayapida",
+  "deity": "krishna"
+}
