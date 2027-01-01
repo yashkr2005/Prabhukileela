@@ -26,12 +26,16 @@
   "master": "output/2027-01-01/slot3/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: कामदेव की राख से जन्मा भंडासुर\n\n── YouTube Shorts ──\nTitle: कामदेव की राख से बना भंडासुर और माँ ललिता का प्राकट्य | Lalita Tripurasundari #shorts\nDescription:\nब्रह्मांड पुराण के ललितोपाख्यान की पावन कथा: कैसे महादेव द्वारा भस्म किए गए कामदेव की राख से भंडासुर बना और देवताओं के महायज्ञ के चिदग्निकुंड से माँ ललिता त्रिपुरसुंदरी प्रकट हुईं। श्रीचक्र रथ पर आरूढ़ होकर माँ ने प्रकाशमय बाणों से धर्म की रक्षा की और पावन ललिता सहस्रनाम की स्तुति प्रकट हुई। स्रोत: ब्रह्मांड पुराण — ललितोपाख्यान।\n\n── Instagram Reels ──\nकामदेव की राख से एक महापराक्रमी असुर कैसे जन्मा और कैसे माँ ललिता ने देवताओं की रक्षा की? सच्ची भक्ति और ईश्वरीय कृपा हर अहंकार को प्रकाश में विलीन कर देती है। स्रोत: ब्रह्मांड पुराण — ललितोपाख्यान\n\n#MaaLalita #LalitaTripurasundari #ललितात्रिपुरसुंदरी #LalitaSahasranama #Bhandasura #BrahmandaPurana #JaiMataDi #जयमातादी #AdiShakti #SanatanDharma #Bhakti #PuranKatha #HinduMythology #Shorts\n\nस्रोत: ब्रह्मांड पुराण — ललितोपाख्यान\n",
   "telegram_file": "output/2027-01-01/slot3/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 60.733333
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2027-01-01T19:00:15.003855+05:30"
 }
