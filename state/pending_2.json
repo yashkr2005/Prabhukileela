@@ -25,12 +25,16 @@
   "master": "output/2027-01-01/slot2/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: अखाड़े के द्वार पर मतवाला हाथी\n\n── YouTube Shorts ──\nTitle: अखाड़े के द्वार पर मतवाला हाथी कुवलयापीड | Shri Krishna Leela #shorts\nDescription:\nदुष्ट कंस ने मथुरा के अखाड़े के द्वार पर दस हजार हाथियों के बल वाला मतवाला हाथी कुवलयापीड खड़ा किया था। देखिए कैसे भगवान श्रीकृष्ण ने अपनी दिव्य लीला से उसका अहंकार शांत किया और हर दर्शक को अपने भाव के अनुसार दर्शन दिए। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 43)।\n\n── Instagram Reels ──\nदस हजार हाथियों का बल, और सामने मुस्कुराते हुए भगवान श्रीकृष्ण। हर व्यक्ति प्रभु को अपने ही भाव के अनुसार देखता है, इसलिए हृदय को सदा शुद्ध और धर्ममय रखें। स्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 43)\n\n#ShriKrishna #श्रीकृष्ण #KrishnaLeela #कुवलयापीड #BhagavataPurana #श्रीमद्भागवत #SanatanDharma #Bhakti #RadheRadhe #HindiKahani #PrabhuLeela #Shorts #Reels\n\nस्रोत: श्रीमद्भागवत महापुराण — दशम स्कंध (अध्याय 43)\n",
   "telegram_file": "output/2027-01-01/slot2/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 64.766667
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2027-01-01T17:00:08.512575+05:30"
 }
