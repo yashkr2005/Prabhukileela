@@ -24,12 +24,16 @@
   "master": "output/2027-01-02/slot2/final_master.mp4",
   "hd_url": null,
   "media_id": null,
-  "sent": false,
+  "sent": true,
   "post_text": "शीर्षक: गदा, ध्वजा और जनेऊ का अर्थ\n\n── YouTube Shorts ──\nTitle: गदा, ध्वजा और जनेऊ का अर्थ | हनुमान चालीसा रहस्य #shorts\nDescription:\nजानिए श्री हनुमान चालीसा की पाँचवीं चौपाई में बताए गए वज्र-गदा, पावन ध्वजा और मूँज जनेऊ के दिव्य अर्थ। यह कथा बताती है कि सच्ची शक्ति के साथ विद्या, यश और संयम आवश्यक हैं। स्रोत: श्री हनुमान चालीसा — चौपाई 5।\n\n── Instagram Reels ──\nहनुमान जी के हाथ में गदा, ध्वजा और काँधे पर जनेऊ क्यों शोभा देते हैं? क्योंकि सच्ची शक्ति तभी पावन होती है जब उसके साथ ज्ञान और संयम हो। स्रोत: श्री हनुमान चालीसा — चौपाई 5\n\n#HanumanJi #हनुमानचालीसा #HanumanChalisa #Bajrangbali #बजरंगबली #JaiShriRam #SanatanDharma #Bhakti #Prabhulila #HindiKahani #DevotionalShorts #Shorts\n\nस्रोत: श्री हनुमान चालीसा — चौपाई 5\n",
   "telegram_file": "output/2027-01-02/slot2/final_telegram.mp4",
   "video": {
     "width": 1080,
     "height": 1920,
     "duration": 53.3
-  }
+  },
+  "sent_to": [
+    "telegram"
+  ],
+  "sent_at": "2027-01-02T17:00:07.872689+05:30"
 }
