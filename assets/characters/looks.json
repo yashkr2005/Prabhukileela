@@ -283,6 +283,10 @@
   "made_by": "free",
   "sha256": "86e23cbe95c57663"
  },
+ "student": {
+  "made_by": "free",
+  "sha256": "9388c0a30d4e58eb"
+ },
  "student_devotee": {
   "made_by": "free",
   "sha256": "fd69537553c6426d"
@@ -338,5 +342,9 @@
  "yagya_brahmin": {
   "made_by": "free",
   "sha256": "431fd52345eca1d4"
+ },
+ "yogi": {
+  "made_by": "free",
+  "sha256": "92bcfb67cd6948dd"
  }
 }

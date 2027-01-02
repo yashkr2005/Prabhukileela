@@ -1,0 +1,182 @@
+{
+  "title_hi": "दीपक की स्थिर लौ जैसा मन",
+  "youtube_title": "गीता के अनुसार मन को शांत और एकाग्र कैसे करें? | Bhagavad Gita 6.19 #shorts",
+  "youtube_description": "भगवान श्रीकृष्ण ने श्रीमद्भगवद्गीता में ध्यान और एकाग्रता का सबसे सुंदर उदाहरण दिया है। जैसे हवा रहित स्थान में दीपक की लौ बिल्कुल स्थिर रहती है, वैसा ही ध्यानस्थ योगी का मन होता है। स्रोत: श्रीमद्भगवद्गीता — अध्याय 6, श्लोक 19।",
+  "instagram_caption": "क्या आपका मन भी हर समय भटकता रहता है? जानिए भगवान श्रीकृष्ण का बताया वह उदाहरण जो एकाग्रता का सच्चा अर्थ सिखाता है। स्रोत: श्रीमद्भगवद्गीता — अध्याय 6, श्लोक 19",
+  "hashtags": [
+    "BhagavadGita",
+    "श्रीमद्भगवद्गीता",
+    "ShriKrishna",
+    "श्रीकृष्ण",
+    "GitaUpdesh",
+    "गीताज्ञान",
+    "DhyanaYoga",
+    "ध्यानयोग",
+    "SanatanDharma",
+    "Bhakti",
+    "HindiKahani",
+    "Ekagrata",
+    "Shorts"
+  ],
+  "source_citation": "श्रीमद्भगवद्गीता — अध्याय 6, श्लोक 19",
+  "music_mood": "peaceful",
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "Bhagwan Shri Krishna",
+      "description": "Lord Shri Krishna (young adult): divinely handsome, deep blue complexion, lotus-shaped eyes, gentle knowing smile, long curly black hair, peacock feather set in a jewelled golden mukut with a radiant golden halo behind his head, white-and-red tilak on the forehead, yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets, a golden bansuri (flute) in hand; radiant serene aura."
+    },
+    {
+      "id": "arjuna",
+      "name": "Arjuna",
+      "description": "Arjuna: heroic young warrior prince, wheatish complexion, strong athletic build, short dark beard, focused determined eyes, long black hair, golden mukut with a small peacock feather, engraved silver-and-gold armour with shoulder guards, royal-blue and gold dhoti, golden bracers and greaves, sandals, a sword at the waist, holding the mighty bow Gandiva of dark polished wood with golden fittings, quivers of golden-fletched arrows on his back."
+    },
+    {
+      "id": "yogi",
+      "name": "Dhyanastha Yogi",
+      "description": "Ancient Indian meditating yogi: serene man in his forties, warm wheatish complexion, lean composed build, calm face with eyes gently closed, dark hair tied neatly in a top-knot, faint vibhuti tilak on the forehead, modest saffron cotton dhoti and a matching shawl draped across one shoulder, rudraksha garland around the neck and wrist, seated upright in padmasana on a woven kusha grass mat; peaceful radiant aura of deep meditation."
+    },
+    {
+      "id": "student",
+      "name": "Gurukul Vidyarthi",
+      "description": "Timeless ancient Indian gurukul student: serene young man about eighteen years old, wheatish complexion, clean-shaven peaceful face with focused eyes, short dark hair tied in a traditional shikha, simple sandalwood tilak on the forehead, modest cream-white cotton dhoti and angavastra draped over the shoulders, a small tulsi bead necklace; humble, earnest and disciplined."
+    }
+  ],
+  "scenes": [
+    {
+      "narration_hi": "क्या आपका मन भी काम करते समय, बार बार भटक जाता है?",
+      "visual_prompt": "Vertical 9:16 extreme close-up of a traditional brass oil lamp (diya) resting on a carved stone ledge inside an open ancient temple pavilion at night. A brisk gust of wind whips the golden flame wildly sideways, throwing restless shadows and drifting tiny embers across dark sandstone pillars. Moody, dramatic chiaroscuro lighting, rich cinematic 3D realism, no text.",
+      "motion_prompt": "A brisk handheld push-in toward the lamp as night wind lashes the bright flame back and forth, shadows dancing across the carved stone and glowing embers sweeping rapidly sideways through the dark air.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "चिंता और विचारों की हवा, हमारे मन को एक पल टिकने नहीं देती।",
+      "visual_prompt": "Vertical 9:16 wide establishing shot of the ancient battlefield of Kurukshetra at dawn. Dust clouds and distant saffron war banners ripple across the vast plain under an amber sky. In the foreground stands an ornate golden-and-wood chariot pulled by white horses, with Bhagwan Shri Krishna seated as charioteer holding the reins without any flute and Arjuna visible aboard, epic cinematic depth and golden morning backlighting, no text.",
+      "motion_prompt": "A sweeping crane-up shot moving toward the chariot as golden dawn light breaks through drifting clouds, dust sweeping across the plain and distant banners rippling briskly in the wind.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [
+        {
+          "id": "krishna",
+          "attire": "yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets; no flute in hand, holding the leather chariot reins as Parthasarathi"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "कुरुक्षेत्र में भगवान श्रीकृष्ण, अर्जुन को ध्यान योग का यही रहस्य समझाते हैं।",
+      "visual_prompt": "Vertical 9:16 medium two-shot aboard the grand chariot at Kurukshetra in warm early morning light. Arjuna sits with his bow resting across his lap, expression thoughtful and earnest, listening attentively. Beside him, Bhagwan Shri Krishna turns calmly toward Arjuna with a serene, compassionate smile and radiant golden halo, one hand resting on the chariot reins and the other raised gracefully in teaching mudra, with no flute in hand. Soft sun rays illuminate the carved chariot pillars, no text.",
+      "motion_prompt": "A smooth dolly orbit slowly circling the pair on the chariot while Arjuna subtly tilts his head in attentive listening and Krishna's royal-blue dupatta and garland stir gently in the morning breeze as golden dust motes drift past.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [
+        {
+          "id": "krishna",
+          "attire": "yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets; no flute in hand, one hand resting on the chariot reins and the other raised gracefully in upadesha (teaching) mudra"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "भगवान श्रीकृष्ण मन की एकाग्रता के लिए, एक अद्भुत उपमा देते हैं।",
+      "visual_prompt": "Vertical 9:16 emotional low-angle close-up hero shot of Bhagwan Shri Krishna on the chariot against soft luminous golden dawn clouds. His lotus-like eyes radiate deep calm and wisdom, a gentle knowing smile rests on his lips, his right hand is raised gracefully in abhaya and teaching mudra with no flute in hand, and his peacock feather crown gleams beneath soft rays of celestial sunlight. Shallow depth of field, majestic hyper-realistic 3D epic look, no text.",
+      "motion_prompt": "A slow reverent push-in toward Shri Krishna's serene face as warm golden light rays sweep behind his radiant halo and tiny glowing particles drift gracefully across the frame.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [
+        {
+          "id": "krishna",
+          "attire": "yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets; no flute in hand, right hand raised in abhaya and upadesha (blessing and teaching) mudra"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता। योगिनो यतचित्तस्य युञ्जतो योगमात्मनः॥",
+      "visual_prompt": "Vertical 9:16 reverent close-up of a single ornate brass diya placed on a dark stone pedestal inside an enclosed, pitch-quiet ancient carved-stone temple sanctum. Protected from every breeze, its luminous golden flame stands perfectly straight, tall, and utterly unmoving, casting a warm peaceful glow over the dark carved walls behind it. Sacred, deeply tranquil atmosphere, no text.",
+      "motion_prompt": "A very slow, steady macro push-in toward the brass diya while its golden flame remains completely upright, still, and unmoving, with warm sacred radiance softly illuminating faint golden dust specks suspended in the breathless air.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता। योगिनो यतचित्तस्य युञ्जतो योगमात्मनः॥"
+    },
+    {
+      "narration_hi": "अर्थात, जहाँ हवा बिल्कुल न हो, वहाँ दीपक की लौ जरा भी नहीं हिलती।",
+      "visual_prompt": "Vertical 9:16 medium atmospheric shot inside the silent dark ancient stone temple sanctum. The glowing brass oil lamp rests centered on a stone altar with scattered fresh marigold and jasmine petals around its base. Its straight flame illuminates towering ancient stone pillars, and a slender thread of white incense smoke rises completely vertically in absolute stillness, mystical devotional mood, no text.",
+      "motion_prompt": "A gentle vertical crane-up revealing the stone sanctum as the thin ribbon of incense smoke drifts straight upward without wavering and warm lamplight shimmers softly across the carved stone relief.",
+      "characters": [],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "ठीक वैसा ही शांत और स्थिर, ध्यान में लगे योगी का मन होता है।",
+      "visual_prompt": "Vertical 9:16 medium serene shot inside a quiet carved stone meditation cave temple. The meditating yogi sits tall and poised in padmasana, eyes gently closed and face completely peaceful, with a small brass diya burning with a straight, still flame on the stone floor beside him. A soft warm golden aura glows gently around his head and shoulders against cool shadowy stone, hyper-realistic devotional cinematography, no text.",
+      "motion_prompt": "A slow dolly push-in on the meditating yogi seated perfectly still as the soft golden aura around him gently blooms brighter and warm light from the motionless lamp glows across the quiet cave walls.",
+      "characters": [
+        "yogi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "बाहरी शोर और हलचल के बीच भी, उसका चित्त अपने भीतर टिका रहता है।",
+      "visual_prompt": "Vertical 9:16 serene low-angle shot from behind the meditating yogi seated on a stone platform overlooking a quiet ancient temple lotus pond at twilight. Pink lotuses float gracefully on dark mirror-like water that reflects warm glowing stars and a soft crescent moon. Mist hovers softly above the far stone steps, evoking vast inner stillness and harmony, no text.",
+      "motion_prompt": "A smooth lateral parallax glide past the still silhouette of the yogi as soft twilight mist drifts lazily over the calm pond and faint golden reflections shimmer gently on the quiet water.",
+      "characters": [
+        "yogi"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "जैसे शांत दीपक के पास बैठा विद्यार्थी, पूरी लगन से अपना पाठ पढ़ता है।",
+      "visual_prompt": "Vertical 9:16 medium warm shot inside a quiet ancient Indian gurukul ashram room at dusk. The young gurukul student sits cross-legged beside a low carved wooden desk, calmly reading an ancient palm-leaf manuscript with deep undivided focus. A single brass oil lamp glows steadily next to the manuscript, painting his peaceful face and cream-white dhoti in warm golden amber light against deep wooden shadows, no text.",
+      "motion_prompt": "A gentle push-in with subtle depth parallax past wooden pillars toward the focused student, warm lamplight glowing steadily on his calm expression as faint twilight air drifts near the open lattice window behind him.",
+      "characters": [
+        "student"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "तब न भटकाव बचता है, और न ही किसी बात का डर।",
+      "visual_prompt": "Vertical 9:16 heroic medium shot back on the grand chariot at Kurukshetra as the golden morning sun rises brightly above the clouds. Arjuna stands tall and composed, eyes calm, steady and crystal clear with renewed inner focus, gripping his great bow Gandiva gracefully. Beside him, Bhagwan Shri Krishna calmly holds the chariot reins with no flute in hand, watching with a serene approving smile bathed in radiant golden sunbeams, no text.",
+      "motion_prompt": "A confident low-angle arc shot rising past Arjuna and Shri Krishna as brilliant sunrise rays break brightly across the clouds behind them and their royal garments ripple lightly in the clear dawn air.",
+      "characters": [
+        "krishna",
+        "arjuna"
+      ],
+      "attire_changes": [
+        {
+          "id": "krishna",
+          "attire": "yellow silk pitambar dhoti with a royal-blue, gold-embroidered dupatta, white jasmine and pink-flower garland, layered golden necklaces, armlets and anklets; no flute in hand, holding the chariot reins calmly as Parthasarathi"
+        }
+      ],
+      "shloka": ""
+    },
+    {
+      "narration_hi": "एकाग्र मन ही सबसे सुंदर शक्ति है। जय श्री कृष्ण। ऐसी ही पावन कथाओं के लिए हमसे जुड़े रहें।",
+      "visual_prompt": "Vertical 9:16 majestic devotional closing shot of Bhagwan Shri Krishna standing gracefully inside a timeless sacred stone temple courtyard at golden dusk. He holds his golden bansuri serenely near his chest with a warm compassionate smile, glowing golden halo illuminating him. Rows of lit brass diyas glow with steady upright flames along carved stone steps in the foreground, soft flower petals drifting softly through golden air, no text.",
+      "motion_prompt": "A slow reverent pullback revealing the radiant courtyard filled with glowing still diyas while Bhagwan Shri Krishna stands bathed in warm golden light as luminous dust particles and soft jasmine petals drift peacefully downward.",
+      "characters": [
+        "krishna"
+      ],
+      "attire_changes": [],
+      "shloka": ""
+    }
+  ],
+  "review": {
+    "scripture_accuracy": 9,
+    "dignity": 10,
+    "language_quality": 8,
+    "summary": "Approved. The script is accurate, reverent, and beautifully structured. Shloka 6.19 matches the supplied Sanskrit text character for character, Shri Krishna is rightly depicted as Parthasarathi without the flute on the Kurukshetra chariot, the visual progression fulfills the topic notes (unwavering lamp flame in a dark sanctum followed by the meditating yogi), all word counts fit the short format, and dignity and iconography are maintained throughout. Only minor polish items are noted for mudra clarity, TTS punctuation/spelling, and slightly tighter alignment of scene 10 with the verse."
+  },
+  "topic_id": "gita-6-19",
+  "deity": "gita"
+}
